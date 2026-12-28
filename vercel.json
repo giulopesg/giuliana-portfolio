@@ -23,6 +23,14 @@
     {
       "source": "/solana-wtf/:path*",
       "destination": "https://solana-wtf.vercel.app/solana-wtf/:path*"
+    },
+    {
+      "source": "/stellanum",
+      "destination": "https://stellanum.vercel.app/stellanum"
+    },
+    {
+      "source": "/stellanum/:path*",
+      "destination": "https://stellanum.vercel.app/stellanum/:path*"
     }
   ],
   "headers": [
