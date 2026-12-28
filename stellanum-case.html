@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stellanum · Giuliana Lopes Galvão | Product, Brand and Web Case</title>
+  <meta name="description"
+    content="Stellanum turns numerology and astrology into two personal reports. Brand, product, bilingual site, order form and an interactive world map with real calculations.">
+  <meta name="keywords"
+    content="product design, brand identity, astrocartography, data visualization, bilingual website, design engineering, UX designer, Giuliana Lopes Galvão">
+  <meta name="author" content="Giuliana Lopes Galvão">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.giulopesgalvao.com.br/stellanum-case.html">
+  <link rel="alternate" hreflang="en" href="https://www.giulopesgalvao.com.br/stellanum-case.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.giulopesgalvao.com.br/stellanum-case.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.giulopesgalvao.com.br/stellanum-case.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title"
+    content="Stellanum · Giuliana Lopes Galvão | Product, Brand and Web Case">
+  <meta property="og:description"
+    content="Stellanum turns numerology and astrology into two personal reports. Brand, product, bilingual site, order form and an interactive world map with real calculations.">
+  <meta property="og:image" content="https://www.giulopesgalvao.com.br/cases/stellanum/capa.png">
+  <meta property="og:url" content="https://www.giulopesgalvao.com.br/stellanum-case.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:site_name" content="Giuliana Lopes Galvão — UX Designer Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title"
+    content="Stellanum · Giuliana Lopes Galvão | Product, Brand and Web Case">
+  <meta name="twitter:description"
+    content="Stellanum turns numerology and astrology into two personal reports. Brand, product, bilingual site, order form and an interactive world map with real calculations.">
+  <meta name="twitter:image" content="https://www.giulopesgalvao.com.br/cases/stellanum/capa.png">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Stellanum. Product, Brand and Web Case.",
+      "name": "Stellanum",
+      "author": {
+        "@type": "Person",
+        "name": "Giuliana Lopes Galvão",
+        "url": "https://www.giulopesgalvao.com.br"
+      },
+      "description": "Stellanum turns numerology and astrology into two personal reports. Brand, product, bilingual site, order form and an interactive world map with real calculations.",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "keywords": ["product design", "brand identity", "data visualization", "astrocartography", "design engineering"],
+      "image": "https://www.giulopesgalvao.com.br/cases/stellanum/capa.png",
+      "url": "https://www.giulopesgalvao.com.br/stellanum-case.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.giulopesgalvao.com.br/stellanum-case.html"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".case-hero-title", ".case-hero-subtitle", ".cs-title", ".cs-body-text"]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portfolio",
+          "item": "https://www.giulopesgalvao.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Stellanum",
+          "item": "https://www.giulopesgalvao.com.br/stellanum-case.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --plum: #7A5C14;
+      --plum-light: #BF9C4A;
+      --plum-pale: #DFCC9C;
+      --plum-ghost: #F9F5E8;
+      --warm-cream: #FAF7F2;
+      --warm-stone: #EDE8E0;
+      --ink: #1A0B22;
+      --ink-soft: #4A4542;
+      --ink-muted: #8A8480;
+      --accent-gold: #C4975A;
+      --white: #FFFFFF;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--warm-cream);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    /* ── LANG SWITCHING ── */
+    .en {
+      display: block;
+    }
+
+    body:not(.lang-pt) .pt, body:not(.lang-pt) .pt-inline { display: none !important; }
+    body.lang-pt .en, body.lang-pt .en-inline { display: none !important; }
+    .lang-pt .pt { display: block; }
+    .en-inline { display: inline; }
+    .lang-pt .pt-inline { display: inline; }
+
+    /* ── LANG TOGGLE ── */
+    .lang-toggle {
+      display: flex;
+      gap: 2px;
+      border-radius: 20px;
+      padding: 4px;
+    }
+
+    .lang-btn {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      padding: 6px 14px;
+      border-radius: 16px;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--plum);
+      color: var(--white);
+    }
+
+    /* ── NAV ── */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 22px 80px; display: flex; align-items: center; gap: 20px; background: rgba(0,0,0,0.85); backdrop-filter: blur(16px); border-bottom: 1px solid transparent; transition: background 0.4s, padding 0.4s, border-color 0.3s; }
+    nav.scrolled { background: rgba(0,0,0,0.95); padding-top: 14px; padding-bottom: 14px; border-bottom-color: rgba(255,255,255,0.06); }
+    .nav-name { font-family: 'Cormorant Garamond', serif; font-size: 19px; color: rgba(255,255,255,0.9); text-decoration: none; }
+    .nav-links { margin-left: auto; display: flex; gap: 24px; align-items: center; list-style: none; }
+    .nav-link { font-size: 13px; color: rgba(255,255,255,0.6); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
+    .nav-link:hover { color: #D4C8EF; }
+    .nav-link.active { color: #fff; }
+    .btn-nav-cta { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; background: #5ECE8B; color: #0B2A18; padding: 11px 20px; border-radius: 40px; text-decoration: none; min-height: 44px; box-sizing: border-box; transition: all 0.25s; }
+    .btn-nav-cta:hover { background: #4abe79; transform: translateY(-1px); }
+    .btn-nav-cta svg { flex-shrink: 0; }
+    .lang-toggle { display: flex; gap: 2px; border: 1px solid rgba(255,255,255,0.15); border-radius: 20px; padding: 4px; flex-shrink: 0; }
+    .lang-btn { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 16px; border: none; background: transparent; color: rgba(255,255,255,0.55); cursor: pointer; transition: all 0.2s; }
+    .lang-btn.active { background: rgba(255,255,255,0.15); color: #fff; }
+    .nav-burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; margin-left: auto; }
+    .nav-burger span { display: block; width: 20px; height: 2px; background: rgba(255,255,255,0.8); transition: all 0.3s; }
+    .nav-mobile { display: none; position: fixed; top: 60px; left: 0; right: 0; z-index: 99; flex-direction: column; padding: 24px; gap: 8px; background: rgba(0,0,0,0.95); border-bottom: 1px solid rgba(255,255,255,0.06); backdrop-filter: blur(16px); }
+    .nav-mobile.open { display: flex; }
+    .nav-mobile a { font-size: 15px; color: rgba(255,255,255,0.7); text-decoration: none; padding: 12px 0; transition: color 0.2s; }
+    .nav-mobile a:hover { color: #D4C8EF; }
+    .nav-mobile a.active { color: #fff; }
+    .nav-mobile .btn-nav-cta { text-align: center; justify-content: center; margin-top: 8px; color: #0B2A18; }
+    .nav-mobile .lang-toggle { justify-content: center; margin-top: 8px; border-color: rgba(255,255,255,0.15); }
+    .case-back { font-family: 'DM Mono', monospace; font-size: 12px; color: rgba(255,255,255,0.5); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px; transition: color 0.2s; letter-spacing: 0.04em; }
+    .case-back:hover { color: rgba(255,255,255,0.8); }
+    .ctag-service { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.2); }
+
+    /* ── HERO ── */
+    .case-hero {
+      min-height: 100vh;
+      background: var(--ink);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .case-hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 140px 64px 80px 80px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .case-tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 40px;
+    }
+
+    .ctag {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(191, 156, 74, 0.5);
+      color: var(--plum-pale);
+      background: rgba(191, 156, 74, 0.12);
+    }
+
+    .case-hero-eyebrow {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--plum-pale);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .case-hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 1px;
+      background: var(--plum-pale);
+    }
+
+    .case-hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(48px, 6vw, 96px);
+      font-weight: 300;
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .case-hero-title em {
+      font-style: italic;
+      color: var(--plum-pale);
+    }
+
+    .case-hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(18px, 2vw, 26px);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--plum-pale);
+      margin-bottom: 48px;
+      line-height: 1.4;
+    }
+
+    .case-meta-row {
+      display: flex;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .case-meta-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.35);
+      margin-bottom: 6px;
+    }
+
+    .case-meta-value {
+      font-size: 14px;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .case-hero-right {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* Hero right — stats grid */
+    .hero-stats-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      max-width: 380px;
+      width: 100%;
+      padding: 0 40px;
+    }
+
+    .hero-stat-card {
+      background: rgba(250, 247, 242, 0.06);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 36px 28px;
+      text-align: center;
+    }
+
+    .hero-stat-card:first-child {
+      border-radius: 24px 4px 4px 4px;
+    }
+
+    .hero-stat-card:nth-child(2) {
+      border-radius: 4px 24px 4px 4px;
+    }
+
+    .hero-stat-card:nth-child(3) {
+      border-radius: 4px 4px 4px 24px;
+    }
+
+    .hero-stat-card:last-child {
+      border-radius: 4px 4px 24px 4px;
+    }
+
+    .hero-stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 48px;
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .hero-stat-label {
+      font-size: 12px;
+      font-weight: 300;
+      color: rgba(223, 204, 156, 0.6);
+      line-height: 1.4;
+    }
+
+    /* Hero background decoration */
+    .hero-code-bg {
+      position: absolute;
+      inset: 0;
+    }
+
+    .hero-code-bg svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* ── CONTENT ── */
+    .case-body {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .case-section {
+      padding: 96px 80px;
+      border-bottom: 1px solid var(--warm-stone);
+    }
+
+    .case-section:last-child {
+      border-bottom: none;
+    }
+
+    .cs-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--plum);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cs-label::before {
+      content: '';
+      display: block;
+      width: 24px;
+      height: 1px;
+      background: var(--plum);
+    }
+
+    .cs-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(32px, 4vw, 52px);
+      font-weight: 300;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 48px;
+    }
+
+    .cs-title em {
+      font-style: italic;
+      color: var(--plum);
+    }
+
+    .cs-body-text {
+      font-size: 17px;
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--ink-soft);
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+
+    .cs-body-text strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* 2-col layout */
+    .cs-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    /* callout block */
+    .callout {
+      background: var(--ink);
+      padding: 48px 52px;
+      border-radius: 4px;
+      margin: 0;
+    }
+
+    .callout p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(20px, 2.5vw, 30px);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--white);
+      line-height: 1.5;
+      max-width: 700px;
+    }
+
+    .callout p em {
+      color: var(--plum-pale);
+      font-style: normal;
+    }
+
+    /* process cards */
+    .process-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2px;
+      margin-top: 48px;
+    }
+
+    .process-card {
+      background: var(--white);
+      padding: 40px 32px;
+      position: relative;
+    }
+
+    .process-card:first-child {
+      border-radius: 16px 4px 4px 16px;
+    }
+
+    .process-card:last-child {
+      border-radius: 4px 16px 16px 4px;
+    }
+
+    .process-card::after {
+      content: '\2192';
+      position: absolute;
+      right: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--plum-pale);
+      font-size: 16px;
+      z-index: 2;
+    }
+
+    .process-card:last-child::after {
+      display: none;
+    }
+
+    .process-num {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      color: var(--plum);
+      margin-bottom: 16px;
+    }
+
+    .process-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .process-desc {
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: var(--ink-soft);
+    }
+
+    /* tool cards (dark bg) */
+    .stack-section {
+      background: var(--ink);
+      padding: 96px 80px;
+    }
+
+    .stack-section .cs-label {
+      color: var(--plum-pale);
+    }
+
+    .stack-section .cs-label::before {
+      background: var(--plum-pale);
+    }
+
+    .stack-section .cs-title {
+      color: var(--white);
+    }
+
+    .stack-section .cs-title em {
+      color: var(--plum-pale);
+    }
+
+    .stack-section .cs-body-text {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .stack-section .cs-body-text strong {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+
+    .tool-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 36px 32px;
+    }
+
+    .tool-card:first-child {
+      border-radius: 16px 4px 4px 4px;
+    }
+
+    .tool-card:nth-child(2) {
+      border-radius: 4px 16px 4px 4px;
+    }
+
+    .tool-card:nth-child(3) {
+      border-radius: 4px 4px 4px 16px;
+    }
+
+    .tool-card:last-child {
+      border-radius: 4px 4px 16px 4px;
+    }
+
+    .tool-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .tool-type {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--plum-pale);
+      margin-bottom: 14px;
+    }
+
+    .tool-desc {
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    /* scope list */
+    .scope-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .scope-item {
+      background: var(--white);
+      padding: 20px 28px;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      border-top: 1px solid var(--warm-stone);
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--ink-soft);
+      line-height: 1.6;
+    }
+
+    .scope-item:first-child {
+      border-radius: 16px 16px 0 0;
+      border-top: none;
+    }
+
+    .scope-item:last-child {
+      border-radius: 0 0 16px 16px;
+    }
+
+    .scope-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--plum);
+      flex-shrink: 0;
+    }
+
+    /* learning pills */
+    .learning-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .learning-item {
+      background: var(--white);
+      padding: 28px 32px;
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      border-top: 1px solid var(--warm-stone);
+    }
+
+    .learning-item:first-child {
+      border-radius: 16px 16px 0 0;
+      border-top: none;
+    }
+
+    .learning-item:last-child {
+      border-radius: 0 0 16px 16px;
+    }
+
+    .learning-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 300;
+      color: var(--plum-pale);
+      flex-shrink: 0;
+      line-height: 1;
+      width: 32px;
+    }
+
+    .learning-title {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .learning-desc {
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: var(--ink-soft);
+    }
+
+    /* showcase images */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin-top: 48px;
+    }
+
+    .showcase-grid.three-col {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .showcase-item {
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--warm-stone);
+    }
+
+    .showcase-item:first-child {
+      border-radius: 16px 4px 4px 16px;
+    }
+
+    .showcase-item:last-child {
+      border-radius: 4px 16px 16px 4px;
+    }
+
+    .showcase-grid.three-col .showcase-item:first-child {
+      border-radius: 16px 4px 4px 4px;
+    }
+
+    .showcase-grid.three-col .showcase-item:nth-child(2) {
+      border-radius: 4px;
+    }
+
+    .showcase-grid.three-col .showcase-item:last-child {
+      border-radius: 4px 16px 4px 4px;
+    }
+
+    .showcase-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .showcase-item.mobile-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      background: var(--ink);
+    }
+
+    .showcase-item.mobile-frame img {
+      width: auto;
+      max-width: 220px;
+      height: auto;
+      max-height: 460px;
+      border-radius: 24px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3);
+      object-fit: contain;
+    }
+
+    .showcase-full {
+      margin-top: 48px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--warm-stone);
+    }
+
+    .showcase-full img {
+      width: 100%;
+      display: block;
+    }
+
+    .showcase-caption {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-top: 16px;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+
+      .showcase-grid,
+      .showcase-grid.three-col {
+        grid-template-columns: 1fr;
+      }
+
+      .showcase-item:first-child,
+      .showcase-item:last-child,
+      .showcase-grid.three-col .showcase-item:first-child,
+      .showcase-grid.three-col .showcase-item:last-child {
+        border-radius: 4px;
+      }
+
+      .showcase-item.mobile-frame {
+        padding: 32px 24px;
+      }
+
+      .showcase-item.mobile-frame img {
+        max-width: 180px;
+      }
+    }
+
+    /* CTA section */
+    .case-cta {
+      background: var(--plum);
+      padding: 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 32px;
+    }
+
+    .case-cta-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--plum-pale);
+      margin-bottom: 12px;
+    }
+
+    .case-cta-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(28px, 3vw, 44px);
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1.15;
+    }
+
+    .case-cta-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 40px;
+      font-size: 13px;
+      font-weight: 400;
+      text-decoration: none;
+      transition: all 0.25s;
+      letter-spacing: 0.04em;
+    }
+
+    .cta-btn.white {
+      background: var(--white);
+      color: var(--plum);
+    }
+
+    .cta-btn.white:hover {
+      background: var(--warm-cream);
+      transform: translateY(-1px);
+    }
+
+    .cta-btn.outline {
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .cta-btn.outline:hover {
+      border-color: var(--white);
+      color: var(--white);
+      transform: translateY(-1px);
+    }
+
+    /* footer nav */
+    .case-footer-nav {
+      background: var(--warm-cream);
+      padding: 64px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--warm-stone);
+    }
+
+    .footer-nav-link {
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .fnl-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .fnl-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-weight: 300;
+      color: var(--ink);
+      transition: color 0.2s;
+    }
+
+    .footer-nav-link:hover .fnl-title {
+      color: var(--plum);
+    }
+
+    /* footer */
+    footer {
+      background: var(--ink);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.35);
+    }
+
+    footer a {
+      color: rgba(255, 255, 255, 0.35);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    footer a:hover {
+      color: var(--plum-pale);
+    }
+
+    /* reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      nav { padding: 16px 24px; }
+      .nav-links, nav .lang-toggle { display: none; }
+      .nav-burger { display: flex; }
+
+      .case-hero {
+        grid-template-columns: 1fr;
+      }
+
+      .case-hero-left {
+        padding: 120px 24px 60px;
+      }
+
+      .case-hero-right {
+        padding: 40px 24px 60px;
+      }
+
+      .hero-stats-grid {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .case-meta-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 32px;
+      }
+
+      .case-section {
+        padding: 64px 24px;
+      }
+
+      .cs-title {
+        margin-bottom: 32px;
+      }
+
+      .cs-body-text {
+        margin-bottom: 20px;
+      }
+
+      .cs-2col {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .process-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .process-card {
+        border-radius: 0 !important;
+      }
+
+      .process-card:first-child {
+        border-radius: 16px 16px 0 0 !important;
+      }
+
+      .process-card:last-child {
+        border-radius: 0 0 16px 16px !important;
+      }
+
+      .process-card::after {
+        display: none;
+      }
+
+      .stack-section {
+        padding: 64px 24px;
+      }
+
+      .tools-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tool-card:first-child,
+      .tool-card:nth-child(2),
+      .tool-card:nth-child(3),
+      .tool-card:last-child {
+        border-radius: 4px;
+      }
+
+      .case-cta {
+        padding: 48px 24px;
+      }
+
+      .case-footer-nav {
+        padding: 40px 24px;
+        flex-direction: column;
+        gap: 32px;
+      }
+
+      footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        padding: 24px;
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      .case-meta-row {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+    }
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 280ms; }
+    nav { view-transition-name: navbar; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.01ms !important; }
+    }
+    .hero-shot { width: 100%; height: 100%; object-fit: contain; padding: 32px; display: block; position: absolute; inset: 0; }
+    .case-hero-right { background: #4a2560; }
+    .showcase-full img { height: auto; }
+    .case-hero-title { margin-bottom: 20px; }
+    @media (max-width: 900px) { .case-hero-right { min-height: 0; aspect-ratio: 16/10; } }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+<nav id="navbar">
+  <a href="index.html" class="nav-name">Giuliana Lopes Galvão</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-link active"><span class="pt-inline">Serviços</span><span class="en-inline">Services</span></a></li>
+    <li><a href="about.html" class="nav-link"><span class="pt-inline">Sobre</span><span class="en-inline">About</span></a></li>
+    <li><a href="recrutadores.html" class="nav-link"><span class="pt-inline">Recrutadores</span><span class="en-inline">Recruiters</span></a></li>
+    <li>
+      <a href="index.html#contato" class="btn-nav-cta">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5z"/></svg>
+        <span class="pt-inline">Vamos conversar</span>
+        <span class="en-inline">Let's talk</span>
+      </a>
+    </li>
+  </ul>
+  <div class="lang-toggle">
+    <button class="lang-btn" onclick="setLang('pt')">PT</button>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMobileMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <a href="index.html" class="active" onclick="closeMobileMenu()"><span class="pt-inline">Serviços</span><span class="en-inline">Services</span></a>
+  <a href="about.html"><span class="pt-inline">Sobre</span><span class="en-inline">About</span></a>
+  <a href="recrutadores.html"><span class="pt-inline">Recrutadores</span><span class="en-inline">Recruiters</span></a>
+  <a href="index.html#contato" class="btn-nav-cta" onclick="closeMobileMenu()">
+    <span class="pt-inline">Vamos conversar</span>
+    <span class="en-inline">Let's talk</span>
+  </a>
+  <div class="lang-toggle">
+    <button class="lang-btn" onclick="setLang('pt')">PT</button>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+  </div>
+</div>
+
+  <main>
+<header class="case-hero"><div class="case-hero-left"><a href="index.html#trabalhos" class="case-back"><span class="en-inline">&larr; Home</span><span class="pt-inline">&larr; Início</span></a><div class="case-tag-row"><span class="ctag ctag-service"><span class="en-inline">Visual identity</span><span class="pt-inline">Identidade visual</span></span><span class="ctag ctag-service"><span class="en-inline">Sites &amp; platforms</span><span class="pt-inline">Sites e plataformas</span></span><span class="ctag"><span class="en-inline">Data visualization</span><span class="pt-inline">Visualização de dados</span></span></div><div class="case-hero-eyebrow"><span class="en-inline">Own product &middot; In testing</span><span class="pt-inline">Produto próprio &middot; Em teste</span></div><h1 class="case-hero-title"><span class="en">Stellanum.<br><em>A map for making your own decisions.</em></span><span class="pt">Stellanum.<br><em>Um mapa para decidir por conta própria.</em></span></h1><p class="case-hero-subtitle"><span class="en">Numerology and astrology in two personal reports: one about you and money, the other about your places in the world.</span><span class="pt">Numerologia e astrologia em dois relatórios pessoais: um sobre você e o dinheiro, outro sobre os seus lugares no mundo.</span></p><div class="case-meta-row"><div class="case-meta-item"><div class="case-meta-label"><span class="en-inline">Client</span><span class="pt-inline">Cliente</span></div><div class="case-meta-value"><span class="en-inline">Own product</span><span class="pt-inline">Produto próprio</span></div></div>
+<div class="case-meta-item"><div class="case-meta-label"><span class="en-inline">Year</span><span class="pt-inline">Ano</span></div><div class="case-meta-value">2026</div></div>
+<div class="case-meta-item"><div class="case-meta-label"><span class="en-inline">My role</span><span class="pt-inline">Minha função</span></div><div class="case-meta-value"><span class="en-inline">Product, UX/UI, code</span><span class="pt-inline">Produto, UX/UI, código</span></div></div>
+<div class="case-meta-item"><div class="case-meta-label"><span class="en-inline">Visual identity</span><span class="pt-inline">Identidade visual</span></div><div class="case-meta-value"><span class="en-inline">Co-created with Pablo</span><span class="pt-inline">Cocriada com o Pablo</span></div></div>
+<div class="case-meta-item"><div class="case-meta-label"><span class="en-inline">Tools</span><span class="pt-inline">Ferramentas</span></div><div class="case-meta-value">Claude, HTML/CSS/JS, Python</div></div>
+</div></div><div class="case-hero-right"><img class="hero-shot" src="cases/stellanum/mock.png" alt="The report cover, the Stellanum site and the interactive world map on two phones" width="1600" height="1000"></div></header>
+<div class="case-body">
+<section class="case-section reveal">
+<div class="cs-label"><span class="en-inline">01 &middot; The problem</span><span class="pt-inline">01 &middot; O problema</span></div>
+<h2 class="cs-title"><span class="en">A reading that could<br><em>be anyone&rsquo;s.</em></span><span class="pt">Uma leitura que podia<br><em>ser de qualquer um.</em></span></h2>
+<div class="cs-2col"><div>
+<p class="cs-body-text en">Ready-made horoscopes and numerology fit everyone, so they say little about anyone. And many promise to know the future.</p>
+<p class="cs-body-text pt">Horóscopo e numerologia prontos servem pra todo mundo, então dizem pouco sobre alguém. E muitos prometem saber o futuro.</p>
+
+<p class="cs-body-text en">Stellanum starts from the person's own answers and says up front what it is not: <strong>not a prediction, not therapy, not science.</strong></p>
+<p class="cs-body-text pt">A Stellanum parte das respostas da pessoa e avisa logo o que não é: <strong>não é previsão, não é terapia, não é ciência.</strong></p>
+
+</div><div class="callout"><p><span class="en">We hand over the map. <em>The choice is yours.</em></span><span class="pt">A gente entrega o mapa. <em>A escolha é sua.</em></span></p></div></div>
+</section>
+<section class="case-section reveal">
+<div class="cs-label"><span class="en-inline">02 &middot; Brand</span><span class="pt-inline">02 &middot; Marca</span></div>
+<h2 class="cs-title"><span class="en">A sun<br><em>that looks back.</em></span><span class="pt">Um sol<br><em>que olha de volta.</em></span></h2>
+<p class="cs-body-text en">Pablo and I created the visual identity together. The symbol joins the sun with an open eye: the person who looks at the map is the one who decides.</p>
+<p class="cs-body-text pt">A identidade visual eu criei junto com o Pablo. O símbolo une o sol a um olho aberto: quem olha o mapa é quem decide.</p>
+
+<p class="cs-body-text en">Almost-black purple and flat gold, with no shine effects. On the site, the eye follows the cursor.</p>
+<p class="cs-body-text pt">Roxo quase preto e dourado liso, sem efeito de brilho. No site, o olho acompanha o cursor.</p>
+
+<div class="showcase-full" style="margin-top:48px;"><img src="cases/stellanum/marca.png" alt="Stellanum logo on dark and on white, with the five brand colors" width="1600" height="1000" loading="lazy"></div><p class="showcase-caption"><span class="en-inline">Visual identity by Giuliana Lopes Galvão and Pablo</span><span class="pt-inline">Identidade visual de Giuliana Lopes Galvão e Pablo</span></p>
+
+</section>
+<section class="case-section reveal">
+<div class="cs-label"><span class="en-inline">03 &middot; Life Axis</span><span class="pt-inline">03 &middot; Eixo de Vida</span></div>
+<h2 class="cs-title"><span class="en">192 lines<br><em>you can actually read.</em></span><span class="pt">192 linhas<br><em>que dá pra ler.</em></span></h2>
+<p class="cs-body-text en">At the moment someone is born, each planet draws lines across the Earth. All at once, they become a tangle. So the main ones stay soft in the background, and only what matters to the chosen city lights up.</p>
+<p class="cs-body-text pt">Na hora em que alguém nasce, cada planeta desenha linhas pela Terra. Todas de uma vez viram um emaranhado. Por isso as principais ficam suaves no fundo, e só acende o que importa pra cidade escolhida.</p>
+
+<p class="cs-body-text en">The positions are really calculated, from the date, time and city of birth. <strong>If no line passes by a city, the reading says so.</strong></p>
+<p class="cs-body-text pt">As posições são calculadas de verdade, a partir da data, hora e cidade de nascimento. <strong>Se não passa linha por uma cidade, a leitura diz isso.</strong></p>
+
+<div class="showcase-full" style="margin-top:48px;"><img src="cases/stellanum/eixo.png" alt="Interactive world map with planetary lines and the reading for Madrid" width="1600" height="1000" loading="lazy"></div><p class="showcase-caption"><span class="en-inline">The interactive map. The person in the demo is made up.</span><span class="pt-inline">O mapa interativo. A pessoa da demonstração é inventada.</span></p>
+
+</section>
+<section class="case-section reveal">
+<div class="cs-label"><span class="en-inline">04 &middot; Prosperity Map</span><span class="pt-inline">04 &middot; Mapa de Prosperidade</span></div>
+<h2 class="cs-title"><span class="en">A report<br><em>that ends in something to do.</em></span><span class="pt">Um relatório<br><em>que termina em algo pra fazer.</em></span></h2>
+<p class="cs-body-text en">15 to 20 pages in PDF that cross numbers, birth chart and answers. At the end come practical steps, small enough to start this week.</p>
+<p class="cs-body-text pt">De 15 a 20 páginas em PDF que cruzam números, mapa natal e respostas. No fim vêm passos práticos, pequenos o bastante pra começar nesta semana.</p>
+
+<div class="showcase-full" style="margin-top:48px;"><img src="cases/stellanum/paginas.png" alt="Four pages of the Prosperity Map demo: numbers, birth chart, a money block and areas of life" width="1600" height="640" loading="lazy"></div><p class="showcase-caption"><span class="en-inline">Four pages of the demo</span><span class="pt-inline">Quatro páginas da demonstração</span></p>
+
+</section>
+<section class="case-section reveal">
+<div class="cs-label"><span class="en-inline">05 &middot; Form</span><span class="pt-inline">05 &middot; Formulário</span></div>
+<h2 class="cs-title"><span class="en">Good questions<br><em>make a good reading.</em></span><span class="pt">Pergunta boa<br><em>faz leitura boa.</em></span></h2>
+<div class="process-cards"><div class="process-card"><div class="process-num">01</div><div class="process-name"><span class="en-inline">Birth first</span><span class="pt-inline">Nascimento primeiro</span></div><p class="process-desc"><span class="en-inline">Before paying, only what is needed to calculate. The long questions come later.</span><span class="pt-inline">Antes de pagar, só o que é preciso pra calcular. As perguntas longas vêm depois.</span></p></div><div class="process-card"><div class="process-num">02</div><div class="process-name"><span class="en-inline">Different questions</span><span class="pt-inline">Perguntas diferentes</span></div><p class="process-desc"><span class="en-inline">The Map asks about money and family. The Life Axis asks about places, what recharges you and what you cannot stand.</span><span class="pt-inline">O Mapa pergunta de dinheiro e família. O Eixo pergunta de lugares, do que recarrega e do que você não aguenta.</span></p></div><div class="process-card"><div class="process-num">03</div><div class="process-name"><span class="en-inline">Nothing twice</span><span class="pt-inline">Nada duas vezes</span></div><p class="process-desc"><span class="en-inline">Whoever buys the second report does not fill in their birth details again.</span><span class="pt-inline">Quem compra o segundo relatório não preenche os dados de nascimento de novo.</span></p></div></div>
+<div class="showcase-full" style="margin-top:48px;"><img src="cases/stellanum/pedido.png" alt="Three phones with the order form: birth details, the main question and what recharges you" width="1600" height="1000" loading="lazy"></div><p class="showcase-caption"><span class="en-inline">Three moments of the form</span><span class="pt-inline">Três momentos do formulário</span></p>
+
+</section>
+<section class="case-section reveal">
+<div class="cs-label"><span class="en-inline">06 &middot; Today</span><span class="pt-inline">06 &middot; Hoje</span></div>
+<h2 class="cs-title"><span class="en">In testing,<br><em>and we say so.</em></span><span class="pt">Em teste,<br><em>e a gente avisa.</em></span></h2>
+<p class="cs-body-text en">The brand, the site in two languages, the form and both demos are ready. <strong>It has not started selling yet, so there are no results to show.</strong> Next come payment and automatic production, with a person reviewing every reading before it goes out.</p>
+<p class="cs-body-text pt">A marca, o site em dois idiomas, o formulário e as duas demonstrações estão prontos. <strong>Ainda não começou a vender, então não tem resultado pra mostrar.</strong> Agora vêm o pagamento e a produção automática, com uma pessoa revisando cada leitura antes de enviar.</p>
+
+</section>
+</div>
+
+    <!-- CTA -->
+    <div class="case-cta">
+      <div class="case-cta-text">
+        <div class="case-cta-label"><span class="en-inline">Have a product to get off the ground?</span><span class="pt-inline">Tem um produto pra tirar do papel?</span></div>
+        <div class="case-cta-title">
+          <span class="en">Need something like this? <em>Let's talk.</em></span>
+          <span class="pt">Precisa de algo parecido? <em>Vamos conversar.</em></span>
+        </div>
+      </div>
+      <div class="case-cta-links">
+        <a href="index.html#contato" class="cta-btn white"><span class="en-inline">Tell me about your project</span><span class="pt-inline">Me conta seu projeto</span> &rarr;</a>
+        <a href="https://wa.me/5511993862967" target="_blank" rel="noopener" class="cta-btn outline">WhatsApp &nearr;</a>
+      </div>
+    </div>
+
+    <!-- FOOTER NAV -->
+    <div class="case-footer-nav">
+      <a href="salina-case.html" class="footer-nav-link">
+        <span class="fnl-label">&larr; <span class="en-inline">Previous</span><span class="pt-inline">Anterior</span></span>
+        <span class="fnl-title">Salina</span>
+      </a>
+      <a href="nudge-case.html" class="footer-nav-link" style="text-align:right;">
+        <span class="fnl-label"><span class="en-inline">Next</span><span class="pt-inline">Pr&oacute;ximo</span> &rarr;</span>
+        <span class="fnl-title">Nudge</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Giuliana Lopes Galv&atilde;o</p>
+  </footer>
+
+  <script>
+    // ─── LANG TOGGLE ───
+    let currentLang = 'en';
+    function setLang(lang) {
+      currentLang = lang;
+      document.body.classList.toggle('lang-pt', lang === 'pt');
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent === lang.toUpperCase());
+      });
+      localStorage.setItem('lang', lang);
+    }
+    const savedLang = localStorage.getItem('lang');
+    setLang(savedLang || 'pt');
+
+    // SCROLL REVEAL
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => observer.observe(el));
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.reveal').forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          el.classList.add('visible');
+        }
+      });
+    });
+    function toggleMobileMenu() {
+      document.getElementById('nav-mobile').classList.toggle('open');
+    }
+    function closeMobileMenu() {
+      document.getElementById('nav-mobile').classList.remove('open');
+    }
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40);
+    });
+  </script>
+</body>
+
+</html>

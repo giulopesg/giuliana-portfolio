@@ -23,6 +23,7 @@ export default defineConfig({
         solanaWtf:      resolve(__dirname, 'solana-wtf-case.html'),
         nudge:          resolve(__dirname, 'nudge-case.html'),
         salina:         resolve(__dirname, 'salina-case.html'),
+        stellanum:      resolve(__dirname, 'stellanum-case.html'),
         salinaLoja:     resolve(__dirname, 'salina/index.html'),
         recrutadores:   resolve(__dirname, 'recrutadores.html'),
       }
