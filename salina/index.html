@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Salina, concept product page · Giuliana Lopes Galvão</title>
+<meta name="description" content="Concept project: a mobile-first product page for a made-up electrolyte drink brand, with a working cart and design notes.">
+<meta name="author" content="Giuliana Lopes Galvão">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.giulopesgalvao.com.br/salina-case.html">
+<meta property="og:title" content="Salina, a concept product page by Giuliana Lopes Galvão">
+<meta property="og:image" content="https://www.giulopesgalvao.com.br/cases/salina/capa.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--c:#ff8fab;--d:#5c0f33;--l:#ffe3ea;--m:#f45f86;--salt:#fffdfb}
+:root[data-f=lime]{--c:#cfe45c;--d:#17402f;--l:#f1f8cc;--m:#93b524}
+:root[data-f=mix]{--c:#8adbd0;--d:#0b3b44;--l:#dcf5f1;--m:#2aa79b}
+:root[data-f=passion]{--c:#ffc64a;--d:#5b2a06;--l:#fff0cc;--m:#f08a1c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--salt);color:var(--d);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;transition:color .3s}
+h1,h2,h3,.logo{font-family:Gabarito,Figtree,sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,50px)}p{margin:0;max-width:62ch}
+button,input,summary{font:inherit;color:inherit}button,summary,label{cursor:pointer}
+:focus-visible{outline:3px solid var(--d);outline-offset:3px}
+.w{max-width:1200px;margin:auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(48px,7vw,92px)}
+.go{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;min-height:58px;border:0;border-radius:18px;background:var(--d);color:#fff;font-weight:700;font-size:18px;padding:10px 20px;text-decoration:none;transition:background .3s,transform .1s}.go:active{transform:scale(.985)}
+.note{display:none;background:#fff;color:#1d1d1f;border:2px dashed #1d1d1f;border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.45;margin-top:14px;max-width:62ch}.notes .note{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.strip{background:#1d1d1f;color:#fff;font-size:14px}.strip .w{display:flex;gap:6px 18px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:6px}
+.strip button{background:#fff;color:#1d1d1f;border:0;border-radius:99px;min-height:44px;padding:4px 16px;font-weight:600}
+.top{position:sticky;top:0;z-index:5;background:var(--c);transition:background .3s}.top .w{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font-size:29px;letter-spacing:-.02em;color:inherit;text-decoration:none}
+.top nav{display:flex;gap:26px;align-items:center}.top nav a{color:inherit;text-decoration:none;font-weight:600}
+.bag{background:var(--d);color:#fff;border:0;border-radius:99px;min-height:44px;padding:0 18px;font-weight:700}
+@media(max-width:700px){.top nav a{display:none}}
+</style>
+<div class="strip"><div class="w"><span>Concept project by Giuliana Lopes Galvão. Salina is a made-up brand; formula and prices are samples.</span><button id="nt" aria-pressed="false">Show design notes</button></div></div>
+<header class="top"><div class="w"><a class="logo" href="#buy">salina</a><nav><a href="#inside">What's inside</a><a href="#how">How to use</a><a href="#faq">Questions</a><button class="bag" id="bag">Cart (<span id="n">0</span>)</button></nav></div></header>
+
+<style>
+.hero{background:var(--c);transition:background .3s;padding-bottom:clamp(36px,5vw,72px)}
+.hero .w{display:grid;gap:22px 56px}
+.pic{position:relative;margin-inline:calc(-1*max(5vw,18px));overflow:hidden}.pic svg{display:block;width:100%;height:min(50vh,390px)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:100%}.gal svg{flex:0 0 100%;scroll-snap-align:start}.th{position:absolute;left:0;right:0;bottom:12px;display:flex;gap:6px;justify-content:center}.th button{border:0;border-radius:99px;min-height:44px;padding:0 16px;background:#ffffffd9;color:var(--d);font-weight:700;font-size:15px}.th [aria-current=true]{background:var(--d);color:#fff}
+.buy h1{font-size:clamp(35px,5vw,52px)}.buy>p{margin-top:10px;font-size:18px}
+fieldset{border:0;margin:20px 0 0;padding:0}legend{padding:0;font-weight:700;margin-bottom:8px}
+.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.op{position:relative;display:block}.op input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.op span{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:56px;height:100%;border-radius:16px;background:var(--l);border:2.5px solid transparent;padding:8px 6px;font-weight:700;line-height:1.2;transition:background .3s}.op small{font-weight:500;font-size:14px}
+.op input:checked+span{background:#fff;border-color:var(--d)}.op input:focus-visible+span{outline:3px solid var(--d);outline-offset:3px}
+.dot{width:20px;height:20px;border-radius:50%;margin-bottom:4px}
+.two,.four{grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:1100px){.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.buy .go{margin-top:20px}.under{font-size:15px;margin-top:10px!important;text-align:center;max-width:none!important}
+@media(min-width:860px){.hero .w{grid-template-columns:1.05fr 1fr;align-items:center}.pic{margin:0 0 0 calc(-1*(max(5vw,18px) + max(0px,(100vw - 1200px)/2)));align-self:stretch}.pic svg{height:100%;min-height:640px}.hero{padding-bottom:0}.buy{padding-block:36px}}
+</style>
+<main>
+<section class="hero" id="buy"><div class="w">
+<div class="pic"><div class="gal" id="gal" tabindex="0" aria-label="Product pictures"><svg viewBox="0 0 600 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A pouch of Salina drink mix with two sticks, lying on salt ponds seen from above">
+<defs><linearGradient id="pg" x1="0" x2="1"><stop offset="0" stop-color="#fff"/><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="var(--l)"/></linearGradient><clipPath id="pc"><path d="M178 84h236q8 0 9 8l14 372q0 14-14 14H169q-14 0-14-14L169 92q1-8 9-8z"/></clipPath></defs>
+<rect width="600" height="560" fill="var(--c)"/>
+<g stroke="#fffdfb" stroke-width="9" stroke-linejoin="round">
+<path d="M-20-20H150L118 130-20 158z" fill="var(--m)"/><path d="M150-20H340L352 96 118 130z" fill="var(--l)"/><path d="M340-20H620V70L352 96z" fill="var(--c)"/><path d="M-20 158L118 130 150 330-20 352z" fill="var(--c)"/><path d="M118 130L352 96 620 70V262L150 330z" fill="var(--m)" fill-opacity=".72"/><path d="M-20 352L150 330 176 580H-20z" fill="var(--l)"/><path d="M150 330L420 291 446 580H176z" fill="var(--c)"/><path d="M420 291L620 262V580H446z" fill="var(--m)"/></g>
+<g fill="#fff" opacity=".9"><circle cx="70" cy="232" r="4"/><circle cx="92" cy="252" r="3"/><circle cx="54" cy="262" r="2.5"/><circle cx="520" cy="60" r="4"/><circle cx="498" cy="44" r="2.5"/><circle cx="60" cy="470" r="4"/><circle cx="84" cy="486" r="3"/></g>
+<path d="M196 104h236q8 0 9 8l22 380q0 14-14 14H187q-14 0-14-14z" fill="var(--d)" opacity=".28"/>
+<path d="M178 84h236q8 0 9 8l14 372q0 14-14 14H169q-14 0-14-14L169 92q1-8 9-8z" fill="url(#pg)"/>
+<g clip-path="url(#pc)"><g stroke="#fff" stroke-width="6"><path d="M140 306L260 286 278 390 140 408z" fill="var(--m)"/><path d="M260 286L450 262V366L278 390z" fill="var(--c)"/><path d="M140 408L278 390 292 490H140z" fill="var(--c)"/><path d="M278 390L450 366V490H292z" fill="var(--d)"/></g><path d="M150 112H440" stroke="var(--d)" stroke-opacity=".22" stroke-width="3" stroke-dasharray="7 6"/></g>
+<circle cx="296" cy="99" r="7" fill="var(--c)"/>
+<g fill="var(--d)" font-family="Gabarito,sans-serif" font-weight="800"><text x="192" y="184" font-size="62" letter-spacing="-2">salina</text><text x="194" y="218" font-size="21" font-weight="600" id="pf">Hibiscus</text><text x="194" y="244" font-size="16" font-weight="600">Electrolyte drink mix</text></g>
+<text x="308" y="446" fill="#fff" font-family="Gabarito,sans-serif" font-weight="800" font-size="22"><tspan id="ps">30</tspan> sticks</text>
+<g id="st"><g transform="translate(468 214) rotate(13)"><rect x="9" y="12" width="50" height="252" rx="5" fill="var(--d)" opacity=".28"/><rect width="50" height="252" rx="5" fill="#fff"/><path d="M0 128L50 116V247q0 5-5 5H5q-5 0-5-5z" fill="var(--c)"/><path d="M0 14H50M0 238H50" stroke="var(--d)" stroke-opacity=".3" stroke-width="2" stroke-dasharray="4 4"/><text transform="translate(34 108) rotate(-90)" font-family="Gabarito,sans-serif" font-weight="800" font-size="27" fill="var(--d)">salina</text></g>
+<g transform="translate(66 286) rotate(-11)"><rect x="9" y="12" width="50" height="232" rx="5" fill="var(--d)" opacity=".28"/><rect width="50" height="232" rx="5" fill="var(--d)"/><path d="M0 118L50 106V227q0 5-5 5H5q-5 0-5-5z" fill="var(--m)"/><text transform="translate(34 98) rotate(-90)" font-family="Gabarito,sans-serif" font-weight="800" font-size="25" fill="#fff">salina</text></g></g>
+</svg><svg viewBox="0 0 600 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Sample nutrition label for one stick"><rect width="600" height="560" fill="var(--m)"/><path d="M-20 420L620 300V580H-20z" fill="var(--c)"/><g transform="translate(42 14) scale(.86)"><rect x="164" y="54" width="300" height="462" fill="var(--d)" opacity=".28"/><rect x="150" y="40" width="300" height="462" fill="#fff"/><g fill="var(--d)" font-family="Figtree,sans-serif"><text x="172" y="88" font-family="Gabarito,sans-serif" font-weight="800" font-size="33">Nutrition facts</text><text x="172" y="116" font-size="17">Serving size 1 stick (5 g)</text><rect x="172" y="130" width="256" height="9"/><text x="172" y="176" font-family="Gabarito,sans-serif" font-weight="800" font-size="29">Calories</text><text x="428" y="176" text-anchor="end" font-family="Gabarito,sans-serif" font-weight="800" font-size="36">10</text><rect x="172" y="190" width="256" height="5"/><text x="428" y="216" text-anchor="end" font-size="15" font-weight="600">% daily value</text><text x="172" y="248" font-size="18"><tspan font-weight="700">Sodium</tspan> 500 mg</text><text x="428" y="248" text-anchor="end" font-size="18" font-weight="700">22%</text><rect x="172" y="260" width="256" height="1.500"/><text x="172" y="288" font-size="18"><tspan font-weight="700">Total carbohydrate</tspan> 2 g</text><text x="428" y="288" text-anchor="end" font-size="18" font-weight="700">1%</text><rect x="172" y="300" width="256" height="1.500"/><text x="172" y="328" font-size="18"><tspan font-weight="700">Total sugars</tspan> 0 g</text><text x="428" y="328" text-anchor="end" font-size="18" font-weight="700"></text><rect x="172" y="340" width="256" height="1.500"/><text x="172" y="368" font-size="18"><tspan font-weight="700">Magnesium</tspan> 60 mg</text><text x="428" y="368" text-anchor="end" font-size="18" font-weight="700">14%</text><rect x="172" y="380" width="256" height="1.500"/><text x="172" y="408" font-size="18"><tspan font-weight="700">Potassium</tspan> 200 mg</text><text x="428" y="408" text-anchor="end" font-size="18" font-weight="700">4%</text><rect x="172" y="420" width="256" height="1.500"/><rect x="172" y="430" width="256" height="9"/><text x="172" y="464" font-size="15">Sample label for a concept project.</text><text x="172" y="484" font-size="15">Not a real product.</text></g></g></svg><svg viewBox="0 0 600 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A bottle of water with the mix dissolving, next to an open stick"><rect width="600" height="560" fill="var(--l)"/><circle cx="318" cy="250" r="214" fill="var(--c)"/><rect y="452" width="600" height="110" fill="var(--m)"/><path d="M196 470h270l60 34H226z" fill="var(--d)" opacity=".25"/><g><rect x="252" y="58" width="96" height="50" rx="9" fill="var(--d)"/><path d="M262 112h76q46 34 46 92v242q0 28-28 28H244q-28 0-28-28V204q0-58 46-92z" fill="#fff" opacity=".9"/><path d="M228 230q36-20 72 0t72 0v210q0 22-22 22H250q-22 0-22-22z" fill="var(--m)"/><path d="M228 230q36-20 72 0t72 0v40q-36 22-72 0t-72 0z" fill="var(--c)"/><path d="M244 200q0-40 30-62" stroke="#fff" stroke-width="9" stroke-linecap="round" fill="none"/><g fill="#fff"><circle cx="270" cy="320" r="5"/><circle cx="322" cy="296" r="4"/><circle cx="340" cy="362" r="6"/><circle cx="288" cy="396" r="4"/><circle cx="306" cy="344" r="3"/></g></g><g transform="translate(420 268) rotate(9)"><rect x="8" y="10" width="54" height="204" rx="4" fill="var(--d)" opacity=".28"/><path d="M0 8l7-8 7 8 7-8 7 8 7-8 7 8 7-8 5 8v192q0 5-5 5H5q-5 0-5-5z" fill="#fff"/><path d="M0 112l54-14v102q0 5-5 5H5q-5 0-5-5z" fill="var(--c)"/><text transform="translate(37 100) rotate(-90)" font-family="Gabarito,sans-serif" font-weight="800" font-size="26" fill="var(--d)">salina</text></g></svg></div><div class="th" id="th"><button type="button" aria-current="true">Pack</button><button type="button">Label</button><button type="button">In use</button></div></div>
+<form class="buy" id="f">
+<h1 id="h">Water, with a pinch of the sea</h1>
+<p>Sea salt, real fruit and no sugar, in a stick that fits your pocket.</p>
+<div class="note"><b>One screen, one decision.</b> On a phone the product, the promise and the first choice all show before any scrolling. The paragraph answers "what is it" in one breath, because ad traffic arrives cold.</div>
+<fieldset><legend>Flavor</legend><div class="row four" id="fl"></div><p id="mx" style="font-size:15px;margin-top:8px" hidden></p></fieldset>
+<div class="note"><b>The whole page takes the flavor's color.</b> The shopper sees that the tap worked without reading anything, and the same template serves a separate ad for each flavor. The mixed pack is there for first-time buyers: LMNT, a big brand in this category, sells one too, because nobody wants 30 sticks of a flavor they haven't tried.</div>
+<fieldset><legend>Pack</legend><div class="row" id="pk"></div></fieldset>
+<fieldset><legend>Delivery</legend><div class="row two" id="dl"></div></fieldset>
+<div class="note"><b>Price per stick, not just the total.</b> It makes the bigger pack easy to compare. Baymard's research found that 86% of stores leave the unit price out of their product lists. The sample prices sit close to the real market, where a stick costs around $1.30 to $1.70 in small packs. The 30 pack comes selected. The subscription is offered but never preselected, since a surprise charge costs trust and brings refunds.</div>
+<button class="go" type="submit">Add to cart <span id="pr"></span></button>
+<p class="under">Free US shipping over $35. Cancel a subscription anytime.</p>
+</form>
+</div></section>
+
+<style>
+.facts{background:var(--d);color:#fff;transition:background .3s}.facts .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-block:clamp(24px,3.5vw,40px)}
+.facts b{display:block;font:800 clamp(29px,5.4vw,58px)/1 Gabarito,sans-serif;color:var(--c)}.facts span{font-size:clamp(15px,1.6vw,18px);line-height:1.3;display:block;margin-top:6px}
+</style>
+<section class="facts" aria-label="Key facts per stick"><div class="w"><div><b>500 mg</b><span>sodium from sea salt</span></div><div><b>0 g</b><span>sugar</span></div><div><b>10 kcal</b><span>per stick</span></div></div></section>
+
+<style>
+.in{display:grid;gap:36px 72px}.in li{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:16px 0}.in ul,.how ol{list-style:none;margin:0;padding:0}
+.in li b{font:800 22px/1.1 Gabarito,sans-serif}.in li i{font-style:normal;font-weight:700}.in li p{grid-column:1/-1;font-size:16px}
+.bar{grid-column:1/-1;height:16px;border-radius:9px;background:var(--l)}.bar u{display:block;height:100%;border-radius:9px;background:var(--m);transition:background .3s}
+.in h2+p{margin-top:16px;font-size:18px}.full{margin-top:22px!important;font-size:16px}
+@media(min-width:860px){.in{grid-template-columns:.8fr 1fr;align-items:start}}
+</style>
+<section class="band" id="inside"><div class="w in"><div><h2>Five things. You can read all of them.</h2><p>Three minerals, dried fruit and a little stevia. No colors, no flavors made in a lab.</p>
+<p class="full"><b>Full list, <span id="ff">hibiscus</span>:</b> sea salt, potassium citrate, magnesium citrate, <span id="fi">hibiscus powder</span>, stevia leaf extract.</p>
+<div class="note"><b>Handle the doubt early.</b> With supplements the first objection is "what is in this?". The label becomes a picture you can read in five seconds, right after the buy box. The bars show share of the daily value, so 60 mg of magnesium doesn't look bigger or smaller than it is.</div></div>
+<ul><li><b>Sodium</b><i>500 mg</i><div class="bar"><u style="width:22%"></u></div><p>22% of the daily value</p></li><li><b>Magnesium</b><i>60 mg</i><div class="bar"><u style="width:14%"></u></div><p>14% of the daily value</p></li><li><b>Potassium</b><i>200 mg</i><div class="bar"><u style="width:4%"></u></div><p>4% of the daily value</p></li></ul></div></section>
+
+<style>
+.how{background:var(--l);transition:background .3s}.how ol{display:grid;gap:28px;margin-top:32px}.how li{display:grid;grid-template-columns:112px 1fr;gap:18px;align-items:center}.how svg{width:100%;display:block}.how h3{font-size:25px;margin-bottom:6px}
+@media(min-width:760px){.how ol{grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}.how li{grid-template-columns:1fr;align-items:start}.how svg{max-width:210px}}
+</style>
+<section class="band how" id="how"><div class="w"><h2>Tear, pour, shake</h2><ol>
+<li><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="var(--c)"/><g transform="rotate(14 60 60)"><rect x="45" y="36" width="30" height="66" rx="3" fill="#fff"/><path d="M45 70l30-7v36q0 3-3 3H48q-3 0-3-3z" fill="var(--m)"/><path d="M45 28l5-5 5 5 5-5 5 5 5-5 5 5V14H45z" fill="#fff" transform="rotate(24 75 28)"/></g></svg><div><h3>Tear one stick</h3><p>It opens by hand, so it works at a trailhead or a desk.</p></div></li>
+<li><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="var(--c)"/><path d="M40 50h40l-5 50q-1 5-6 5H51q-5 0-6-5z" fill="#fff"/><path d="M42.500 70h35l-3 28q-1 4-5 4h-19q-4 0-5-4z" fill="var(--m)"/><rect x="66" y="8" width="17" height="36" rx="2" fill="var(--d)" transform="rotate(38 74 26)"/><g fill="var(--d)"><circle cx="61" cy="46" r="2.200"/><circle cx="58" cy="55" r="2.200"/><circle cx="62" cy="62" r="2.200"/></g></svg><div><h3>Pour into 16 oz of water</h3><p>Cold is best. Use less water if you like it saltier.</p></div></li>
+<li><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="var(--c)"/><g transform="rotate(-18 60 60)"><rect x="50" y="16" width="20" height="13" rx="3" fill="var(--d)"/><path d="M49 31h22q9 7 9 20v44q0 8-8 8H48q-8 0-8-8V51q0-13 9-20z" fill="#fff"/><path d="M44 55q8-5 16 0t16 0v38q0 6-6 6H50q-6 0-6-6z" fill="var(--m)"/></g><path d="M20 44q-5 12 0 24M100 52q5 12 0 24" fill="none" stroke="var(--d)" stroke-width="4" stroke-linecap="round"/></svg><div><h3>Shake and drink</h3><p>Give it ten seconds. A little salt at the bottom is normal.</p></div></li>
+</ol></div></section>
+
+<style>
+.rev{background:var(--m);color:#1d1d1f;transition:background .3s}.rev .w{display:grid;gap:22px 64px}.rev p{font-size:18px}
+@media(min-width:860px){.rev .w{grid-template-columns:1fr 1fr;align-items:center}}
+</style>
+<section class="band rev"><div class="w"><h2>Reviews go here, once there are real ones</h2><div><p>Salina doesn't exist, so there is nobody to quote. On a live store this band holds three short reviews from verified buyers, each about one doubt: the taste, how it dissolves, and whether it is too salty.</p>
+<div class="note"><b>Social proof by objection.</b> Star averages say little on their own. I would tag reviews by the doubt they answer and keep one honest three-star review in view.</div></div></div></section>
+
+<style>
+.faq{display:grid;gap:28px 72px}details{border-bottom:2px solid var(--l)}summary{list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:64px;font-weight:700;font-size:19px;padding:10px 0}summary::-webkit-details-marker{display:none}summary::after{content:"+";font:600 30px/1 Gabarito}details[open] summary::after{content:"–"}details p{padding-bottom:20px}
+@media(min-width:860px){.faq{grid-template-columns:.7fr 1fr}}
+</style>
+<section class="band" id="faq"><div class="w faq"><div><h2>Before you buy</h2><div class="note"><b>Ordered by what stops the sale.</b> Taste first, safety second, returns last. On a live store I would reorder these using support tickets and search terms.</div></div><div>
+<details open><summary>Does it taste salty?</summary><p>A little, the way a margarita rim does. The fruit comes first. If you want it softer, use 20 oz of water.</p></details>
+<details><summary>Who should check with a doctor first?</summary><p>Anyone with high blood pressure, heart or kidney disease, or on a low-sodium diet, and anyone who is pregnant or breastfeeding. One stick has 500 mg of sodium.</p></details>
+<details><summary>How do I pause or cancel a subscription?</summary><p>From the link in every order email, in two taps. We write to you three days before each charge.</p></details>
+<details><summary>What if I don't like it?</summary><p>Tell us within 30 days and we refund your first pack. You don't need to send it back.</p></details>
+</div></div></section>
+
+<style>
+.ab{display:none;background:#fff;color:#1d1d1f;border-top:2px dashed #1d1d1f}.notes .ab{display:block}.ab .w{display:grid;gap:26px}.ab p{margin-top:10px}.ab .row{max-width:620px;margin-top:18px}.ab .op span{background:#eee}.ab .op input:checked+span{background:#fff;border-color:#1d1d1f}
+.end{background:var(--c);transition:background .3s;padding-bottom:120px}.end .w{display:grid;gap:26px 64px;align-items:end}.end .go{max-width:420px}
+footer{margin-top:44px;font-size:15px}footer a{color:inherit;font-weight:600}
+@media(min-width:860px){.end .w{grid-template-columns:1fr 420px}.end{padding-bottom:60px}footer{grid-column:1/-1}}
+</style>
+<section class="band ab"><div class="w"><div><h2>What I would test first</h2><p>Two headlines for the same page. A sells the feeling, B sells the facts. My guess is that B wins with cold ad traffic and A with people who already know the brand. I would measure add to cart by source, not only the overall rate.</p><p>Nothing here was measured. This is the reasoning I would bring to a first test.</p>
+<div class="row two" id="ab"></div></div></div></section>
+<section class="band end"><div class="w"><h2>Keep one in your bag</h2><a class="go" href="#buy">Choose your flavor</a><footer>Design and code by Giuliana Lopes Galvão, 2026. Concept project, nothing here is for sale.<br><a href="/salina-case.html">Read the case study</a></footer></div></section>
+</main>
+
+<style>
+.stick{position:fixed;inset:auto 0 0;z-index:6;background:#fff;box-shadow:0 -6px 24px #0002;padding:10px max(16px,5vw) calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;align-items:center;transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}.stick.on{transform:none;visibility:visible}.stick div{flex:1;line-height:1.25;font-size:15px}.stick b{display:block;font-size:17px}.stick .go{width:auto;min-height:50px;padding-inline:24px}
+@media(min-width:860px){.stick{display:none}}
+dialog{border:0;padding:0;margin:0 0 0 auto;width:min(430px,100%);height:100%;max-height:none;max-width:none;background:var(--salt);color:var(--d)}dialog::backdrop{background:#0007}
+.cart{display:flex;flex-direction:column;height:100%;padding:20px}.cart header{display:flex;justify-content:space-between;align-items:center}.cart h2{font-size:32px}.x{background:var(--l);border:0;border-radius:99px;min-height:44px;padding:0 18px;font-weight:700}
+#li{flex:1;overflow:auto;margin-block:16px}.it{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:2px solid var(--l)}.sw{height:64px;border-radius:12px}.it small{display:block;font-size:15px}.q{display:flex;align-items:center;gap:4px;margin-top:6px}.q button{width:44px;height:44px;border:0;border-radius:12px;background:var(--l);font-weight:700;font-size:20px}.q span{min-width:28px;text-align:center;font-weight:700}
+.tot{display:flex;justify-content:space-between;font-weight:700;font-size:20px;margin-bottom:4px}.cart .under{margin:0 0 12px!important;text-align:left}
+</style>
+<div class="stick" id="sk"><div><b id="s1"></b><span id="s2"></span></div><button class="go" id="sb">Add to cart</button></div>
+<dialog id="dg" aria-labelledby="ct"><div class="cart"><header><h2 id="ct">Your cart</h2><button class="x" id="cx">Close</button></header><div id="li"></div><div id="ft"><div class="tot"><span>Total</span><span id="tt"></span></div><p class="under" id="sh"></p><button class="go" id="ck">Checkout</button><p class="under" id="cm" role="status"></p></div></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),R=document.documentElement,m=v=>'$'+v.toFixed(2);
+const F={hibiscus:['Hibiscus','#f45f86','hibiscus powder'],lime:['Lime','#93b524','lime juice powder'],mix:['Mixed','conic-gradient(#f45f86 0 33%,#93b524 0 66%,#f08a1c 0)','hibiscus, lime or passion fruit powder'],passion:['Passion fruit','#f08a1c','passion fruit powder']};
+const P={15:21,30:36,60:66},D={once:['One time',1],sub:['Every month',.85]};
+const S={f:'hibiscus',p:'30',d:'once'},C=[];
+const op=(n,v,h)=>`<label class="op"><input type="radio" id="${n}-${v}" name="${n}" value="${v}"${S[n]===v?' checked':''}><span>${h}</span></label>`;
+$('fl').innerHTML=Object.entries(F).map(([k,a])=>op('f',k,`<i class="dot" style="background:${a[1]}"></i>${a[0]}`)).join('');
+$('pk').innerHTML=Object.keys(P).map(k=>op('p',k,`${k} sticks<small id="u${k}"></small>`)).join('');
+$('dl').innerHTML=Object.entries(D).map(([k,a])=>op('d',k,`${a[0]}<small>${k==='sub'?'15% off':'No commitment'}</small>`)).join('');
+$('ab').innerHTML=op('h','a','Headline A<small>The feeling</small>').replace('value','checked value')+op('h','b','Headline B<small>The facts</small>');
+const price=(p,d)=>Math.round(P[p]*D[d][1]*100)/100;
+function draw(){
+ R.dataset.f=S.f;const v=price(S.p,S.d);
+ $('pf').textContent=F[S.f][0];$('ps').textContent=S.p;$('ff').textContent=F[S.f][0].toLowerCase();$('fi').textContent=F[S.f][2];$('mx').hidden=S.f!=='mix';$('mx').textContent=S.p/3+' sticks of each flavor.';
+ $('pr').textContent=m(v);for(const k in P)$('u'+k).textContent=m(price(k,S.d)/k)+' each';
+ $('s1').textContent=F[S.f][0]+', '+S.p+' sticks';$('s2').textContent=m(v)+(S.d==='sub'?' a month':'');
+}
+function cart(){
+ $('n').textContent=C.reduce((a,c)=>a+c.q,0);const t=C.reduce((a,c)=>a+c.q*price(c.p,c.d),0);
+ $('li').innerHTML=C.length?C.map((c,i)=>`<div class="it"><div class="sw" style="background:${F[c.f][1]}"></div><div><b>${F[c.f][0]}</b><small>${c.p} sticks, ${D[c.d][0].toLowerCase()}</small><div class="q"><button data-i="${i}" data-s="-1" aria-label="One less">–</button><span>${c.q}</span><button data-i="${i}" data-s="1" aria-label="One more">+</button></div></div><b>${m(c.q*price(c.p,c.d))}</b></div>`).join(''):'<p>Your cart is empty. Pick a flavor to start.</p>';
+ $('ft').hidden=!C.length;$('tt').textContent=m(t);$('sh').textContent=t>=35?'Free US shipping included.':m(35-t)+' away from free US shipping.';$('cm').textContent='';
+}
+function add(){const o=C.find(c=>c.f===S.f&&c.p===S.p&&c.d===S.d);o?o.q++:C.push({...S,q:1});cart();$('dg').showModal()}
+$('f').addEventListener('change',e=>{S[e.target.name]=e.target.value;draw()});
+$('f').addEventListener('submit',e=>{e.preventDefault();add()});
+$('sb').onclick=add;$('bag').onclick=()=>{cart();$('dg').showModal()};$('cx').onclick=()=>$('dg').close();
+$('dg').addEventListener('click',e=>{if(e.target===$('dg'))$('dg').close()});
+$('li').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=C[b.dataset.i];c.q+=+b.dataset.s;if(c.q<1)C.splice(b.dataset.i,1);cart()});
+$('ck').onclick=()=>$('cm').textContent='This is a concept store, so checkout stops here.';
+$('ab').addEventListener('change',e=>{$('h').textContent=e.target.value==='a'?'Water, with a pinch of the sea':'500 mg of sodium, zero sugar, real fruit'});
+$('nt').onclick=()=>{const on=document.body.classList.toggle('notes');$('nt').setAttribute('aria-pressed',on);$('nt').textContent=on?'Hide design notes':'Show design notes'};
+const io=new IntersectionObserver(([e])=>$('sk').classList.toggle('on',!e.isIntersecting&&e.boundingClientRect.top<0));io.observe(document.querySelector('.buy .go'));
+const G=$('gal'),tb=[...$('th').children];tb.forEach((b,i)=>b.onclick=()=>G.scrollTo({left:i*G.clientWidth,behavior:'smooth'}));G.addEventListener('scroll',()=>{const k=Math.round(G.scrollLeft/G.clientWidth);tb.forEach((b,i)=>b.setAttribute('aria-current',i===k))},{passive:true});G.onkeydown=e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();G.scrollBy({left:d*G.clientWidth,behavior:'smooth'})}};
+draw();cart();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salina · Giuliana Lopes Galvão | Product Page Concept Case</title>
+  <meta name="description"
+    content="Concept project: a mobile-first product page for a made-up electrolyte drink brand. Flavor picker, subscription, cart and a headline test, all working.">
+  <meta name="keywords"
+    content="product page design, e-commerce UX, mobile first, conversion, A/B test, concept project, UX designer, Giuliana Lopes Galvão">
+  <meta name="author" content="Giuliana Lopes Galvão">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.giulopesgalvao.com.br/salina-case.html">
+  <link rel="alternate" hreflang="en" href="https://www.giulopesgalvao.com.br/salina-case.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://www.giulopesgalvao.com.br/salina-case.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.giulopesgalvao.com.br/salina-case.html">
+
+  <!-- Open Graph -->
+  <meta property="og:title"
+    content="Salina · Giuliana Lopes Galvão | Product Page Concept Case">
+  <meta property="og:description"
+    content="Concept project: a mobile-first product page for a made-up electrolyte drink brand. Flavor picker, subscription, cart and a headline test, all working.">
+  <meta property="og:image" content="https://www.giulopesgalvao.com.br/cases/salina/capa.png">
+  <meta property="og:url" content="https://www.giulopesgalvao.com.br/salina-case.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:site_name" content="Giuliana Lopes Galvão — UX Designer Portfolio">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title"
+    content="Salina · Giuliana Lopes Galvão | Product Page Concept Case">
+  <meta name="twitter:description"
+    content="Concept project: a mobile-first product page for a made-up electrolyte drink brand. Flavor picker, subscription, cart and a headline test, all working.">
+  <meta name="twitter:image" content="https://www.giulopesgalvao.com.br/cases/salina/capa.png">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Salina. Product Page Concept Case.",
+      "name": "Salina",
+      "author": {
+        "@type": "Person",
+        "name": "Giuliana Lopes Galvão",
+        "url": "https://www.giulopesgalvao.com.br"
+      },
+      "description": "Concept project: a mobile-first product page for a made-up electrolyte drink brand. Flavor picker, subscription, cart and a headline test, all working.",
+      "datePublished": "2026-12-28",
+      "dateModified": "2026-12-28",
+      "keywords": ["product page design", "e-commerce UX", "mobile first", "A/B test", "concept project"],
+      "image": "https://www.giulopesgalvao.com.br/cases/salina/capa.png",
+      "url": "https://www.giulopesgalvao.com.br/salina-case.html",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.giulopesgalvao.com.br/salina-case.html"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [".case-hero-title", ".case-hero-subtitle", ".cs-title", ".cs-body-text"]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Portfolio",
+          "item": "https://www.giulopesgalvao.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Salina",
+          "item": "https://www.giulopesgalvao.com.br/salina-case.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --plum: #C2345F;
+      --plum-light: #F45F86;
+      --plum-pale: #FFC2D1;
+      --plum-ghost: #FFF0F4;
+      --warm-cream: #FAF7F2;
+      --warm-stone: #EDE8E0;
+      --ink: #1C1917;
+      --ink-soft: #4A4542;
+      --ink-muted: #8A8480;
+      --accent-gold: #C4975A;
+      --white: #FFFFFF;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--warm-cream);
+      color: var(--ink);
+      overflow-x: hidden;
+    }
+
+    /* ── LANG SWITCHING ── */
+    .en {
+      display: block;
+    }
+
+    body:not(.lang-pt) .pt, body:not(.lang-pt) .pt-inline { display: none !important; }
+    body.lang-pt .en, body.lang-pt .en-inline { display: none !important; }
+    .lang-pt .pt { display: block; }
+    .en-inline { display: inline; }
+    .lang-pt .pt-inline { display: inline; }
+
+    /* ── LANG TOGGLE ── */
+    .lang-toggle {
+      display: flex;
+      gap: 2px;
+      border-radius: 20px;
+      padding: 4px;
+    }
+
+    .lang-btn {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      padding: 6px 14px;
+      border-radius: 16px;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--plum);
+      color: var(--white);
+    }
+
+    /* ── NAV ── */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 22px 80px; display: flex; align-items: center; gap: 20px; background: rgba(0,0,0,0.85); backdrop-filter: blur(16px); border-bottom: 1px solid transparent; transition: background 0.4s, padding 0.4s, border-color 0.3s; }
+    nav.scrolled { background: rgba(0,0,0,0.95); padding-top: 14px; padding-bottom: 14px; border-bottom-color: rgba(255,255,255,0.06); }
+    .nav-name { font-family: 'Cormorant Garamond', serif; font-size: 19px; color: rgba(255,255,255,0.9); text-decoration: none; }
+    .nav-links { margin-left: auto; display: flex; gap: 24px; align-items: center; list-style: none; }
+    .nav-link { font-size: 13px; color: rgba(255,255,255,0.6); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
+    .nav-link:hover { color: #D4C8EF; }
+    .nav-link.active { color: #fff; }
+    .btn-nav-cta { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; background: #5ECE8B; color: #0B2A18; padding: 11px 20px; border-radius: 40px; text-decoration: none; min-height: 44px; box-sizing: border-box; transition: all 0.25s; }
+    .btn-nav-cta:hover { background: #4abe79; transform: translateY(-1px); }
+    .btn-nav-cta svg { flex-shrink: 0; }
+    .lang-toggle { display: flex; gap: 2px; border: 1px solid rgba(255,255,255,0.15); border-radius: 20px; padding: 4px; flex-shrink: 0; }
+    .lang-btn { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 16px; border: none; background: transparent; color: rgba(255,255,255,0.55); cursor: pointer; transition: all 0.2s; }
+    .lang-btn.active { background: rgba(255,255,255,0.15); color: #fff; }
+    .nav-burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; margin-left: auto; }
+    .nav-burger span { display: block; width: 20px; height: 2px; background: rgba(255,255,255,0.8); transition: all 0.3s; }
+    .nav-mobile { display: none; position: fixed; top: 60px; left: 0; right: 0; z-index: 99; flex-direction: column; padding: 24px; gap: 8px; background: rgba(0,0,0,0.95); border-bottom: 1px solid rgba(255,255,255,0.06); backdrop-filter: blur(16px); }
+    .nav-mobile.open { display: flex; }
+    .nav-mobile a { font-size: 15px; color: rgba(255,255,255,0.7); text-decoration: none; padding: 12px 0; transition: color 0.2s; }
+    .nav-mobile a:hover { color: #D4C8EF; }
+    .nav-mobile a.active { color: #fff; }
+    .nav-mobile .btn-nav-cta { text-align: center; justify-content: center; margin-top: 8px; color: #0B2A18; }
+    .nav-mobile .lang-toggle { justify-content: center; margin-top: 8px; border-color: rgba(255,255,255,0.15); }
+    .case-back { font-family: 'DM Mono', monospace; font-size: 12px; color: rgba(255,255,255,0.5); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px; transition: color 0.2s; letter-spacing: 0.04em; }
+    .case-back:hover { color: rgba(255,255,255,0.8); }
+    .ctag-service { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.2); }
+
+    /* ── HERO ── */
+    .case-hero {
+      min-height: 100vh;
+      background: var(--ink);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .case-hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 140px 64px 80px 80px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .case-tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 40px;
+    }
+
+    .ctag {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(244, 95, 134, 0.5);
+      color: var(--plum-pale);
+      background: rgba(244, 95, 134, 0.12);
+    }
+
+    .case-hero-eyebrow {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--plum-pale);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .case-hero-eyebrow::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 1px;
+      background: var(--plum-pale);
+    }
+
+    .case-hero-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(48px, 6vw, 96px);
+      font-weight: 300;
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .case-hero-title em {
+      font-style: italic;
+      color: var(--plum-pale);
+    }
+
+    .case-hero-subtitle {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(18px, 2vw, 26px);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--plum-pale);
+      margin-bottom: 48px;
+      line-height: 1.4;
+    }
+
+    .case-meta-row {
+      display: flex;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .case-meta-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.35);
+      margin-bottom: 6px;
+    }
+
+    .case-meta-value {
+      font-size: 14px;
+      font-weight: 400;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .case-hero-right {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    /* Hero right — stats grid */
+    .hero-stats-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      max-width: 380px;
+      width: 100%;
+      padding: 0 40px;
+    }
+
+    .hero-stat-card {
+      background: rgba(250, 247, 242, 0.06);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 36px 28px;
+      text-align: center;
+    }
+
+    .hero-stat-card:first-child {
+      border-radius: 24px 4px 4px 4px;
+    }
+
+    .hero-stat-card:nth-child(2) {
+      border-radius: 4px 24px 4px 4px;
+    }
+
+    .hero-stat-card:nth-child(3) {
+      border-radius: 4px 4px 4px 24px;
+    }
+
+    .hero-stat-card:last-child {
+      border-radius: 4px 4px 24px 4px;
+    }
+
+    .hero-stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 48px;
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+
+    .hero-stat-label {
+      font-size: 12px;
+      font-weight: 300;
+      color: rgba(255, 194, 209, 0.6);
+      line-height: 1.4;
+    }
+
+    /* Hero background decoration */
+    .hero-code-bg {
+      position: absolute;
+      inset: 0;
+    }
+
+    .hero-code-bg svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* ── CONTENT ── */
+    .case-body {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .case-section {
+      padding: 96px 80px;
+      border-bottom: 1px solid var(--warm-stone);
+    }
+
+    .case-section:last-child {
+      border-bottom: none;
+    }
+
+    .cs-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--plum);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cs-label::before {
+      content: '';
+      display: block;
+      width: 24px;
+      height: 1px;
+      background: var(--plum);
+    }
+
+    .cs-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(32px, 4vw, 52px);
+      font-weight: 300;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      margin-bottom: 48px;
+    }
+
+    .cs-title em {
+      font-style: italic;
+      color: var(--plum);
+    }
+
+    .cs-body-text {
+      font-size: 17px;
+      font-weight: 300;
+      line-height: 1.8;
+      color: var(--ink-soft);
+      max-width: 680px;
+      margin-bottom: 28px;
+    }
+
+    .cs-body-text strong {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    /* 2-col layout */
+    .cs-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: start;
+    }
+
+    /* callout block */
+    .callout {
+      background: var(--ink);
+      padding: 48px 52px;
+      border-radius: 4px;
+      margin: 0;
+    }
+
+    .callout p {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(20px, 2.5vw, 30px);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--white);
+      line-height: 1.5;
+      max-width: 700px;
+    }
+
+    .callout p em {
+      color: var(--plum-pale);
+      font-style: normal;
+    }
+
+    /* process cards */
+    .process-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2px;
+      margin-top: 48px;
+    }
+
+    .process-card {
+      background: var(--white);
+      padding: 40px 32px;
+      position: relative;
+    }
+
+    .process-card:first-child {
+      border-radius: 16px 4px 4px 16px;
+    }
+
+    .process-card:last-child {
+      border-radius: 4px 16px 16px 4px;
+    }
+
+    .process-card::after {
+      content: '\2192';
+      position: absolute;
+      right: -12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--plum-pale);
+      font-size: 16px;
+      z-index: 2;
+    }
+
+    .process-card:last-child::after {
+      display: none;
+    }
+
+    .process-num {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      color: var(--plum);
+      margin-bottom: 16px;
+    }
+
+    .process-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    .process-desc {
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: var(--ink-soft);
+    }
+
+    /* tool cards (dark bg) */
+    .stack-section {
+      background: var(--ink);
+      padding: 96px 80px;
+    }
+
+    .stack-section .cs-label {
+      color: var(--plum-pale);
+    }
+
+    .stack-section .cs-label::before {
+      background: var(--plum-pale);
+    }
+
+    .stack-section .cs-title {
+      color: var(--white);
+    }
+
+    .stack-section .cs-title em {
+      color: var(--plum-pale);
+    }
+
+    .stack-section .cs-body-text {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .stack-section .cs-body-text strong {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+
+    .tool-card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 36px 32px;
+    }
+
+    .tool-card:first-child {
+      border-radius: 16px 4px 4px 4px;
+    }
+
+    .tool-card:nth-child(2) {
+      border-radius: 4px 16px 4px 4px;
+    }
+
+    .tool-card:nth-child(3) {
+      border-radius: 4px 4px 4px 16px;
+    }
+
+    .tool-card:last-child {
+      border-radius: 4px 4px 16px 4px;
+    }
+
+    .tool-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+
+    .tool-type {
+      font-family: 'DM Mono', monospace;
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--plum-pale);
+      margin-bottom: 14px;
+    }
+
+    .tool-desc {
+      font-size: 13px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.55);
+    }
+
+    /* scope list */
+    .scope-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .scope-item {
+      background: var(--white);
+      padding: 20px 28px;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      border-top: 1px solid var(--warm-stone);
+      font-size: 15px;
+      font-weight: 300;
+      color: var(--ink-soft);
+      line-height: 1.6;
+    }
+
+    .scope-item:first-child {
+      border-radius: 16px 16px 0 0;
+      border-top: none;
+    }
+
+    .scope-item:last-child {
+      border-radius: 0 0 16px 16px;
+    }
+
+    .scope-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--plum);
+      flex-shrink: 0;
+    }
+
+    /* learning pills */
+    .learning-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .learning-item {
+      background: var(--white);
+      padding: 28px 32px;
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      border-top: 1px solid var(--warm-stone);
+    }
+
+    .learning-item:first-child {
+      border-radius: 16px 16px 0 0;
+      border-top: none;
+    }
+
+    .learning-item:last-child {
+      border-radius: 0 0 16px 16px;
+    }
+
+    .learning-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 300;
+      color: var(--plum-pale);
+      flex-shrink: 0;
+      line-height: 1;
+      width: 32px;
+    }
+
+    .learning-title {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .learning-desc {
+      font-size: 14px;
+      font-weight: 300;
+      line-height: 1.7;
+      color: var(--ink-soft);
+    }
+
+    /* showcase images */
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin-top: 48px;
+    }
+
+    .showcase-grid.three-col {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .showcase-item {
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--warm-stone);
+    }
+
+    .showcase-item:first-child {
+      border-radius: 16px 4px 4px 16px;
+    }
+
+    .showcase-item:last-child {
+      border-radius: 4px 16px 16px 4px;
+    }
+
+    .showcase-grid.three-col .showcase-item:first-child {
+      border-radius: 16px 4px 4px 4px;
+    }
+
+    .showcase-grid.three-col .showcase-item:nth-child(2) {
+      border-radius: 4px;
+    }
+
+    .showcase-grid.three-col .showcase-item:last-child {
+      border-radius: 4px 16px 4px 4px;
+    }
+
+    .showcase-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .showcase-item.mobile-frame {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+      background: var(--ink);
+    }
+
+    .showcase-item.mobile-frame img {
+      width: auto;
+      max-width: 220px;
+      height: auto;
+      max-height: 460px;
+      border-radius: 24px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.3);
+      object-fit: contain;
+    }
+
+    .showcase-full {
+      margin-top: 48px;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--warm-stone);
+    }
+
+    .showcase-full img {
+      width: 100%;
+      display: block;
+    }
+
+    .showcase-caption {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-top: 16px;
+      text-align: center;
+    }
+
+    @media (max-width: 900px) {
+
+      .showcase-grid,
+      .showcase-grid.three-col {
+        grid-template-columns: 1fr;
+      }
+
+      .showcase-item:first-child,
+      .showcase-item:last-child,
+      .showcase-grid.three-col .showcase-item:first-child,
+      .showcase-grid.three-col .showcase-item:last-child {
+        border-radius: 4px;
+      }
+
+      .showcase-item.mobile-frame {
+        padding: 32px 24px;
+      }
+
+      .showcase-item.mobile-frame img {
+        max-width: 180px;
+      }
+    }
+
+    /* CTA section */
+    .case-cta {
+      background: var(--plum);
+      padding: 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 32px;
+    }
+
+    .case-cta-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--plum-pale);
+      margin-bottom: 12px;
+    }
+
+    .case-cta-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(28px, 3vw, 44px);
+      font-weight: 300;
+      color: var(--white);
+      line-height: 1.15;
+    }
+
+    .case-cta-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 28px;
+      border-radius: 40px;
+      font-size: 13px;
+      font-weight: 400;
+      text-decoration: none;
+      transition: all 0.25s;
+      letter-spacing: 0.04em;
+    }
+
+    .cta-btn.white {
+      background: var(--white);
+      color: var(--plum);
+    }
+
+    .cta-btn.white:hover {
+      background: var(--warm-cream);
+      transform: translateY(-1px);
+    }
+
+    .cta-btn.outline {
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .cta-btn.outline:hover {
+      border-color: var(--white);
+      color: var(--white);
+      transform: translateY(-1px);
+    }
+
+    /* footer nav */
+    .case-footer-nav {
+      background: var(--warm-cream);
+      padding: 64px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--warm-stone);
+    }
+
+    .footer-nav-link {
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .fnl-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+    }
+
+    .fnl-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-weight: 300;
+      color: var(--ink);
+      transition: color 0.2s;
+    }
+
+    .footer-nav-link:hover .fnl-title {
+      color: var(--plum);
+    }
+
+    /* footer */
+    footer {
+      background: var(--ink);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 28px 80px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.35);
+    }
+
+    footer a {
+      color: rgba(255, 255, 255, 0.35);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    footer a:hover {
+      color: var(--plum-pale);
+    }
+
+    /* reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      nav { padding: 16px 24px; }
+      .nav-links, nav .lang-toggle { display: none; }
+      .nav-burger { display: flex; }
+
+      .case-hero {
+        grid-template-columns: 1fr;
+      }
+
+      .case-hero-left {
+        padding: 120px 24px 60px;
+      }
+
+      .case-hero-right {
+        padding: 40px 24px 60px;
+      }
+
+      .hero-stats-grid {
+        max-width: 100%;
+        padding: 0;
+      }
+
+      .case-meta-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px 32px;
+      }
+
+      .case-section {
+        padding: 64px 24px;
+      }
+
+      .cs-title {
+        margin-bottom: 32px;
+      }
+
+      .cs-body-text {
+        margin-bottom: 20px;
+      }
+
+      .cs-2col {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .process-cards {
+        grid-template-columns: 1fr;
+      }
+
+      .process-card {
+        border-radius: 0 !important;
+      }
+
+      .process-card:first-child {
+        border-radius: 16px 16px 0 0 !important;
+      }
+
+      .process-card:last-child {
+        border-radius: 0 0 16px 16px !important;
+      }
+
+      .process-card::after {
+        display: none;
+      }
+
+      .stack-section {
+        padding: 64px 24px;
+      }
+
+      .tools-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .tool-card:first-child,
+      .tool-card:nth-child(2),
+      .tool-card:nth-child(3),
+      .tool-card:last-child {
+        border-radius: 4px;
+      }
+
+      .case-cta {
+        padding: 48px 24px;
+      }
+
+      .case-footer-nav {
+        padding: 40px 24px;
+        flex-direction: column;
+        gap: 32px;
+      }
+
+      footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        padding: 24px;
+      }
+    }
+
+    @media (max-width: 600px) {
+
+      .case-meta-row {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+    }
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 280ms; }
+    nav { view-transition-name: navbar; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.01ms !important; }
+    }
+    .hero-shot { width: 100%; height: 100%; object-fit: cover; display: block; position: absolute; inset: 0; }
+    .hero-live { margin-top: 40px; }
+    .showcase-full img, .shot-pair img { height: auto; }
+    .case-hero-title { margin-bottom: 20px; }
+    .shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 48px; background: #FFE3EA; border-radius: 16px; overflow: hidden; }
+    .shot-pair figure { padding: 48px 32px; text-align: center; }
+    .shot-pair img { width: 100%; max-width: 300px; border-radius: 24px; display: block; margin: 0 auto 20px; box-shadow: 0 24px 64px rgba(92, 15, 51, 0.22); }
+    .shot-pair figcaption { font-size: 14px; color: #5C0F33; }
+    @media (max-width: 900px) { .case-hero-right { min-height: 0; aspect-ratio: 16/10; } .shot-pair { grid-template-columns: 1fr; } }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+<nav id="navbar">
+  <a href="index.html" class="nav-name">Giuliana Lopes Galvão</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="nav-link active"><span class="pt-inline">Serviços</span><span class="en-inline">Services</span></a></li>
+    <li><a href="about.html" class="nav-link"><span class="pt-inline">Sobre</span><span class="en-inline">About</span></a></li>
+    <li><a href="recrutadores.html" class="nav-link"><span class="pt-inline">Recrutadores</span><span class="en-inline">Recruiters</span></a></li>
+    <li>
+      <a href="index.html#contato" class="btn-nav-cta">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20l1.3-5.1A8.4 8.4 0 1 1 21 11.5z"/></svg>
+        <span class="pt-inline">Vamos conversar</span>
+        <span class="en-inline">Let's talk</span>
+      </a>
+    </li>
+  </ul>
+  <div class="lang-toggle">
+    <button class="lang-btn" onclick="setLang('pt')">PT</button>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMobileMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <a href="index.html" class="active" onclick="closeMobileMenu()"><span class="pt-inline">Serviços</span><span class="en-inline">Services</span></a>
+  <a href="about.html"><span class="pt-inline">Sobre</span><span class="en-inline">About</span></a>
+  <a href="recrutadores.html"><span class="pt-inline">Recrutadores</span><span class="en-inline">Recruiters</span></a>
+  <a href="index.html#contato" class="btn-nav-cta" onclick="closeMobileMenu()">
+    <span class="pt-inline">Vamos conversar</span>
+    <span class="en-inline">Let's talk</span>
+  </a>
+  <div class="lang-toggle">
+    <button class="lang-btn" onclick="setLang('pt')">PT</button>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+  </div>
+</div>
+
+  <main>
+    <header class="case-hero">
+      <div class="case-hero-left">
+        <a href="index.html#trabalhos" class="case-back"><span class="en-inline">&larr; Home</span><span class="pt-inline">&larr; Início</span></a>
+        <div class="case-tag-row">
+          <span class="ctag ctag-service"><span class="en-inline">Sites &amp; platforms</span><span class="pt-inline">Sites e plataformas</span></span>
+          <span class="ctag ctag-service"><span class="en-inline">Visual identity</span><span class="pt-inline">Identidade visual</span></span>
+          <span class="ctag">E-commerce</span>
+        </div>
+        <div class="case-hero-eyebrow"><span class="en-inline">Concept project &middot; Made-up brand</span><span class="pt-inline">Projeto conceitual &middot; Marca inventada</span></div>
+        <h1 class="case-hero-title"><span class="en">Salina.<br><em>A product page made for the phone.</em></span><span class="pt">Salina.<br><em>Uma página de produto feita pro celular.</em></span></h1>
+        <p class="case-hero-subtitle"><span class="en">A made-up electrolyte drink, to show how I design a product page. The store works: pick a flavor and add it to the cart.</span><span class="pt">Uma bebida de eletrólitos inventada, pra mostrar como eu desenho uma página de produto. A loja funciona: escolhe um sabor e põe no carrinho.</span></p>
+        <div class="case-meta-row">
+<div class="case-meta-item"><div class="case-meta-label"><span class="en-inline">Client</span><span class="pt-inline">Cliente</span></div><div class="case-meta-value"><span class="en-inline">None, concept project</span><span class="pt-inline">Nenhum, projeto conceitual</span></div></div>
+<div class="case-meta-item"><div class="case-meta-label"><span class="en-inline">Year</span><span class="pt-inline">Ano</span></div><div class="case-meta-value">2026</div></div>
+<div class="case-meta-item"><div class="case-meta-label"><span class="en-inline">Role</span><span class="pt-inline">Função</span></div><div class="case-meta-value">UX/UI + Design Engineering</div></div>
+<div class="case-meta-item"><div class="case-meta-label"><span class="en-inline">Tools</span><span class="pt-inline">Ferramentas</span></div><div class="case-meta-value">Claude, HTML/CSS/JS</div></div>
+
+        </div>
+        <div class="hero-live"><a href="salina/index.html" target="_blank" rel="noopener" class="cta-btn white"><span class="en-inline">Open the store (in English)</span><span class="pt-inline">Abrir a loja (em inglês)</span> &nearr;</a></div>
+      </div>
+      <div class="case-hero-right"><img class="hero-shot" src="cases/salina/capa.png" alt="Three phones showing the Salina product page in the mixed, hibiscus and passion fruit colors" width="1600" height="1000"></div>
+    </header>
+
+    <div class="case-body">
+      <section class="case-section reveal">
+        <div class="cs-label"><span class="en-inline">01 &middot; The problem</span><span class="pt-inline">01 &middot; O problema</span></div>
+        <h2 class="cs-title"><span class="en">People arrive cold<br><em>and on a phone.</em></span><span class="pt">A pessoa chega fria<br><em>e pelo celular.</em></span></h2>
+        <div class="cs-2col"><div>
+<p class="cs-body-text en">Someone taps an ad and lands on a brand they have never heard of. In a few seconds they need to know what it is, what it costs and how to buy it.</p>
+<p class="cs-body-text pt">A pessoa toca num anúncio e cai numa marca de que nunca ouviu falar. Em poucos segundos precisa saber o que é, quanto custa e como compra.</p>
+<p class="cs-body-text en">I invented the brand so I could show every decision. <strong>There are no sales numbers here, because nothing was sold.</strong></p>
+<p class="cs-body-text pt">Inventei a marca pra poder mostrar todas as decisões. <strong>Não tem número de venda aqui, porque nada foi vendido.</strong></p>
+
+        </div><div class="callout"><p><span class="en">What is it, how much is it, <em>where do I tap?</em></span><span class="pt">O que é, quanto custa, <em>onde eu toco?</em></span></p></div></div>
+        <div class="showcase-full" style="margin-top:48px;"><img src="cases/salina/celulares.png" alt="Four phones showing the page in pink, green, yellow and lime, one color per flavor" width="1600" height="1000" loading="lazy"></div><p class="showcase-caption"><span class="en-inline">One page, four flavors. The color changes with the choice.</span><span class="pt-inline">Uma página, quatro sabores. A cor muda com a escolha.</span></p>
+
+      </section>
+
+      <section class="case-section reveal">
+        <div class="cs-label"><span class="en-inline">02 &middot; Decisions</span><span class="pt-inline">02 &middot; Decisões</span></div>
+        <h2 class="cs-title"><span class="en">Three choices<br><em>that shaped the page.</em></span><span class="pt">Três escolhas<br><em>que deram forma à página.</em></span></h2>
+        <div class="process-cards"><div class="process-card"><div class="process-num">01</div><div class="process-name"><span class="en-inline">Color confirms the tap</span><span class="pt-inline">A cor confirma o toque</span></div><p class="process-desc"><span class="en-inline">The whole page takes the flavor's color, so you see that your choice worked. The same page can serve a different ad for each flavor.</span><span class="pt-inline">A página inteira assume a cor do sabor, então dá pra ver que a escolha funcionou. A mesma página serve um anúncio diferente pra cada sabor.</span></p></div><div class="process-card"><div class="process-num">02</div><div class="process-name"><span class="en-inline">Price where you decide</span><span class="pt-inline">Preço onde se decide</span></div><p class="process-desc"><span class="en-inline">Each pack shows the price per stick, and the button always shows the total. Subscribing is offered, never pre-selected.</span><span class="pt-inline">Cada pacote mostra o preço por sachê, e o botão mostra sempre o total. A assinatura é oferecida, nunca vem marcada.</span></p></div><div class="process-card"><div class="process-num">03</div><div class="process-name"><span class="en-inline">The label, up front</span><span class="pt-inline">O rótulo à vista</span></div><p class="process-desc"><span class="en-inline">Anyone buying something to drink wants to read the label. It is the second picture, not hidden at the bottom of the page.</span><span class="pt-inline">Quem compra algo pra beber quer ler o rótulo. Ele é a segunda imagem, não fica escondido no fim da página.</span></p></div></div>
+        <div class="shot-pair">
+          <figure><img src="cases/salina/notas.png" alt="Product page with design notes in dashed boxes explaining each decision" width="780" height="1800" loading="lazy"><figcaption><span class="en-inline">Turn on the design notes and the page explains itself.</span><span class="pt-inline">Liga as notas de design e a página se explica.</span></figcaption></figure>
+          <figure><img src="cases/salina/carrinho.png" alt="Cart open on a phone with one pack of Salina" width="780" height="1800" loading="lazy"><figcaption><span class="en-inline">The cart works, with quantity and total.</span><span class="pt-inline">O carrinho funciona, com quantidade e total.</span></figcaption></figure>
+        </div>
+      </section>
+
+      <section class="case-section reveal">
+        <div class="cs-label"><span class="en-inline">03 &middot; Test</span><span class="pt-inline">03 &middot; Teste</span></div>
+        <h2 class="cs-title"><span class="en">Two headlines,<br><em>one question.</em></span><span class="pt">Dois títulos,<br><em>uma pergunta.</em></span></h2>
+<p class="cs-body-text en">The page already has two headlines you can switch between. One sells the feeling, the other says what is in the stick. With real visitors, I would compare how many people add to cart with each one.</p>
+<p class="cs-body-text pt">A página já tem dois títulos que dá pra alternar. Um vende a sensação, o outro diz o que tem no sachê. Com visitantes de verdade, eu compararia quantas pessoas põem no carrinho com cada um.</p>
+<p class="cs-body-text en">The reviews area is empty and says so. <strong>I don't invent reviews</strong>, not even for an invented brand.</p>
+<p class="cs-body-text pt">A área de avaliações está vazia e diz isso. <strong>Não invento avaliação</strong>, nem pra marca inventada.</p>
+
+        <div class="showcase-full" style="margin-top:48px;"><img src="cases/salina/desktop.png" alt="Salina product page on a desktop screen" width="1600" height="1000" loading="lazy"></div><p class="showcase-caption"><span class="en-inline">The same page on a computer</span><span class="pt-inline">A mesma página no computador</span></p>
+
+      </section>
+    </div>
+
+    <!-- CTA -->
+    <div class="case-cta">
+      <div class="case-cta-text">
+        <div class="case-cta-label"><span class="en-inline">Selling something online?</span><span class="pt-inline">Você vende algo online?</span></div>
+        <div class="case-cta-title">
+          <span class="en">Need something like this? <em>Let's talk.</em></span>
+          <span class="pt">Precisa de algo parecido? <em>Vamos conversar.</em></span>
+        </div>
+      </div>
+      <div class="case-cta-links">
+        <a href="index.html#contato" class="cta-btn white"><span class="en-inline">Tell me about your project</span><span class="pt-inline">Me conta seu projeto</span> &rarr;</a>
+        <a href="https://wa.me/5511993862967" target="_blank" rel="noopener" class="cta-btn outline">WhatsApp &nearr;</a>
+      </div>
+    </div>
+
+    <!-- FOOTER NAV -->
+    <div class="case-footer-nav">
+      <a href="previsul-case.html" class="footer-nav-link">
+        <span class="fnl-label">&larr; <span class="en-inline">Previous</span><span class="pt-inline">Anterior</span></span>
+        <span class="fnl-title">Previsul</span>
+      </a>
+      <a href="nudge-case.html" class="footer-nav-link" style="text-align:right;">
+        <span class="fnl-label"><span class="en-inline">Next</span><span class="pt-inline">Pr&oacute;ximo</span> &rarr;</span>
+        <span class="fnl-title">Nudge</span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Giuliana Lopes Galv&atilde;o</p>
+  </footer>
+
+  <script>
+    // ─── LANG TOGGLE ───
+    let currentLang = 'en';
+    function setLang(lang) {
+      currentLang = lang;
+      document.body.classList.toggle('lang-pt', lang === 'pt');
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.textContent === lang.toUpperCase());
+      });
+      localStorage.setItem('lang', lang);
+    }
+    const savedLang = localStorage.getItem('lang');
+    setLang(savedLang || 'pt');
+
+    // SCROLL REVEAL
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(el => observer.observe(el));
+    window.addEventListener('load', () => {
+      document.querySelectorAll('.reveal').forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight) {
+          el.classList.add('visible');
+        }
+      });
+    });
+    function toggleMobileMenu() {
+      document.getElementById('nav-mobile').classList.toggle('open');
+    }
+    function closeMobileMenu() {
+      document.getElementById('nav-mobile').classList.remove('open');
+    }
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40);
+    });
+  </script>
+</body>
+
+</html>

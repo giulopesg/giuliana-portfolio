@@ -22,6 +22,8 @@ export default defineConfig({
         bbInfluencer:   resolve(__dirname, 'bb-influencer-case.html'),
         solanaWtf:      resolve(__dirname, 'solana-wtf-case.html'),
         nudge:          resolve(__dirname, 'nudge-case.html'),
+        salina:         resolve(__dirname, 'salina-case.html'),
+        salinaLoja:     resolve(__dirname, 'salina/index.html'),
         recrutadores:   resolve(__dirname, 'recrutadores.html'),
       }
     }

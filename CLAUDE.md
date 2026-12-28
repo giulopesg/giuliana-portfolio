@@ -24,7 +24,7 @@ Serviços oferecidos:
 | `recrutadores.html` | Perfil profissional pra recrutador: expertise, metodologia completa, trajetória |
 | `about.html` | Sobre (tema claro): bio, expertise, trajetória, formação, idiomas |
 | `aprender.html` | Mentoria e cursos (fora do menu, `noindex`, fora do sitemap) |
-| `*-case.html` | 11 cases publicados + 2 sem página (Caixalote, Meloon) + 1 sem página (Workshop SISP) |
+| `*-case.html` | 12 cases publicados + 2 sem página (Caixalote, Meloon) + 1 sem página (Workshop SISP) |
 
 ---
 
@@ -73,7 +73,7 @@ Accent colors por case: definidos localmente no `<style>` de cada HTML.
 ### Navegação entre cases (footer-nav)
 Ordem circular:
 ```
-Nudge → Solana WTF → Neuroot → Meu Oráculo Pessoal → Portfolio → Petrobras → TechBack BB → CPFL Soluções → BB Escola de Influenciadores → Previsul → (volta pro Nudge)
+Nudge → Solana WTF → Neuroot → Meu Oráculo Pessoal → Portfolio → Petrobras → TechBack BB → CPFL Soluções → BB Escola de Influenciadores → Previsul → Salina → (volta pro Nudge)
 (Design System SISP: escondido até ser refeito — `hidden: true` no WORK, fora do git/deploy)
 ```
 Ao adicionar novo case, atualizar o footer-nav dos vizinhos.
