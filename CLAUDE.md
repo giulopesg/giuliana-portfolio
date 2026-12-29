@@ -46,6 +46,7 @@ Serviços oferecidos:
 
 ### Fontes e movimento (Giu aprovou em 29/12/2026)
 - **Tamanho mínimo:** 13px em etiqueta, 18px em texto corrido, 16px em menu e rodapé.
+- **Contraste:** 4,5 no mínimo em texto (3 a partir de 24px). `--ink-muted` é #6E6862; texto branco nunca abaixo de 0.72 de opacidade.
 - **Foto da Giu nunca se mexe** (acessibilidade). A luz roxa atrás dela segue o mouse e só ele.
 - Nada se move sozinho por mais de 5 segundos. Movimento responde a mouse ou rolagem, e só nos trabalhos e no método. Textos, sobre e contato ficam calmos.
 - `prefers-reduced-motion`: cards sem inclinação e método vira lista.
@@ -65,7 +66,7 @@ Conventional commits: `feat:` (nova página/seção), `fix:` (bug), `style:` (vi
 --warm-stone: #EDE8E0  /* borders */
 --ink: #1C1917         /* texto */
 --ink-soft: #4A4542
---ink-muted: #8A8480
+--ink-muted: #6E6862
 --green: #5ECE8B       /* tema escuro */
 --green: #2D7A4F       /* tema claro (about.html) */
 ```

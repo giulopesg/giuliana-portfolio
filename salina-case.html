@@ -100,7 +100,7 @@
       --warm-stone: #EDE8E0;
       --ink: #1C1917;
       --ink-soft: #4A4542;
-      --ink-muted: #8A8480;
+      --ink-muted: #6E6862;
       --accent-gold: #C4975A;
       --white: #FFFFFF;
     }
@@ -115,7 +115,7 @@
 
     html {
       scroll-behavior: smooth;
-      font-size: 16px;
+      font-size: 18px;
       overflow-x: clip;
     }
 
@@ -147,7 +147,7 @@
 
     .lang-btn {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.08em;
       padding: 6px 14px;
       border-radius: 16px;
@@ -166,27 +166,27 @@
     /* ── NAV ── */
     nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 22px 80px; display: flex; align-items: center; gap: 20px; background: rgba(0,0,0,0.85); backdrop-filter: blur(16px); border-bottom: 1px solid transparent; transition: background 0.4s, padding 0.4s, border-color 0.3s; }
     nav.scrolled { background: rgba(0,0,0,0.95); padding-top: 14px; padding-bottom: 14px; border-bottom-color: rgba(255,255,255,0.06); }
-    .nav-name { font-family: 'Cormorant Garamond', serif; font-size: 19px; color: rgba(255,255,255,0.9); text-decoration: none; }
+    .nav-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; color: rgba(255,255,255,0.9); text-decoration: none; }
     .nav-links { margin-left: auto; display: flex; gap: 24px; align-items: center; list-style: none; }
-    .nav-link { font-size: 13px; color: rgba(255,255,255,0.6); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
+    .nav-link { font-size: 16px; color: rgba(255,255,255,0.72); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
     .nav-link:hover { color: #D4C8EF; }
     .nav-link.active { color: #fff; }
-    .btn-nav-cta { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; background: #5ECE8B; color: #0B2A18; padding: 11px 20px; border-radius: 40px; text-decoration: none; min-height: 44px; box-sizing: border-box; transition: all 0.25s; }
+    .btn-nav-cta { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; background: #5ECE8B; color: #0B2A18; padding: 11px 20px; border-radius: 40px; text-decoration: none; min-height: 44px; box-sizing: border-box; transition: all 0.25s; }
     .btn-nav-cta:hover { background: #4abe79; transform: translateY(-1px); }
     .btn-nav-cta svg { flex-shrink: 0; }
     .lang-toggle { display: flex; gap: 2px; border: 1px solid rgba(255,255,255,0.15); border-radius: 20px; padding: 4px; flex-shrink: 0; }
-    .lang-btn { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 16px; border: none; background: transparent; color: rgba(255,255,255,0.55); cursor: pointer; transition: all 0.2s; }
+    .lang-btn { font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 16px; border: none; background: transparent; color: rgba(255,255,255,0.72); cursor: pointer; transition: all 0.2s; }
     .lang-btn.active { background: rgba(255,255,255,0.15); color: #fff; }
     .nav-burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; margin-left: auto; }
     .nav-burger span { display: block; width: 20px; height: 2px; background: rgba(255,255,255,0.8); transition: all 0.3s; }
     .nav-mobile { display: none; position: fixed; top: 60px; left: 0; right: 0; z-index: 99; flex-direction: column; padding: 24px; gap: 8px; background: rgba(0,0,0,0.95); border-bottom: 1px solid rgba(255,255,255,0.06); backdrop-filter: blur(16px); }
     .nav-mobile.open { display: flex; }
-    .nav-mobile a { font-size: 15px; color: rgba(255,255,255,0.7); text-decoration: none; padding: 12px 0; transition: color 0.2s; }
+    .nav-mobile a { font-size: 18px; color: rgba(255,255,255,0.72); text-decoration: none; padding: 12px 0; transition: color 0.2s; }
     .nav-mobile a:hover { color: #D4C8EF; }
     .nav-mobile a.active { color: #fff; }
     .nav-mobile .btn-nav-cta { text-align: center; justify-content: center; margin-top: 8px; color: #0B2A18; }
     .nav-mobile .lang-toggle { justify-content: center; margin-top: 8px; border-color: rgba(255,255,255,0.15); }
-    .case-back { font-family: 'DM Mono', monospace; font-size: 12px; color: rgba(255,255,255,0.5); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px; transition: color 0.2s; letter-spacing: 0.04em; }
+    .case-back { font-family: 'DM Mono', monospace; font-size: 14px; color: rgba(255,255,255,0.72); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px; transition: color 0.2s; letter-spacing: 0.04em; }
     .case-back:hover { color: rgba(255,255,255,0.8); }
     .ctag-service { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.2); }
 
@@ -218,7 +218,7 @@
 
     .ctag {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       padding: 5px 12px;
@@ -230,7 +230,7 @@
 
     .case-hero-eyebrow {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--plum-pale);
@@ -281,15 +281,15 @@
 
     .case-meta-label {
       font-family: 'DM Mono', monospace;
-      font-size: 9px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.35);
+      color: rgba(255,255,255,0.72);
       margin-bottom: 6px;
     }
 
     .case-meta-value {
-      font-size: 14px;
+      font-size: 17px;
       font-weight: 400;
       color: rgba(255, 255, 255, 0.8);
     }
@@ -348,7 +348,7 @@
     }
 
     .hero-stat-label {
-      font-size: 12px;
+      font-size: 14px;
       font-weight: 300;
       color: rgba(255, 194, 209, 0.6);
       line-height: 1.4;
@@ -382,7 +382,7 @@
 
     .cs-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--plum);
@@ -416,7 +416,7 @@
     }
 
     .cs-body-text {
-      font-size: 17px;
+      font-size: 19px;
       font-weight: 300;
       line-height: 1.8;
       color: var(--ink-soft);
@@ -489,7 +489,7 @@
       top: 50%;
       transform: translateY(-50%);
       color: var(--plum-pale);
-      font-size: 16px;
+      font-size: 18px;
       z-index: 2;
     }
 
@@ -499,7 +499,7 @@
 
     .process-num {
       font-family: 'DM Mono', monospace;
-      font-size: 9px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       color: var(--plum);
       margin-bottom: 16px;
@@ -514,7 +514,7 @@
     }
 
     .process-desc {
-      font-size: 14px;
+      font-size: 17px;
       font-weight: 300;
       line-height: 1.7;
       color: var(--ink-soft);
@@ -543,7 +543,7 @@
     }
 
     .stack-section .cs-body-text {
-      color: rgba(255, 255, 255, 0.6);
+      color: rgba(255,255,255,0.72);
     }
 
     .stack-section .cs-body-text strong {
@@ -580,7 +580,7 @@
 
     .tool-name {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 20px;
+      font-size: 22px;
       font-weight: 400;
       color: var(--white);
       margin-bottom: 6px;
@@ -588,7 +588,7 @@
 
     .tool-type {
       font-family: 'DM Mono', monospace;
-      font-size: 9px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--plum-pale);
@@ -596,10 +596,10 @@
     }
 
     .tool-desc {
-      font-size: 13px;
+      font-size: 16px;
       font-weight: 300;
       line-height: 1.7;
-      color: rgba(255, 255, 255, 0.55);
+      color: rgba(255,255,255,0.72);
     }
 
     /* scope list */
@@ -616,7 +616,7 @@
       gap: 16px;
       align-items: center;
       border-top: 1px solid var(--warm-stone);
-      font-size: 15px;
+      font-size: 18px;
       font-weight: 300;
       color: var(--ink-soft);
       line-height: 1.6;
@@ -675,14 +675,14 @@
     }
 
     .learning-title {
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 500;
       color: var(--ink);
       margin-bottom: 8px;
     }
 
     .learning-desc {
-      font-size: 14px;
+      font-size: 17px;
       font-weight: 300;
       line-height: 1.7;
       color: var(--ink-soft);
@@ -765,7 +765,7 @@
 
     .showcase-caption {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.08em;
       color: var(--ink-muted);
       margin-top: 16px;
@@ -808,7 +808,7 @@
 
     .case-cta-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--plum-pale);
@@ -835,7 +835,7 @@
       gap: 10px;
       padding: 14px 28px;
       border-radius: 40px;
-      font-size: 13px;
+      font-size: 16px;
       font-weight: 400;
       text-decoration: none;
       transition: all 0.25s;
@@ -882,7 +882,7 @@
 
     .fnl-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       color: var(--ink-muted);
       text-transform: uppercase;
@@ -911,12 +911,12 @@
     }
 
     footer p {
-      font-size: 13px;
-      color: rgba(255, 255, 255, 0.35);
+      font-size: 16px;
+      color: rgba(255,255,255,0.72);
     }
 
     footer a {
-      color: rgba(255, 255, 255, 0.35);
+      color: rgba(255,255,255,0.72);
       text-decoration: none;
       transition: color 0.2s;
     }
@@ -1064,9 +1064,10 @@
     .shot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 48px; background: #FFE3EA; border-radius: 16px; overflow: hidden; }
     .shot-pair figure { padding: 48px 32px; text-align: center; }
     .shot-pair img { width: 100%; max-width: 300px; border-radius: 24px; display: block; margin: 0 auto 20px; box-shadow: 0 24px 64px rgba(92, 15, 51, 0.22); }
-    .shot-pair figcaption { font-size: 14px; color: #5C0F33; }
+    .shot-pair figcaption { font-size: 17px; color: #5C0F33; }
     @media (max-width: 900px) { .case-hero-right { min-height: 0; aspect-ratio: 16/10; } .shot-pair { grid-template-columns: 1fr; } }
       .case-cta .case-cta-label { color: rgba(255,255,255,0.88); }
+      .case-cta .case-cta-label, .case-cta-label, .cta-btn.outline { color: #fff !important; }
   </style>
 </head>
 

@@ -102,7 +102,7 @@
       --warm-stone: #EDE8E0;
       --ink: #1C1917;
       --ink-soft: #4A4542;
-      --ink-muted: #8A8480;
+      --ink-muted: #6E6862;
       --amber-deep: #3A1800;
       --amber-mid: #B07800;
       --amber-accent: #D4960A;
@@ -122,7 +122,7 @@
 
     html {
       scroll-behavior: smooth;
-      font-size: 16px;
+      font-size: 18px;
       overflow-x: clip;
     }
 
@@ -147,28 +147,28 @@
     /* ── NAV ── */
     nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 22px 80px; display: flex; align-items: center; gap: 20px; background: rgba(0,0,0,0.85); backdrop-filter: blur(16px); border-bottom: 1px solid transparent; transition: background 0.4s, padding 0.4s, border-color 0.3s; }
     nav.scrolled { background: rgba(0,0,0,0.95); padding-top: 14px; padding-bottom: 14px; border-bottom-color: rgba(255,255,255,0.06); }
-    .nav-name { font-family: 'Cormorant Garamond', serif; font-size: 19px; color: rgba(255,255,255,0.9); text-decoration: none; }
+    .nav-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; color: rgba(255,255,255,0.9); text-decoration: none; }
     .nav-links { margin-left: auto; display: flex; gap: 24px; align-items: center; list-style: none; }
-    .nav-link { font-size: 13px; color: rgba(255,255,255,0.6); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
+    .nav-link { font-size: 16px; color: rgba(255,255,255,0.72); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
     .nav-link:hover { color: #D4C8EF; }
     .nav-link.active { color: #fff; }
-    .btn-nav-cta { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; background: #5ECE8B; color: #0B2A18; padding: 11px 20px; border-radius: 40px; text-decoration: none; min-height: 44px; box-sizing: border-box; transition: all 0.25s; }
+    .btn-nav-cta { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; background: #5ECE8B; color: #0B2A18; padding: 11px 20px; border-radius: 40px; text-decoration: none; min-height: 44px; box-sizing: border-box; transition: all 0.25s; }
     .btn-nav-cta:hover { background: #4abe79; transform: translateY(-1px); }
     .btn-nav-cta svg { flex-shrink: 0; }
     .lang-toggle { display: flex; gap: 2px; border: 1px solid rgba(255,255,255,0.15); border-radius: 20px; padding: 4px; flex-shrink: 0; }
-    .lang-btn { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 16px; border: none; background: transparent; color: rgba(255,255,255,0.55); cursor: pointer; transition: all 0.2s; }
+    .lang-btn { font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 16px; border: none; background: transparent; color: rgba(255,255,255,0.72); cursor: pointer; transition: all 0.2s; }
     .lang-btn.active { background: rgba(255,255,255,0.15); color: #fff; }
     .nav-burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; margin-left: auto; }
     .nav-burger span { display: block; width: 20px; height: 2px; background: rgba(255,255,255,0.8); transition: all 0.3s; }
     .nav-mobile { display: none; position: fixed; top: 60px; left: 0; right: 0; z-index: 99; flex-direction: column; padding: 24px; gap: 8px; background: rgba(0,0,0,0.95); border-bottom: 1px solid rgba(255,255,255,0.06); backdrop-filter: blur(16px); }
     .nav-mobile.open { display: flex; }
-    .nav-mobile a { font-size: 15px; color: rgba(255,255,255,0.7); text-decoration: none; padding: 12px 0; transition: color 0.2s; }
+    .nav-mobile a { font-size: 18px; color: rgba(255,255,255,0.72); text-decoration: none; padding: 12px 0; transition: color 0.2s; }
     .nav-mobile a:hover { color: #D4C8EF; }
     .nav-mobile a.active { color: #fff; }
     .nav-mobile .btn-nav-cta { text-align: center; justify-content: center; margin-top: 8px; color: #0B2A18; }
     .nav-mobile .lang-toggle { justify-content: center; margin-top: 8px; border-color: rgba(255,255,255,0.15); }
 
-    .case-back { font-family: 'DM Mono', monospace; font-size: 12px; color: rgba(255,255,255,0.5); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px; transition: color 0.2s; letter-spacing: 0.04em; }
+    .case-back { font-family: 'DM Mono', monospace; font-size: 14px; color: rgba(255,255,255,0.72); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px; transition: color 0.2s; letter-spacing: 0.04em; }
     .case-back:hover { color: rgba(255,255,255,0.8); }
     .ctag-service { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.2); }
 
@@ -181,7 +181,7 @@
 
     .lang-btn {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.08em;
       padding: 6px 14px;
       border-radius: 16px;
@@ -246,7 +246,7 @@
 
     .ctag {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       padding: 5px 12px;
@@ -258,7 +258,7 @@
 
     .case-hero-eyebrow {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--amber-pale);
@@ -306,15 +306,15 @@
 
     .case-meta-label {
       font-family: 'DM Mono', monospace;
-      font-size: 9px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.35);
+      color: rgba(255,255,255,0.72);
       margin-bottom: 6px;
     }
 
     .case-meta-value {
-      font-size: 14px;
+      font-size: 17px;
       font-weight: 400;
       color: rgba(255, 255, 255, 0.8);
     }
@@ -388,9 +388,9 @@
     }
 
     .hero-stat-label {
-      font-size: 12px;
+      font-size: 14px;
       font-weight: 300;
-      color: rgba(255, 255, 255, 0.5);
+      color: rgba(255,255,255,0.72);
       line-height: 1.4;
     }
 
@@ -411,7 +411,7 @@
 
     .cs-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--amber-mid);
@@ -445,7 +445,7 @@
     }
 
     .cs-body-text {
-      font-size: 17px;
+      font-size: 19px;
       font-weight: 300;
       line-height: 1.8;
       color: var(--ink-soft);
@@ -539,7 +539,7 @@
 
     .phase-name {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--amber-mid);
@@ -548,7 +548,7 @@
 
     .phase-title {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 20px;
+      font-size: 22px;
       font-weight: 400;
       line-height: 1.3;
       color: var(--ink);
@@ -556,7 +556,7 @@
     }
 
     .phase-desc {
-      font-size: 13px;
+      font-size: 16px;
       font-weight: 300;
       color: var(--ink-muted);
       line-height: 1.6;
@@ -609,7 +609,7 @@
 
     .platform-name {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--amber-mid);
@@ -634,7 +634,7 @@
     }
 
     .platform-desc {
-      font-size: 14px;
+      font-size: 17px;
       font-weight: 300;
       color: var(--ink-soft);
       line-height: 1.7;
@@ -642,7 +642,7 @@
     }
 
     .platform-card.dark .platform-desc {
-      color: rgba(255, 255, 255, 0.6);
+      color: rgba(255,255,255,0.72);
     }
 
     .platform-features {
@@ -653,7 +653,7 @@
     }
 
     .platform-features li {
-      font-size: 13px;
+      font-size: 16px;
       font-weight: 300;
       color: var(--ink-muted);
       display: flex;
@@ -670,7 +670,7 @@
     }
 
     .platform-card.dark .platform-features li {
-      color: rgba(255, 255, 255, 0.5);
+      color: rgba(255,255,255,0.72);
     }
 
     .platform-card.dark .platform-features li::before {
@@ -717,14 +717,14 @@
     }
 
     .mechanic-title {
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 500;
       color: var(--ink);
       margin-bottom: 10px;
     }
 
     .mechanic-desc {
-      font-size: 14px;
+      font-size: 17px;
       font-weight: 300;
       color: var(--ink-muted);
       line-height: 1.7;
@@ -773,7 +773,7 @@
 
     .deliverable-tag {
       font-family: 'DM Mono', monospace;
-      font-size: 9px;
+      font-size: 13px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--amber-mid);
@@ -790,7 +790,7 @@
     }
 
     .deliverable-desc {
-      font-size: 13px;
+      font-size: 16px;
       font-weight: 300;
       color: var(--ink-muted);
       line-height: 1.6;
@@ -834,9 +834,9 @@
     }
 
     .result-label {
-      font-size: 13px;
+      font-size: 16px;
       font-weight: 300;
-      color: rgba(255, 255, 255, 0.55);
+      color: rgba(255,255,255,0.72);
       line-height: 1.5;
     }
 
@@ -862,7 +862,7 @@
 
     .impact-banner-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--amber-deep);
@@ -922,14 +922,14 @@
     }
 
     .v-title {
-      font-size: 15px;
+      font-size: 18px;
       font-weight: 500;
       color: var(--ink);
       margin-bottom: 6px;
     }
 
     .v-desc {
-      font-size: 13px;
+      font-size: 16px;
       font-weight: 300;
       color: var(--ink-muted);
       line-height: 1.6;
@@ -949,7 +949,7 @@
 
     .case-cta-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--amber-mid);
@@ -976,7 +976,7 @@
       align-items: center;
       gap: 8px;
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.1em;
       text-decoration: none;
       padding: 14px 28px;
@@ -1026,7 +1026,7 @@
 
     .fnl-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       color: var(--ink-muted);
       text-transform: uppercase;
@@ -1058,7 +1058,7 @@
 
     .role-eyebrow {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--amber-pale);
@@ -1089,7 +1089,7 @@
 
     .role-attribution {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--amber-pale);
@@ -1118,7 +1118,7 @@
     }
 
     .role-stat-label {
-      font-size: 12px;
+      font-size: 14px;
       color: rgba(245, 212, 138, 0.6);
       line-height: 1.5;
     }
@@ -1139,7 +1139,7 @@
       text-align: center;
       padding: 32px 24px;
       color: var(--ink-muted);
-      font-size: 13px;
+      font-size: 16px;
       border-top: 1px solid var(--warm-stone);
     }
 
@@ -1256,11 +1256,16 @@
     .case-cta .case-cta-title, .case-cta .case-cta-title em { color: var(--white); }
     .case-cta .case-cta-title { font-size: clamp(28px, 3vw, 44px); }
     .case-cta .case-cta-links { flex-direction: row; flex-wrap: wrap; gap: 16px; }
-    .case-cta .cta-btn { font-family: inherit; font-size: 13px; letter-spacing: 0.04em; text-transform: none; }
+    .case-cta .cta-btn { font-family: inherit; font-size: 16px; letter-spacing: 0.04em; text-transform: none; }
     .case-cta .cta-btn.white { background: var(--white); color: #8A5A00; }
     .case-cta .cta-btn.outline { border: 1px solid rgba(255,255,255,0.4); background: none; color: var(--white); }
     .case-footer-nav { max-width: none; }
       .case-cta .case-cta-label { color: rgba(255,255,255,0.88); }
+  
+    /* contraste AA em fundo claro */
+    .phase-num, .mechanic-num, .v-num, .deliverable-tag, .phase-name, .platform-name, .cs-label:not(.light) { color: #8A5A00; }
+    .impact-banner-label{opacity:.9}
+      nav .lang-btn, .nav-mobile .lang-btn { color: rgba(255,255,255,0.72); } nav .lang-btn.active, .nav-mobile .lang-btn.active { color: #fff; }
   </style>
 </head>
 

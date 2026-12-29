@@ -95,7 +95,7 @@
       --warm-stone: #EDE8E0;
       --ink: #1C1917;
       --ink-soft: #4A4542;
-      --ink-muted: #8A8480;
+      --ink-muted: #6E6862;
       --petro-deep: #0A2A3A;
       --petro-mid: #0E4B6B;
       --petro-bright: #0D7EA6;
@@ -116,7 +116,7 @@
 
     html {
       scroll-behavior: smooth;
-      font-size: 16px;
+      font-size: 18px;
       overflow-x: clip;
     }
 
@@ -141,27 +141,27 @@
     /* ── NAV ── */
     nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 22px 80px; display: flex; align-items: center; gap: 20px; background: rgba(0,0,0,0.85); backdrop-filter: blur(16px); border-bottom: 1px solid transparent; transition: background 0.4s, padding 0.4s, border-color 0.3s; }
     nav.scrolled { background: rgba(0,0,0,0.95); padding-top: 14px; padding-bottom: 14px; border-bottom-color: rgba(255,255,255,0.06); }
-    .nav-name { font-family: 'Cormorant Garamond', serif; font-size: 19px; color: rgba(255,255,255,0.9); text-decoration: none; }
+    .nav-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; color: rgba(255,255,255,0.9); text-decoration: none; }
     .nav-links { margin-left: auto; display: flex; gap: 24px; align-items: center; list-style: none; }
-    .nav-link { font-size: 13px; color: rgba(255,255,255,0.6); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
+    .nav-link { font-size: 16px; color: rgba(255,255,255,0.72); text-decoration: none; letter-spacing: 0.04em; transition: color 0.2s; }
     .nav-link:hover { color: #D4C8EF; }
     .nav-link.active { color: #fff; }
-    .btn-nav-cta { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; background: #5ECE8B; color: #0B2A18; padding: 11px 20px; border-radius: 40px; text-decoration: none; min-height: 44px; box-sizing: border-box; transition: all 0.25s; }
+    .btn-nav-cta { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 500; background: #5ECE8B; color: #0B2A18; padding: 11px 20px; border-radius: 40px; text-decoration: none; min-height: 44px; box-sizing: border-box; transition: all 0.25s; }
     .btn-nav-cta:hover { background: #4abe79; transform: translateY(-1px); }
     .btn-nav-cta svg { flex-shrink: 0; }
     .lang-toggle { display: flex; gap: 2px; border: 1px solid rgba(255,255,255,0.15); border-radius: 20px; padding: 4px; flex-shrink: 0; }
-    .lang-btn { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 16px; border: none; background: transparent; color: rgba(255,255,255,0.55); cursor: pointer; transition: all 0.2s; }
+    .lang-btn { font-family: 'DM Mono', monospace; font-size: 13px; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 16px; border: none; background: transparent; color: rgba(255,255,255,0.72); cursor: pointer; transition: all 0.2s; }
     .lang-btn.active { background: rgba(255,255,255,0.15); color: #fff; }
     .nav-burger { display: none; flex-direction: column; gap: 5px; background: none; border: none; cursor: pointer; padding: 8px; margin-left: auto; }
     .nav-burger span { display: block; width: 20px; height: 2px; background: rgba(255,255,255,0.8); transition: all 0.3s; }
     .nav-mobile { display: none; position: fixed; top: 60px; left: 0; right: 0; z-index: 99; flex-direction: column; padding: 24px; gap: 8px; background: rgba(0,0,0,0.95); border-bottom: 1px solid rgba(255,255,255,0.06); backdrop-filter: blur(16px); }
     .nav-mobile.open { display: flex; }
-    .nav-mobile a { font-size: 15px; color: rgba(255,255,255,0.7); text-decoration: none; padding: 12px 0; transition: color 0.2s; }
+    .nav-mobile a { font-size: 18px; color: rgba(255,255,255,0.72); text-decoration: none; padding: 12px 0; transition: color 0.2s; }
     .nav-mobile a:hover { color: #D4C8EF; }
     .nav-mobile a.active { color: #fff; }
     .nav-mobile .btn-nav-cta { text-align: center; justify-content: center; margin-top: 8px; color: #0B2A18; }
     .nav-mobile .lang-toggle { justify-content: center; margin-top: 8px; border-color: rgba(255,255,255,0.15); }
-    .case-back { font-family: 'DM Mono', monospace; font-size: 12px; color: rgba(255,255,255,0.5); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px; transition: color 0.2s; letter-spacing: 0.04em; }
+    .case-back { font-family: 'DM Mono', monospace; font-size: 14px; color: rgba(255,255,255,0.72); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px; transition: color 0.2s; letter-spacing: 0.04em; }
     .case-back:hover { color: rgba(255,255,255,0.8); }
     .ctag-service { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.2); }
 
@@ -174,7 +174,7 @@
 
     .lang-btn {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.08em;
       padding: 6px 14px;
       border-radius: 16px;
@@ -259,7 +259,7 @@
 
     .ctag {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       text-transform: uppercase;
       padding: 5px 12px;
@@ -277,7 +277,7 @@
 
     .case-hero-eyebrow {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--petro-pale);
@@ -310,10 +310,10 @@
     }
 
     .case-hero-lead {
-      font-size: 17px;
+      font-size: 19px;
       font-weight: 300;
       line-height: 1.65;
-      color: rgba(168, 216, 234, 0.7);
+      color: rgba(168,216,234,0.88);
       max-width: 480px;
       margin-bottom: 56px;
     }
@@ -328,15 +328,15 @@
 
     .case-meta-label {
       font-family: 'DM Mono', monospace;
-      font-size: 9px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: rgba(168, 216, 234, 0.45);
+      color: rgba(168,216,234,0.88);
       margin-bottom: 6px;
     }
 
     .case-meta-value {
-      font-size: 14px;
+      font-size: 17px;
       font-weight: 400;
       color: rgba(255, 255, 255, 0.8);
     }
@@ -354,10 +354,10 @@
 
     .sus-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: rgba(168, 216, 234, 0.45);
+      color: rgba(168,216,234,0.88);
       margin-bottom: 4px;
     }
 
@@ -383,8 +383,8 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      font-size: 12px;
-      color: rgba(168, 216, 234, 0.5);
+      font-size: 14px;
+      color: rgba(168,216,234,0.88);
       font-family: 'DM Mono', monospace;
     }
 
@@ -405,8 +405,8 @@
     }
 
     .sus-benchmark {
-      font-size: 13px;
-      color: rgba(168, 216, 234, 0.55);
+      font-size: 16px;
+      color: rgba(168,216,234,0.88);
       padding-top: 16px;
       border-top: 1px solid rgba(168, 216, 234, 0.1);
     }
@@ -445,7 +445,7 @@
 
     .cs-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--petro-bright);
@@ -485,7 +485,7 @@
     }
 
     .cs-body-text {
-      font-size: 17px;
+      font-size: 19px;
       font-weight: 300;
       line-height: 1.8;
       color: var(--ink-soft);
@@ -499,7 +499,7 @@
     }
 
     .section-dark .cs-body-text {
-      color: rgba(168, 216, 234, 0.7);
+      color: rgba(168,216,234,0.88);
     }
 
     .section-dark .cs-body-text strong {
@@ -534,7 +534,7 @@
     }
 
     .overview-body {
-      font-size: 18px;
+      font-size: 20px;
       font-weight: 300;
       line-height: 1.8;
       color: var(--ink-soft);
@@ -572,7 +572,7 @@
     }
 
     .stat-label {
-      font-size: 13px;
+      font-size: 16px;
       color: var(--ink-muted);
       font-weight: 300;
     }
@@ -594,7 +594,7 @@
       align-items: center;
       justify-content: center;
       margin-bottom: 20px;
-      font-size: 18px;
+      font-size: 20px;
     }
 
     .method-card-title {
@@ -606,7 +606,7 @@
     }
 
     .method-card-body {
-      font-size: 14px;
+      font-size: 17px;
       line-height: 1.65;
       color: var(--ink-soft);
     }
@@ -644,7 +644,7 @@
 
     .disability-card-type {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--petro-pale);
@@ -652,9 +652,9 @@
     }
 
     .disability-card-desc {
-      font-size: 13px;
+      font-size: 16px;
       line-height: 1.6;
-      color: rgba(168, 216, 234, 0.55);
+      color: rgba(168,216,234,0.88);
     }
 
     .participants-visual {
@@ -673,7 +673,7 @@
 
     .group-card-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--petro-bright);
@@ -699,8 +699,8 @@
       display: flex;
       align-items: baseline;
       gap: 10px;
-      font-size: 14px;
-      color: rgba(168, 216, 234, 0.7);
+      font-size: 17px;
+      color: rgba(168,216,234,0.88);
     }
 
     .group-list li::before {
@@ -739,21 +739,21 @@
     }
 
     .task-name {
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 500;
       color: var(--ink);
       margin-bottom: 6px;
     }
 
     .task-desc {
-      font-size: 14px;
+      font-size: 17px;
       font-weight: 300;
       color: var(--ink-muted);
       line-height: 1.6;
     }
 
     .task-focus {
-      font-size: 13px;
+      font-size: 16px;
       color: var(--petro-mid);
       line-height: 1.6;
       padding-left: 20px;
@@ -784,7 +784,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 20px;
+      font-size: 22px;
       flex-shrink: 0;
     }
 
@@ -798,7 +798,7 @@
 
     .insight-type {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--ink-muted);
@@ -824,7 +824,7 @@
       border-left: 3px solid var(--petro-bright);
       border-radius: 8px;
       padding: 16px 20px;
-      font-size: 14px;
+      font-size: 17px;
       line-height: 1.6;
       color: var(--ink-soft);
     }
@@ -857,9 +857,9 @@
     }
 
     .sus-context {
-      font-size: 17px;
+      font-size: 19px;
       font-weight: 300;
-      color: rgba(168, 216, 234, 0.65);
+      color: rgba(168,216,234,0.88);
       line-height: 1.7;
     }
 
@@ -878,8 +878,8 @@
 
     .sus-range {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
-      color: rgba(168, 216, 234, 0.4);
+      font-size: 13px;
+      color: rgba(168,216,234,0.88);
       width: 80px;
       flex-shrink: 0;
     }
@@ -899,8 +899,8 @@
     }
 
     .sus-rating {
-      font-size: 12px;
-      color: rgba(168, 216, 234, 0.4);
+      font-size: 14px;
+      color: rgba(168,216,234,0.88);
       width: 100px;
       text-align: right;
       font-family: 'DM Mono', monospace;
@@ -924,8 +924,8 @@
     }
 
     .sus-participants p {
-      font-size: 15px;
-      color: rgba(168, 216, 234, 0.6);
+      font-size: 18px;
+      color: rgba(168,216,234,0.88);
       line-height: 1.7;
     }
 
@@ -951,7 +951,7 @@
 
     .backlog-badge {
       font-family: 'DM Mono', monospace;
-      font-size: 9px;
+      font-size: 13px;
       letter-spacing: 0.16em;
       text-transform: uppercase;
       padding: 4px 12px;
@@ -990,14 +990,14 @@
 
     .backlog-num {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       color: var(--ink-muted);
       padding-top: 2px;
       flex-shrink: 0;
     }
 
     .backlog-item-text {
-      font-size: 14px;
+      font-size: 17px;
       line-height: 1.65;
       color: var(--ink-soft);
     }
@@ -1050,14 +1050,14 @@
     }
 
     .participant-meta {
-      font-size: 13px;
+      font-size: 16px;
       color: var(--petro-mid);
       font-weight: 500;
       margin-bottom: 12px;
     }
 
     .participant-detail {
-      font-size: 13px;
+      font-size: 16px;
       color: var(--ink-muted);
       margin-bottom: 4px;
     }
@@ -1068,7 +1068,7 @@
       background: var(--white);
       border-left: 3px solid var(--petro-bright);
       border-radius: 0 8px 8px 0;
-      font-size: 14px;
+      font-size: 17px;
       line-height: 1.65;
       color: var(--ink-soft);
       font-style: italic;
@@ -1113,7 +1113,7 @@
 
     .role-attribution {
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.2em;
       text-transform: uppercase;
       color: var(--petro-pale);
@@ -1133,7 +1133,7 @@
 
     .case-cta-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       color: var(--petro-bright);
@@ -1160,7 +1160,7 @@
       align-items: center;
       gap: 8px;
       font-family: 'DM Mono', monospace;
-      font-size: 11px;
+      font-size: 13px;
       letter-spacing: 0.1em;
       text-decoration: none;
       padding: 14px 28px;
@@ -1210,7 +1210,7 @@
 
     .fnl-label {
       font-family: 'DM Mono', monospace;
-      font-size: 10px;
+      font-size: 13px;
       letter-spacing: 0.14em;
       color: var(--ink-muted);
       text-transform: uppercase;
@@ -1232,7 +1232,7 @@
       text-align: center;
       padding: 32px 24px;
       color: var(--ink-muted);
-      font-size: 13px;
+      font-size: 16px;
       border-top: 1px solid var(--warm-stone);
     }
 
@@ -1443,11 +1443,16 @@
     .case-cta .case-cta-title, .case-cta .case-cta-title em { color: var(--white); }
     .case-cta .case-cta-title { font-size: clamp(28px, 3vw, 44px); }
     .case-cta .case-cta-links { flex-direction: row; flex-wrap: wrap; gap: 16px; }
-    .case-cta .cta-btn { font-family: inherit; font-size: 13px; letter-spacing: 0.04em; text-transform: none; }
+    .case-cta .cta-btn { font-family: inherit; font-size: 16px; letter-spacing: 0.04em; text-transform: none; }
     .case-cta .cta-btn.white { background: var(--white); color: var(--petro-mid); }
     .case-cta .cta-btn.outline { border: 1px solid rgba(255,255,255,0.4); background: none; color: var(--white); }
     .case-footer-nav { max-width: none; }
       .case-cta .case-cta-label { color: rgba(255,255,255,0.88); }
+  
+    /* contraste AA em fundo claro */
+    .cs-label:not(.light) { color: #0B6C8E; }
+    .disability-card-num,.group-card-label{color:#6CC4E0}
+      nav .lang-btn, .nav-mobile .lang-btn { color: rgba(255,255,255,0.72); } nav .lang-btn.active, .nav-mobile .lang-btn.active { color: #fff; }
   </style>
 </head>
 
@@ -1726,7 +1731,7 @@
 
       <!-- 03 PARTICIPANTES -->
       <section class="case-section section-dark">
-        <div class="cs-label reveal"><span class="en-inline">03 · Participants</span><span class="pt-inline">03 ·
+        <div class="cs-label reveal" style="color:#6CC4E0"><span class="en-inline">03 · Participants</span><span class="pt-inline">03 ·
             Participantes</span></div>
         <h2 class="cs-title reveal"><span class="en">28 people.<br><em
               style="font-style:italic; color:var(--petro-pale)">Real disabilities, real contexts.</em></span><span
@@ -2255,7 +2260,7 @@
               <div class="backlog-item-text pt"><strong>Barra de acessibilidade fixa</strong> (fonte/contraste) + ícone
                 de Libras maior e mais visível</div>
             </div>
-            <div class="backlog-item" style="opacity: 0.5;">
+            <div class="backlog-item">
               <div class="backlog-num">···</div>
               <div class="backlog-item-text en">+ 4 more quick wins</div>
               <div class="backlog-item-text pt">+ 4 quick wins adicionais</div>
@@ -2288,7 +2293,7 @@
                 site</div>
               <div class="backlog-item-text pt"><strong>Revisão semântica e ARIA completa</strong> em todo o site</div>
             </div>
-            <div class="backlog-item" style="opacity: 0.5;">
+            <div class="backlog-item">
               <div class="backlog-num">···</div>
               <div class="backlog-item-text en">+ 3 more structural projects</div>
               <div class="backlog-item-text pt">+ 3 projetos estruturais adicionais</div>
