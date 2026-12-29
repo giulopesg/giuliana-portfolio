@@ -50,6 +50,8 @@ Serviços oferecidos:
 - **Foto da Giu nunca se mexe** (acessibilidade). A luz roxa atrás dela segue o mouse e só ele.
 - Nada se move sozinho por mais de 5 segundos. Movimento responde a mouse ou rolagem, e só nos trabalhos e no método. Textos, sobre e contato ficam calmos.
 - `prefers-reduced-motion`: cards sem inclinação e método vira lista.
+- `cena.js`: cena do método, usada na home (rolagem) e em Recrutadores (clique). Mudou ali, muda nas duas.
+- Sobre: desenhos `.traco` se traçam uma vez; `.linha` acende com a rolagem; `.tinta` (cor que se espalha) só no que é clicável. Ícones de linha, nunca emoji.
 - Card: a cor do projeto (`cor` no WORK) se espalha no hover; no toque, acende o card do meio da tela.
 - Do card para o case: `view-transition-name: caso` no card clicado e no `.case-hero-right`.
 
