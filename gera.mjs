@@ -102,7 +102,7 @@ function cabeca(p, l) {
 <meta name="description" content="${esc(des)}">
 <meta name="author" content="Giuliana Lopes Galvão">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<link rel="canonical" href="${u}">
+${p === 'index' ? '<meta name="google-site-verification" content="g6SlqotqTf8NoTRWAd7mrtcw8bKX8oFrt4SWd_K17mQ">\n' : ''}<link rel="canonical" href="${u}">
 <link rel="alternate" hreflang="pt-BR" href="${SITE + url(p, 'pt')}">
 <link rel="alternate" hreflang="en" href="${SITE + url(p, 'en')}">
 <link rel="alternate" hreflang="x-default" href="${SITE + url(p, 'en')}">

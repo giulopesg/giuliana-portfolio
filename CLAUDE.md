@@ -70,6 +70,7 @@ Serviços oferecidos:
 - **Cookies:** Analytics e Clarity só carregam depois de "Aceitar". "Aceitar" e "Recusar" têm sempre o mesmo peso visual. O botão Cookies no rodapé deixa mudar de ideia. Ferramenta nova de medição entra em `medir()` e na página de privacidade.
 - **Dado pessoal de terceiros** (nome, CPF, documento, rosto com nome) nunca aparece em imagem nem em nome de arquivo.
 - TechBack: as telas do relatório não ampliam de propósito.
+- **Google Search Console:** a tag `google-site-verification` em `gera.mjs` fica para sempre. Sem ela, o acesso cai.
 - Etiqueta "Novo" no card: `novo: true` no WORK.
 
 
