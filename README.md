@@ -6,8 +6,8 @@ Site de serviços de UX Design e engenharia de IA. HTML estático hospedado na V
 
 ## Stack
 - HTML5 + CSS3 + Vanilla JS
-- Vite (build tool)
-- Google Fonts: Cormorant Garamond, DM Sans, DM Mono
+- `gera.mjs`: cria `publico/` com uma página por idioma, sem dependências (`npm run dev` para ver)
+- Fontes no próprio site: Cormorant Garamond, DM Sans, DM Mono
 - Deploy: Vercel (static)
 
 ## Estrutura
@@ -29,7 +29,9 @@ Site de serviços de UX Design e engenharia de IA. HTML estático hospedado na V
 ├── bb-influencer-case.html   ← Case: BB Escola de Influenciadores (Sistemas e apps)
 ├── previsul-case.html        ← Case: Previsul (Consultoria UX)
 ├── robots.txt                ← SEO: crawl rules
-├── sitemap.xml               ← SEO: sitemap
+├── gera.mjs                  ← cria o site em publico/ (e o sitemap)
+├── paginas.mjs               ← título, descrição e data de cada página
+├── alts.mjs                  ← descrição das imagens nos dois idiomas
 ├── vercel.json               ← Vercel config: redirects, headers, cache
 ├── images/                   ← Fotos da Giuliana
 ├── cases/                    ← Assets dos cases
@@ -44,7 +46,6 @@ Site de serviços de UX Design e engenharia de IA. HTML estático hospedado na V
 │   ├── cpflsolucoes/
 │   └── bancodobrasil-escoladeinfluenciadores/
 ├── files/                    ← CV e documentos
-├── vite.config.js
 └── package.json
 ```
 

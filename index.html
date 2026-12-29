@@ -412,6 +412,9 @@
   .hero-glow-wrap { position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
   .hero-glow { position:absolute; left:calc(26% - 450px); top:calc(46% - 450px); width:900px; height:900px; border-radius:50%; background:radial-gradient(circle, rgba(140,70,230,.62) 0%, rgba(107,79,160,.26) 38%, transparent 68%); pointer-events:none; will-change:transform; }
 
+  /* No celular o brilho fica em medida fixa: em % ele pulava quando as fontes chegavam */
+  @media (max-width: 900px) { .hero-glow { top:363px; bottom:auto; } }
+
   /* ── WORK GRID MOTION ── */
   .work-card-img::before, a .work-card-tile::before { content: ''; position: absolute; inset: 0; background: var(--cor, var(--plum)); clip-path: circle(0 at var(--mx, 50%) var(--my, 60%)); transition: clip-path 0.75s cubic-bezier(0.3, 0, 0.1, 1); }
   .work-card.on .work-card-img::before, .work-card.on .work-card-tile::before { clip-path: circle(150% at var(--mx, 50%) var(--my, 60%)); }
