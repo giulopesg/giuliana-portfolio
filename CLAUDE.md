@@ -66,7 +66,8 @@ Serviços oferecidos:
 - **Imagens:** sempre `.webp`, até 1600px de largura, com uma cópia `-720.webp` para o celular. Tamanhos em `imagens.json`. Imagem trocada ganha **nome novo**, porque o navegador guarda a antiga por um ano.
 - **Vídeos:** H.264 (nunca HEVC, que muitos navegadores não abrem), sem som, com `controls`, capa e `preload="none"`. `data-toca` = toca sozinho quando aparece.
 - **Imagem de compartilhamento:** `images/og/<pagina>-pt.jpg` e `-en.jpg`, 1200x630.
-- `comum.js`: menu, idioma, vídeos, Google Analytics e Clarity. Entra sozinho em todas as páginas.
+- `comum.js`: menu, idioma, vídeos, aviso de cookies, Google Analytics e Clarity. Entra sozinho em todas as páginas.
+- **Cookies:** Analytics e Clarity só carregam depois de "Aceitar". "Aceitar" e "Recusar" têm sempre o mesmo peso visual. O botão Cookies no rodapé deixa mudar de ideia. Ferramenta nova de medição entra em `medir()` e na página de privacidade.
 - **Dado pessoal de terceiros** (nome, CPF, documento, rosto com nome) nunca aparece em imagem nem em nome de arquivo.
 - TechBack: as telas do relatório não ampliam de propósito.
 - Etiqueta "Novo" no card: `novo: true` no WORK.

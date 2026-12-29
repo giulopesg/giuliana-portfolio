@@ -75,7 +75,24 @@ a.lang-btn{text-decoration:none;display:inline-flex;align-items:center;justify-c
 .case-back,.footer-back,.contact-detail a,footer a{display:inline-flex;align-items:center;min-height:32px}
 .outro{position:fixed;left:16px;right:16px;bottom:16px;z-index:200;margin:auto;max-width:460px;display:flex;align-items:center;gap:14px;background:#1C1917;color:#fff;border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:12px 12px 12px 22px;font:400 16px/1.4 'DM Sans',sans-serif;box-shadow:0 12px 40px rgba(0,0,0,.35)}
 .outro a{margin-left:auto;background:#fff;color:#1C1917;border-radius:30px;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:500;white-space:nowrap}
-.outro button{background:none;border:0;color:#fff;font-size:22px;width:44px;height:44px;cursor:pointer;border-radius:50%;flex:none}`;
+.outro button{background:none;border:0;color:#fff;font-size:22px;width:44px;height:44px;cursor:pointer;border-radius:50%;flex:none}
+.biscoito{position:fixed;left:24px;bottom:24px;z-index:190;width:396px;max-width:calc(100vw - 32px);box-sizing:border-box;padding:24px;border-radius:24px;color:#fff;font:400 16px/1.55 'DM Sans','DM Sans R',sans-serif;background:radial-gradient(120% 130% at 0% 0%,rgba(130,84,210,.62),rgba(40,26,64,.5) 55%,transparent),rgba(20,15,28,.86);-webkit-backdrop-filter:blur(20px) saturate(1.3);backdrop-filter:blur(20px) saturate(1.3);border:1px solid rgba(255,255,255,.18);box-shadow:0 24px 60px rgba(10,5,20,.42),inset 0 1px 0 rgba(255,255,255,.14)}
+.biscoito-topo{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.biscoito svg{width:44px;height:44px;flex:none}
+.biscoito h2{margin:0;font:400 30px/1.1 'Cormorant Garamond','Cormorant R',serif;color:#fff;letter-spacing:0}
+.biscoito h2 em{font-style:italic;color:#D6C2F5}
+.biscoito p{margin:0 0 18px;color:rgba(255,255,255,.86);font-size:16px}
+.biscoito p a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.biscoito-botoes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.biscoito button{min-height:48px;border-radius:40px;border:1px solid rgba(255,255,255,.34);background:rgba(255,255,255,.1);color:#fff;font:500 16px/1 'DM Sans','DM Sans R',sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.biscoito button:hover{background:#E4D9F7;color:#1C1917}
+.biscoito :focus-visible{outline:3px solid #D6C2F5;outline-offset:3px}
+.biscoito .mordida{transform:scale(0);transform-origin:36px 10px;transition:transform .22s cubic-bezier(.3,1.5,.5,1)}
+.biscoito.mordeu .mordida{transform:scale(1)}
+.cookies-link{background:none;border:0;padding:0;margin:0;font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;min-height:24px}
+footer p a,footer p .cookies-link{color:inherit;text-decoration:underline;text-underline-offset:3px}footer p .cookies-link{margin-left:16px}
+@media (prefers-reduced-motion:no-preference){.biscoito{animation:biscoito .55s cubic-bezier(.2,.8,.2,1)}@keyframes biscoito{from{opacity:0;transform:translateY(24px)}}}
+@media (max-width:600px){.biscoito{left:16px;right:16px;bottom:16px;width:auto;padding:18px;border-radius:22px}.biscoito-topo{margin-bottom:6px}.biscoito svg{width:36px;height:36px}.biscoito h2{font-size:27px}.biscoito p{margin-bottom:14px;line-height:1.45}}`;
 
 function cabeca(p, l) {
   const [tit, des] = PAGINAS[p][l], u = SITE + url(p, l), im = `${SITE}/images/og/${p}-${l}.jpg`;
@@ -158,7 +175,7 @@ function pagina(p, l) {
     .replace(/localStorage\.getItem\('lang'\)/g, `'${l}'`).replace(/localStorage\.setItem\('lang', lang\);?/g, '')
     .replace(/<a ([^>]*)target="_blank"(?![^>]*rel=)/g, '<a $1target="_blank" rel="noopener"');
   if (['index', 'about', 'recrutadores'].includes(p)) c = c.replace(new RegExp(`(<a href="${p}\\.html"[^>]*class="(?:nav-link )?active")`, 'g'), '$1 aria-current="page"');
-  c = c.replace(/<footer>\s*<p>(&copy;[^<]*)<\/p>/, `<footer>\n    <p>$1 · <a href="privacidade.html">${l === 'en' ? 'Privacy' : 'Privacidade'}</a></p>`);
+  c = c.replace(/<footer>\s*<p>((?:&copy;|©)[^<]*)<\/p>/, `<footer>\n    <p>$1 · <a href="privacidade.html">${l === 'en' ? 'Privacy' : 'Privacidade'}</a></p>`);
   c = textos(imagens(links(c, l), l), l);
   const html = `<!DOCTYPE html>
 <html lang="${l === 'en' ? 'en' : 'pt-BR'}">
