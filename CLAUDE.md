@@ -37,12 +37,21 @@ Serviços oferecidos:
 5. **Clientes sob sigilo:** nunca citar órgão ou empresa contratante sem autorização. Na dúvida, usar descrição genérica (ex.: "Governo · segurança pública").
 6. **Contato:** um único número, `wa.me/5511993862967`, **só WhatsApp** (nunca "telefone").
 7. **Nenhum trabalho é removido.** Novo trabalho entra com tags de serviço (pode ter mais de uma).
-8. **Grade de trabalhos:** no máximo 3 por linha. Card sem página (`hidden: true` ou sem `link`) nunca tem seta ↗ nem hover de link.
+8. **Grade de trabalhos:** 2 por linha (1 no celular). Card sem página (`hidden: true` ou sem `link`) nunca tem seta ↗ nem hover de link.
 9. **Não escurecer o about.html** — imagens com fundo branco.
 10. **Hero do index sem `.reveal`**; observer `threshold: 0.05`, `rootMargin: '0px 0px -20px 0px'`.
 11. **Mentoria/`aprender` fora do menu** até voltar.
 
 ---
+
+### Fontes e movimento (Giu aprovou em 29/12/2026)
+- **Tamanho mínimo:** 13px em etiqueta, 18px em texto corrido, 16px em menu e rodapé.
+- **Foto da Giu nunca se mexe** (acessibilidade). A luz roxa atrás dela segue o mouse e só ele.
+- Nada se move sozinho por mais de 5 segundos. Movimento responde a mouse ou rolagem, e só nos trabalhos e no método. Textos, sobre e contato ficam calmos.
+- `prefers-reduced-motion`: cards sem inclinação e método vira lista.
+- Card: a cor do projeto (`cor` no WORK) se espalha no hover; no toque, acende o card do meio da tela.
+- Do card para o case: `view-transition-name: caso` no card clicado e no `.case-hero-right`.
+
 
 ## Regras de desenvolvimento
 
