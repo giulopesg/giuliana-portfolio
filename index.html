@@ -1008,7 +1008,7 @@ function renderWork() {
     } else if (w.ph) {
       visual = `<div class="work-card-ph">[ ${w.ph} ]</div>`;
     }
-    const tags = w.tags.map(tag => `<span class="chip">${tag}</span>`).join('');
+    const tags = w.tags.map(tag => `<span class="chip">${t((SERVICES.find(sv => sv.id === tag) || { title: tag }).title)}</span>`).join('');
     const arrow = hasLink ? `<span class="work-card-arrow" aria-hidden="true">↗</span>` : '';
     return `<${tag}${hrefAttr} class="work-card${hasLink ? '' : ' no-link'}" data-work="${t(w.title)}"${w.cor ? ` style="--cor:${w.cor}"` : ''}>
       ${visual}

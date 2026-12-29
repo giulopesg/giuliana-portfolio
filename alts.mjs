@@ -98,4 +98,5 @@ export const ALTS = {
 'TechBack BB: quick wins roadmap overview for 1-3 month actions':['Página do relatório: ações rápidas, de 1 a 3 meses','Report page: quick wins for the next 1 to 3 months'],
 'TechBack BB: long-term actions roadmap overview for 3-12 month initiatives':['Página do relatório: ações de 3 a 12 meses','Report page: actions for the next 3 to 12 months'],
 'TechBack BB: complete 2025 product roadmap built from field research':['Página do relatório: plano completo de 2025','Report page: full 2025 roadmap'],
+  'Filtrar trabalhos': ['Filtrar trabalhos', 'Filter work'],
 };
