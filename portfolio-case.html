@@ -1046,6 +1046,9 @@
     @view-transition { navigation: auto; }
     ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 280ms; }
     nav { view-transition-name: navbar; }
+    .case-hero-right { view-transition-name: caso; }
+    ::view-transition-group(caso) { animation-duration: 620ms; animation-timing-function: cubic-bezier(0.5, 0, 0.1, 1); }
+    ::view-transition-old(caso), ::view-transition-new(caso) { height: 100%; object-fit: cover; overflow: clip; }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
         animation-duration: 0.01ms !important;
