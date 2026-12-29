@@ -53,6 +53,7 @@ Serviços oferecidos:
 - `cena.js`: cena do método, usada na home (rolagem) e em Recrutadores (clique). Mudou ali, muda nas duas.
 - Sobre: desenhos `.traco` se traçam uma vez; `.linha` acende com a rolagem; `.tinta` (cor que se espalha) só no que é clicável. Ícones de linha, nunca emoji.
 - Card: a cor do projeto (`cor` no WORK) se espalha no hover; no toque, acende o card do meio da tela.
+- Abertura do case: mockup `.hero-mock` sobre a mesma `cor` do card, com números ou frase embaixo. Petrobras usa o resultado SUS, porque não tem mockup.
 - Do card para o case: `view-transition-name: caso` no card clicado e no `.case-hero-right`.
 
 

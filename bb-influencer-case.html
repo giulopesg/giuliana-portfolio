@@ -1266,6 +1266,25 @@
     .phase-num, .mechanic-num, .v-num, .deliverable-tag, .phase-name, .platform-name, .cs-label:not(.light) { color: #8A5A00; }
     .impact-banner-label{opacity:.9}
       nav .lang-btn, .nav-mobile .lang-btn { color: rgba(255,255,255,0.72); } nav .lang-btn.active, .nav-mobile .lang-btn.active { color: #fff; }
+  
+    /* ── ABERTURA COM O MOCKUP (mesma cor e imagem do card da home) ── */
+    .case-hero-right { display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 28px; padding: 112px 44px 44px; background: #F9DD16; }
+    .hero-mock { flex: 1 1 0; min-height: 300px; width: 100%; object-fit: contain; }
+    .hero-stats-grid, .hero-quote-card { position: relative; flex: none; width: 100%; max-width: none; margin: 0; box-sizing: border-box; background: rgba(18,13,24,0.88); border: 0; border-radius: 20px; backdrop-filter: none; color: #fff; }
+    .hero-stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; overflow: hidden; padding: 0; }
+    .hero-stats-grid .hero-stat, .hero-stats-grid .hero-stat-card { background: none; border: 0; border-radius: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; padding: 18px 24px; text-align: left; }
+    .hero-stats-grid .hero-stat-num { font-size: 40px; color: #fff; }
+    .hero-stats-grid .hero-stat-num span { color: #fff; }
+    .hero-stats-grid .hero-stat-label { color: rgba(255,255,255,0.82); font-size: 15px; line-height: 1.4; }
+    .hero-quote-card { padding: 28px 32px; }
+    .hero-quote-card blockquote { font-size: 25px; line-height: 1.35; margin-bottom: 12px; color: #fff; }
+    .hero-quote-card cite { color: rgba(255,255,255,0.82); }
+    @media (max-width: 900px) {
+      .case-hero-right { display: flex; min-height: 0; padding: 32px 24px; gap: 24px; }
+      .hero-mock { flex: none; min-height: 0; height: 72vw; max-height: 460px; }
+      .hero-stats-grid { grid-template-columns: 1fr 1fr; }
+      .hero-stats-grid .hero-stat, .hero-stats-grid .hero-stat-card { padding: 16px 18px; }
+    }
   </style>
 </head>
 
@@ -1331,7 +1350,7 @@
           <span class="en-inline">Banco do Brasil · Escola de Influenciadores</span>
           <span class="pt-inline">Banco do Brasil · Escola de Influenciadores</span>
         </div>
-        <h1 class="case-hero-title">Influencer<br>School.</h1>
+        <h1 class="case-hero-title"><span class="pt">Escola de<br>Influenciadores.</span><span class="en">Influencer<br>School.</span></h1>
         <p class="case-hero-subtitle">
           <span class="en-inline">Gamification Platform</span>
           <span class="pt-inline">Plataforma de Gamificação</span>
@@ -1370,43 +1389,7 @@
       </div>
 
       <div class="case-hero-right">
-        <div class="hero-deco-bg">
-          <svg viewBox="0 0 600 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
-            <defs>
-              <radialGradient id="bgBb" cx="50%" cy="50%" r="70%">
-                <stop offset="0%" stop-color="#4A2800" />
-                <stop offset="100%" stop-color="#3A1800" />
-              </radialGradient>
-              <radialGradient id="orbBb" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#B07800" stop-opacity="0.3" />
-                <stop offset="100%" stop-color="#B07800" stop-opacity="0" />
-              </radialGradient>
-            </defs>
-            <rect width="600" height="800" fill="url(#bgBb)" />
-            <ellipse cx="300" cy="380" rx="280" ry="280" fill="url(#orbBb)" />
-            <g opacity="0.12" fill="none" stroke="#F5D48A" stroke-width="0.6">
-              <polygon points="300,160 316,200 360,206 328,236 336,280 300,260 264,280 272,236 240,206 284,200" />
-              <polygon points="140,320 152,348 182,352 160,374 166,404 140,390 114,404 120,374 98,352 128,348" />
-              <polygon points="460,320 472,348 502,352 480,374 486,404 460,390 434,404 440,374 418,352 448,348" />
-            </g>
-            <g opacity="0.1" stroke="#F5D48A" stroke-width="0.5">
-              <rect x="160" y="480" width="280" height="10" rx="5" fill="none" />
-              <rect x="160" y="480" width="196" height="10" rx="5" fill="#F5D48A" opacity="0.15" />
-              <text x="450" y="489" font-family="monospace" font-size="9" fill="#F5D48A">70%</text>
-              <rect x="160" y="510" width="280" height="10" rx="5" fill="none" />
-              <rect x="160" y="510" width="252" height="10" rx="5" fill="#F5D48A" opacity="0.12" />
-              <text x="450" y="519" font-family="monospace" font-size="9" fill="#F5D48A">90%</text>
-              <rect x="160" y="540" width="280" height="10" rx="5" fill="none" />
-              <rect x="160" y="540" width="140" height="10" rx="5" fill="#F5D48A" opacity="0.1" />
-              <text x="450" y="549" font-family="monospace" font-size="9" fill="#F5D48A">50%</text>
-            </g>
-            <g opacity="0.06">
-              <text x="80" y="640" font-family="monospace" font-size="10" fill="#F5D48A">xp_earned: 2400</text>
-              <text x="80" y="665" font-family="monospace" font-size="10" fill="#F5D48A">badges_unlocked: 8</text>
-              <text x="80" y="690" font-family="monospace" font-size="10" fill="#F5D48A">leaderboard_rank: 1</text>
-            </g>
-          </svg>
-        </div>
+        <img class="hero-mock" src="cases/bancodobrasil-escoladeinfluenciadores/bancomock.png" alt="Plataforma da Escola de Influenciadores num notebook e em dois celulares">
         <div class="hero-stats-grid">
           <div class="hero-stat">
             <div class="hero-stat-num">8<span>+</span></div>

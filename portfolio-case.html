@@ -1062,6 +1062,25 @@
     /* contraste AA em fundo claro */
     .learning-num { color: #6B4FA0; }
     
+  
+    /* ── ABERTURA COM O MOCKUP (mesma cor e imagem do card da home) ── */
+    .case-hero-right { display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 28px; padding: 112px 44px 44px; background: #6B4FA0; }
+    .hero-mock { flex: 1 1 0; min-height: 300px; width: 100%; object-fit: contain; }
+    .hero-stats-grid, .hero-quote-card { position: relative; flex: none; width: 100%; max-width: none; margin: 0; box-sizing: border-box; background: rgba(18,13,24,0.88); border: 0; border-radius: 20px; backdrop-filter: none; color: #fff; }
+    .hero-stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; overflow: hidden; padding: 0; }
+    .hero-stats-grid .hero-stat, .hero-stats-grid .hero-stat-card { background: none; border: 0; border-radius: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; padding: 18px 24px; text-align: left; }
+    .hero-stats-grid .hero-stat-num { font-size: 40px; color: #fff; }
+    .hero-stats-grid .hero-stat-num span { color: #fff; }
+    .hero-stats-grid .hero-stat-label { color: rgba(255,255,255,0.82); font-size: 15px; line-height: 1.4; }
+    .hero-quote-card { padding: 28px 32px; }
+    .hero-quote-card blockquote { font-size: 25px; line-height: 1.35; margin-bottom: 12px; color: #fff; }
+    .hero-quote-card cite { color: rgba(255,255,255,0.82); }
+    @media (max-width: 900px) {
+      .case-hero-right { display: flex; min-height: 0; padding: 32px 24px; gap: 24px; }
+      .hero-mock { flex: none; min-height: 0; height: 72vw; max-height: 460px; }
+      .hero-stats-grid { grid-template-columns: 1fr 1fr; }
+      .hero-stats-grid .hero-stat, .hero-stats-grid .hero-stat-card { padding: 16px 18px; }
+    }
   </style>
 </head>
 
@@ -1158,52 +1177,7 @@
         </div>
       </div>
       <div class="case-hero-right">
-        <div class="hero-code-bg">
-          <svg viewBox="0 0 600 800" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
-            <defs>
-              <radialGradient id="bg2" cx="50%" cy="50%" r="70%">
-                <stop offset="0%" stop-color="#2A1F3D" />
-                <stop offset="100%" stop-color="#1C1917" />
-              </radialGradient>
-              <radialGradient id="orb3" cx="50%" cy="50%" r="50%">
-                <stop offset="0%" stop-color="#6B4FA0" stop-opacity="0.4" />
-                <stop offset="100%" stop-color="#6B4FA0" stop-opacity="0" />
-              </radialGradient>
-              <filter id="glow">
-                <feGaussianBlur stdDeviation="20" />
-              </filter>
-            </defs>
-            <rect width="600" height="800" fill="url(#bg2)" />
-            <ellipse cx="300" cy="400" rx="300" ry="300" fill="url(#orb3)" filter="url(#glow)" />
-            <!-- Terminal-like decorative lines -->
-            <g opacity="0.15" stroke="#D4C8EF" stroke-width="1" fill="none">
-              <text x="60" y="180" font-family="monospace" font-size="12" fill="#D4C8EF" opacity="0.3">&gt; npm run
-                dev</text>
-              <text x="60" y="210" font-family="monospace" font-size="12" fill="#8B6FC0" opacity="0.25"> building
-                portfolio...</text>
-              <text x="60" y="260" font-family="monospace" font-size="12" fill="#D4C8EF" opacity="0.2">&lt;html
-                lang="en"&gt;</text>
-              <text x="60" y="290" font-family="monospace" font-size="12" fill="#D4C8EF" opacity="0.15">
-                &lt;head&gt;</text>
-              <text x="60" y="320" font-family="monospace" font-size="12" fill="#8B6FC0" opacity="0.18">
-                &lt;title&gt;Portfolio&lt;/title&gt;</text>
-              <text x="60" y="370" font-family="monospace" font-size="12" fill="#D4C8EF" opacity="0.12">
-                &lt;style&gt;</text>
-              <text x="60" y="400" font-family="monospace" font-size="12" fill="#D4C8EF" opacity="0.15"> .hero {
-                min-height: 100vh; }</text>
-              <text x="60" y="430" font-family="monospace" font-size="12" fill="#8B6FC0" opacity="0.12"> color:
-                var(--plum);</text>
-              <text x="60" y="480" font-family="monospace" font-size="12" fill="#D4C8EF" opacity="0.18">&gt; git commit
-                -m "deploy"</text>
-              <text x="60" y="510" font-family="monospace" font-size="12" fill="#8B6FC0" opacity="0.15"> [main abc1234]
-                deploy</text>
-              <text x="60" y="560" font-family="monospace" font-size="12" fill="#D4C8EF" opacity="0.22">&gt; vercel
-                --prod</text>
-              <text x="60" y="590" font-family="monospace" font-size="12" fill="#6B4FA0" opacity="0.2"> Ready!
-                https://giulopes...</text>
-            </g>
-          </svg>
-        </div>
+        <img class="hero-mock" src="cases/portfolio/giumock.png" alt="Este portfólio num notebook e em dois celulares">
         <div class="hero-stats-grid">
           <div class="hero-stat-card">
             <div class="hero-stat-num">8</div>
