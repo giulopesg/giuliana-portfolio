@@ -1,0 +1,634 @@
+{
+"cases/bancodobrasil-escoladeinfluenciadores/bancomock-720.webp": [
+720,
+546
+],
+"cases/bancodobrasil-escoladeinfluenciadores/bancomock.webp": [
+1600,
+1214
+],
+"cases/bancodobrasil-escoladeinfluenciadores/fluxodetarefasdousuario.webp": [
+804,
+1242
+],
+"cases/bancodobrasil-escoladeinfluenciadores/navegacao-capa.webp": [
+1280,
+712
+],
+"cases/bancodobrasil-escoladeinfluenciadores/wireframesbaixa-720.webp": [
+720,
+553
+],
+"cases/bancodobrasil-escoladeinfluenciadores/wireframesbaixa.webp": [
+1140,
+876
+],
+"cases/cpflsolucoes/Home-720.webp": [
+720,
+2814
+],
+"cases/cpflsolucoes/Home.webp": [
+1000,
+3908
+],
+"cases/cpflsolucoes/cpflmock-720.webp": [
+720,
+637
+],
+"cases/cpflsolucoes/cpflmock.webp": [
+1500,
+1327
+],
+"cases/cpflsolucoes/navegacao-capa.webp": [
+1280,
+624
+],
+"cases/cpflsolucoes/wireframehome-720.webp": [
+720,
+3342
+],
+"cases/cpflsolucoes/wireframehome.webp": [
+1000,
+4642
+],
+"cases/cpflsolucoes/wireframemercadolivre-720.webp": [
+720,
+3064
+],
+"cases/cpflsolucoes/wireframemercadolivre.webp": [
+1000,
+4256
+],
+"cases/cpflsolucoes/wireframesobre-720.webp": [
+720,
+2127
+],
+"cases/cpflsolucoes/wireframesobre.webp": [
+1000,
+2954
+],
+"cases/meuoraculopessoal/media/mock-720.webp": [
+720,
+472
+],
+"cases/meuoraculopessoal/media/mock.webp": [
+1600,
+1048
+],
+"cases/neuroot/aionboarding.webp": [
+386,
+838
+],
+"cases/neuroot/home.webp": [
+386,
+838
+],
+"cases/neuroot/homepraticaconcluida.webp": [
+386,
+838
+],
+"cases/neuroot/navegacao-capa.webp": [
+386,
+838
+],
+"cases/neuroot/neurootmock-720.webp": [
+720,
+724
+],
+"cases/neuroot/neurootmock.webp": [
+1600,
+1608
+],
+"cases/neuroot/praticaconcluida.webp": [
+386,
+838
+],
+"cases/neuroot/sobreoapp.webp": [
+386,
+838
+],
+"cases/neuroot/timer.webp": [
+386,
+838
+],
+"cases/nudge/dashboard-720.webp": [
+720,
+924
+],
+"cases/nudge/dashboard.webp": [
+1600,
+2054
+],
+"cases/nudge/home-720.webp": [
+720,
+348
+],
+"cases/nudge/home.webp": [
+1600,
+774
+],
+"cases/nudge/mobile-quizresult.webp": [
+387,
+1498
+],
+"cases/nudge/mobile-quizscreen1.webp": [
+387,
+838
+],
+"cases/nudge/mobile-quizscreenending.webp": [
+387,
+838
+],
+"cases/nudge/mockup-720.webp": [
+720,
+618
+],
+"cases/nudge/mockup.webp": [
+1266,
+1086
+],
+"cases/nudge/profile-720.webp": [
+720,
+684
+],
+"cases/nudge/profile.webp": [
+1600,
+1519
+],
+"cases/portfolio/about-desktop-720.webp": [
+720,
+450
+],
+"cases/portfolio/about-desktop.webp": [
+1440,
+900
+],
+"cases/portfolio/case-neuroot-desktop-720.webp": [
+720,
+450
+],
+"cases/portfolio/case-neuroot-desktop.webp": [
+1440,
+900
+],
+"cases/portfolio/case-techback-desktop-720.webp": [
+720,
+450
+],
+"cases/portfolio/case-techback-desktop.webp": [
+1440,
+900
+],
+"cases/portfolio/git-log-history-720.webp": [
+720,
+432
+],
+"cases/portfolio/git-log-history.webp": [
+1440,
+864
+],
+"cases/portfolio/giumock-720.webp": [
+720,
+440
+],
+"cases/portfolio/giumock.webp": [
+1600,
+978
+],
+"cases/portfolio/home-desktop-720.webp": [
+720,
+450
+],
+"cases/portfolio/home-desktop.webp": [
+1440,
+900
+],
+"cases/portfolio/home-mobile.webp": [
+390,
+844
+],
+"cases/portfolio/terminal-claude-code-720.webp": [
+720,
+450
+],
+"cases/portfolio/terminal-claude-code.webp": [
+1440,
+900
+],
+"cases/previsul/blueprint-analistas-720.webp": [
+720,
+388
+],
+"cases/previsul/blueprint-analistas.webp": [
+1035,
+558
+],
+"cases/previsul/blueprint-tma-720.webp": [
+720,
+388
+],
+"cases/previsul/blueprint-tma.webp": [
+1035,
+558
+],
+"cases/previsul/gestao-documentos.webp": [
+675,
+478
+],
+"cases/previsul/gestao-pagamento.webp": [
+673,
+478
+],
+"cases/previsul/gestao-painel-720.webp": [
+720,
+448
+],
+"cases/previsul/gestao-painel.webp": [
+1025,
+638
+],
+"cases/previsul/imersao-call-center-720.webp": [
+720,
+305
+],
+"cases/previsul/imersao-call-center.webp": [
+1035,
+438
+],
+"cases/previsul/imersao-corretoras-720.webp": [
+720,
+303
+],
+"cases/previsul/imersao-corretoras.webp": [
+1035,
+436
+],
+"cases/previsul/imersao-porto-alegre-720.webp": [
+720,
+303
+],
+"cases/previsul/imersao-porto-alegre.webp": [
+1035,
+436
+],
+"cases/previsul/imersao-stakeholders-720.webp": [
+720,
+305
+],
+"cases/previsul/imersao-stakeholders.webp": [
+1035,
+438
+],
+"cases/previsul/planejamento-720.webp": [
+720,
+336
+],
+"cases/previsul/planejamento.webp": [
+1025,
+478
+],
+"cases/previsul/portal-documentos.webp": [
+675,
+478
+],
+"cases/previsul/portal-inicio-720.webp": [
+720,
+448
+],
+"cases/previsul/portal-inicio.webp": [
+1025,
+638
+],
+"cases/previsul/portal-login.webp": [
+675,
+478
+],
+"cases/previsul/previsulmock-720.webp": [
+720,
+436
+],
+"cases/previsul/previsulmock.webp": [
+1600,
+968
+],
+"cases/previsul/teste-1.webp": [
+675,
+438
+],
+"cases/previsul/teste-2.webp": [
+673,
+438
+],
+"cases/previsul/teste-3.webp": [
+675,
+438
+],
+"cases/previsul/teste-4.webp": [
+675,
+438
+],
+"cases/previsul/teste-5.webp": [
+673,
+438
+],
+"cases/previsul/workshop-720.webp": [
+720,
+591
+],
+"cases/previsul/workshop.webp": [
+1029,
+844
+],
+"cases/salina/capa-720.webp": [
+720,
+450
+],
+"cases/salina/capa.webp": [
+1600,
+1000
+],
+"cases/salina/carrinho.webp": [
+780,
+1800
+],
+"cases/salina/celulares-720.webp": [
+720,
+450
+],
+"cases/salina/celulares.webp": [
+1600,
+1000
+],
+"cases/salina/desktop-720.webp": [
+720,
+450
+],
+"cases/salina/desktop.webp": [
+1600,
+1000
+],
+"cases/salina/mock-720.webp": [
+720,
+494
+],
+"cases/salina/mock.webp": [
+1400,
+960
+],
+"cases/salina/movimento-720.webp": [
+720,
+450
+],
+"cases/salina/movimento.webp": [
+1600,
+1000
+],
+"cases/salina/notas.webp": [
+780,
+1800
+],
+"cases/solanawtf/Screenshot-UNLOCKEDDED-720.webp": [
+720,
+554
+],
+"cases/solanawtf/Screenshot-UNLOCKEDDED.webp": [
+1191,
+917
+],
+"cases/solanawtf/Screenshot-UNLOCKEDMAID-720.webp": [
+720,
+550
+],
+"cases/solanawtf/Screenshot-UNLOCKEDMAID.webp": [
+1201,
+917
+],
+"cases/solanawtf/mockupsolanawtf-720.webp": [
+720,
+553
+],
+"cases/solanawtf/mockupsolanawtf.webp": [
+1600,
+1229
+],
+"cases/solanawtf/navegacao-capa.webp": [
+1280,
+618
+],
+"cases/solanawtf/screencapture-giulopesgalvao-br-solana-wtf-home-720.webp": [
+720,
+451
+],
+"cases/solanawtf/screencapture-giulopesgalvao-br-solana-wtf-home.webp": [
+1600,
+1003
+],
+"cases/stellanum/capas-720.webp": [
+720,
+450
+],
+"cases/stellanum/capas.webp": [
+1600,
+1000
+],
+"cases/stellanum/casa-720.webp": [
+720,
+348
+],
+"cases/stellanum/casa.webp": [
+1600,
+774
+],
+"cases/stellanum/eixo-720.webp": [
+720,
+437
+],
+"cases/stellanum/eixo.webp": [
+1600,
+972
+],
+"cases/stellanum/marca-720.webp": [
+720,
+450
+],
+"cases/stellanum/marca.webp": [
+1600,
+1000
+],
+"cases/stellanum/mock-720.webp": [
+720,
+494
+],
+"cases/stellanum/mock.webp": [
+1400,
+960
+],
+"cases/stellanum/paginas-720.webp": [
+720,
+288
+],
+"cases/stellanum/paginas.webp": [
+1600,
+640
+],
+"cases/stellanum/pedido-720.webp": [
+720,
+450
+],
+"cases/stellanum/pedido.webp": [
+1600,
+1000
+],
+"cases/techback/catador-2-720.webp": [
+720,
+960
+],
+"cases/techback/catador-2.webp": [
+960,
+1280
+],
+"cases/techback/catadora-1-720.webp": [
+720,
+960
+],
+"cases/techback/catadora-1.webp": [
+960,
+1280
+],
+"cases/techback/catadora-3-720.webp": [
+720,
+960
+],
+"cases/techback/catadora-3.webp": [
+960,
+1280
+],
+"cases/techback/operador-1-720.webp": [
+720,
+960
+],
+"cases/techback/operador-1.webp": [
+960,
+1280
+],
+"cases/techback/techbackmock-720.webp": [
+720,
+960
+],
+"cases/techback/techbackmock.webp": [
+1200,
+1600
+],
+"cases/techback/visitante-1-720.webp": [
+720,
+960
+],
+"cases/techback/visitante-1.webp": [
+960,
+1280
+],
+"cases/techback/visitante-2-720.webp": [
+720,
+960
+],
+"cases/techback/visitante-2.webp": [
+960,
+1280
+],
+"images/giuliana-branco-1-720.webp": [
+820,
+1230
+],
+"images/giuliana-branco-1.webp": [
+1024,
+1536
+],
+"images/giuliana-branco-2-720.webp": [
+820,
+1230
+],
+"images/giuliana-branco-2.webp": [
+1024,
+1536
+],
+"images/giuliana-preto-1-1-720.webp": [
+820,
+1230
+],
+"images/giuliana-preto-1-1.webp": [
+1024,
+1536
+],
+"images/techback/field-01-720.webp": [
+720,
+406
+],
+"images/techback/field-01.webp": [
+1097,
+618
+],
+"images/techback/field-02-720.webp": [
+720,
+406
+],
+"images/techback/field-02.webp": [
+1097,
+618
+],
+"images/techback/field-03-720.webp": [
+720,
+406
+],
+"images/techback/field-03.webp": [
+1097,
+618
+],
+"images/techback/field-04-720.webp": [
+720,
+406
+],
+"images/techback/field-04.webp": [
+1097,
+618
+],
+"images/techback/field-05-720.webp": [
+720,
+406
+],
+"images/techback/field-05.webp": [
+1097,
+618
+],
+"images/techback/field-06-720.webp": [
+720,
+406
+],
+"images/techback/field-06.webp": [
+1097,
+618
+],
+"images/techback/field-13-720.webp": [
+720,
+406
+],
+"images/techback/field-13.webp": [
+1097,
+618
+],
+"images/techback/field-14-720.webp": [
+720,
+406
+],
+"images/techback/field-14.webp": [
+1097,
+618
+],
+"images/techback/field-15-720.webp": [
+720,
+406
+],
+"images/techback/field-15.webp": [
+1097,
+618
+]
+}

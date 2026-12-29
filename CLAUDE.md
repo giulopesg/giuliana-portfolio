@@ -57,6 +57,21 @@ Serviços oferecidos:
 - Do card para o case: `view-transition-name: caso` no card clicado e no `.case-hero-right`.
 
 
+## Como o site é publicado (desde 29/12/2026)
+
+- Os `.html` da raiz têm os **dois idiomas**. `gera.mjs` cria o site em `publico/`: português em `/pagina`, inglês em `/en/pagina`. A Vercel roda isso a cada envio. Para ver aqui: `npm run dev`.
+- `gera.mjs` **para a publicação** se achar link quebrado, imagem que não existe ou texto do outro idioma.
+- **Título e descrição** de cada página ficam em `paginas.mjs` (título até 60 letras, descrição até 155). Dados estruturados, sitemap e hreflang saem daí.
+- **Descrição de imagem** nos dois idiomas em `alts.mjs`. A chave é o `alt` que está no HTML.
+- **Imagens:** sempre `.webp`, até 1600px de largura, com uma cópia `-720.webp` para o celular. Tamanhos em `imagens.json`. Imagem trocada ganha **nome novo**, porque o navegador guarda a antiga por um ano.
+- **Vídeos:** H.264 (nunca HEVC, que muitos navegadores não abrem), sem som, com `controls`, capa e `preload="none"`. `data-toca` = toca sozinho quando aparece.
+- **Imagem de compartilhamento:** `images/og/<pagina>-pt.jpg` e `-en.jpg`, 1200x630.
+- `comum.js`: menu, idioma, vídeos, Google Analytics e Clarity. Entra sozinho em todas as páginas.
+- **Dado pessoal de terceiros** (nome, CPF, documento, rosto com nome) nunca aparece em imagem nem em nome de arquivo.
+- TechBack: as telas do relatório não ampliam de propósito.
+- Etiqueta "Novo" no card: `novo: true` no WORK.
+
+
 ## Regras de desenvolvimento
 
 ### Commits
@@ -91,35 +106,22 @@ Nudge → Solana WTF → Neuroot → Meu Oráculo Pessoal → Portfolio → Petr
 ```
 Ao adicionar novo case, atualizar o footer-nav dos vizinhos.
 
-### SEO obrigatório em toda página nova
-- title, meta description, keywords, author, robots, canonical, hreflang (en + pt-BR + x-default)
-- Open Graph + Twitter Card
-- JSON-LD com `@graph` (ProfessionalService ou Article + BreadcrumbList)
-- Alt text descritivo + `loading="lazy"` em imagens below-the-fold
-- Adicionar URL no `sitemap.xml`
-- Adicionar entrada no `vite.config.js` rollupOptions
-
-### Padrão de todos os cases (29/12/2026)
-- Título da aba: `Nome · Giuliana Lopes Galvão | Tema Case`
-- Seções numeradas a partir de 01, com ponto: `01 · O projeto`
-- Sem travessão e sem emoji como ícone
-- Título da seção em cima, texto embaixo (em duas colunas quando couber)
-- `Meu papel` em primeira pessoa, sem repetir os números do topo
-- Chamada final em faixa de cor cheia, botão branco + WhatsApp em contorno, contraste mínimo de 4,5
-- Tudo traduzido em PT e EN, inclusive "Remoto" e nomes de etapa
+### SEO de página nova
+Tudo sai do `gera.mjs`. Basta registrar a página em `paginas.mjs`.
 
 ### Checklist de novo case
 - [ ] Criar `[nome]-case.html` com accent color exclusiva
 - [ ] Adicionar card no grid do `index.html` com tag(s) de serviço
 - [ ] Atualizar footer-nav do case anterior e próximo (ordem circular)
 - [ ] Adicionar imagens em `cases/[nome]/`
-- [ ] Adicionar no `sitemap.xml` e `vite.config.js`
+- [ ] Adicionar em `paginas.mjs` (título, descrição, data) e os textos de imagem em `alts.mjs`
+- [ ] Criar `images/og/[nome]-case-pt.jpg` e `-en.jpg`
 - [ ] Conteúdo bilíngue EN/PT em todos os spans
 - [ ] CTA do case aponta pra `index.html#contato` + WhatsApp
 
 ### Regras gerais
 - Imagens sempre como arquivo, nunca base64. Caminhos relativos.
-- Google Fonts é o único CDN externo. Sem dependências de runtime.
+- Fontes no próprio site (`fontes/`). Nenhum CDN externo. Sem dependências de runtime.
 - Projeto 100% estático e público. Sem `.env`, sem backend.
 - Todo conteúdo novo usa classe `.reveal` (exceto hero do index.html).
 - Único número de contato: `wa.me/5511993862967`. Nunca apresentar como telefone.

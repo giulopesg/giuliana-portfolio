@@ -1113,46 +1113,10 @@
     }
 
     /* ── LIGHTBOX ── */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 999;
-      background: rgba(0, 0, 0, 0.92);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.3s;
-    }
 
-    .lightbox.open {
-      opacity: 1;
-      pointer-events: all;
-    }
 
-    .lightbox img {
-      max-width: 90vw;
-      max-height: 90vh;
-      border-radius: 8px;
-      box-shadow: 0 32px 80px rgba(0, 0, 0, 0.6);
-    }
 
-    .lightbox-close {
-      position: absolute;
-      top: 24px;
-      right: 32px;
-      font-size: 32px;
-      color: rgba(255,255,255,0.72);
-      cursor: pointer;
-      background: none;
-      border: none;
-      transition: color 0.2s;
-    }
 
-    .lightbox-close:hover {
-      color: var(--white);
-    }
 
     footer {
       text-align: center;
@@ -1315,7 +1279,7 @@
     .hero-mock { position: absolute; inset: 0; height: 100%; object-fit: cover; }
     .case-hero-right { justify-content: flex-end; }
     @media (max-width: 900px) { .case-hero-right { padding-top: 90vw; } .hero-mock { max-height: none; } }
-  </style>
+    </style>
 </head>
 
 <body>
@@ -1415,7 +1379,7 @@
       </div>
 
       <div class="case-hero-right">
-        <img class="hero-mock" src="cases/techback/techbackmock.jpeg" alt="Quiosque do TechBack BB para descarte de eletrônicos">
+        <img class="hero-mock" src="cases/techback/techbackmock.webp" alt="Quiosque do TechBack BB para descarte de eletrônicos">
         <div class="hero-stats-grid">
           <div class="hero-stat">
             <div class="hero-stat-num">11<span>+</span></div>
@@ -1608,7 +1572,7 @@
         <div class="screenshots-scroll">
           <div>
             <div class="screenshot-frame protected">
-              <img src="images/techback/field-01.png"
+              <img src="images/techback/field-01.webp"
                 alt="TechBack BB: research report cover page delivered to Banco do Brasil" loading="lazy">
             </div>
             <div class="screenshot-label"><span class="en-inline">Report Cover</span><span class="pt-inline">Capa do
@@ -1616,7 +1580,7 @@
           </div>
           <div>
             <div class="screenshot-frame protected">
-              <img src="images/techback/field-02.png"
+              <img src="images/techback/field-02.webp"
                 alt="TechBack BB: interview planning methodology for Expocatadores 2024" loading="lazy">
             </div>
             <div class="screenshot-label"><span class="en-inline">Interview Planning</span><span
@@ -1624,7 +1588,7 @@
           </div>
           <div>
             <div class="screenshot-frame protected">
-              <img src="images/techback/field-03.png" alt="TechBack BB: visitor insights summary from field research"
+              <img src="images/techback/field-03.webp" alt="TechBack BB: visitor insights summary from field research"
                 loading="lazy">
             </div>
             <div class="screenshot-label"><span class="en-inline">Visitor Insights</span><span
@@ -1632,7 +1596,7 @@
           </div>
           <div>
             <div class="screenshot-frame protected">
-              <img src="images/techback/field-04.png"
+              <img src="images/techback/field-04.webp"
                 alt="TechBack BB: waste-picker user profile from field interviews" loading="lazy">
             </div>
             <div class="screenshot-label"><span class="en-inline">Waste-picker Profile</span><span
@@ -1640,7 +1604,7 @@
           </div>
           <div>
             <div class="screenshot-frame protected">
-              <img src="images/techback/field-05.png"
+              <img src="images/techback/field-05.webp"
                 alt="TechBack BB: main pain points identified across user segments" loading="lazy">
             </div>
             <div class="screenshot-label"><span class="en-inline">Main Pain Points</span><span
@@ -1648,7 +1612,7 @@
           </div>
           <div>
             <div class="screenshot-frame protected">
-              <img src="images/techback/field-06.png"
+              <img src="images/techback/field-06.webp"
                 alt="TechBack BB: key insights synthesized from Expocatadores research" loading="lazy">
             </div>
             <div class="screenshot-label"><span class="en-inline">Key Insights</span><span class="pt-inline">Insights
@@ -1674,7 +1638,7 @@
           <!-- Visitor 1 -->
           <div class="profile-card">
             <div class="profile-img-wrap">
-              <img src="cases/techback/visitante-1.jpeg"
+              <img src="cases/techback/visitante-1.webp"
                 alt="TechBack BB: visitor 1 interviewed at Expocatadores 2024" loading="lazy">
               <span class="profile-type-badge"><span class="en-inline">Visitor</span><span
                   class="pt-inline">Visitante</span></span>
@@ -1698,7 +1662,7 @@
           <!-- Visitor 2 -->
           <div class="profile-card">
             <div class="profile-img-wrap">
-              <img src="cases/techback/visitante-2.jpeg" alt="TechBack BB: visitor 2 interviewed at Expocatadores 2024"
+              <img src="cases/techback/visitante-2.webp" alt="TechBack BB: visitor 2 interviewed at Expocatadores 2024"
                 loading="lazy">
               <span class="profile-type-badge"><span class="en-inline">Visitor</span><span
                   class="pt-inline">Visitante</span></span>
@@ -1724,7 +1688,7 @@
           <!-- Waste-picker 1 -->
           <div class="profile-card">
             <div class="profile-img-wrap">
-              <img src="cases/techback/catadora-1.jpeg"
+              <img src="cases/techback/catadora-1.webp"
                 alt="TechBack BB: waste-picker 1 interviewed about e-waste collection challenges" loading="lazy">
               <span class="profile-type-badge"><span class="en-inline">Waste-picker</span><span
                   class="pt-inline">Catadora</span></span>
@@ -1748,7 +1712,7 @@
           <!-- Waste-picker 2 -->
           <div class="profile-card">
             <div class="profile-img-wrap">
-              <img src="cases/techback/catador-2.jpeg"
+              <img src="cases/techback/catador-2.webp"
                 alt="TechBack BB: waste-picker 2 from cooperative interviewed about market challenges" loading="lazy">
               <span class="profile-type-badge"><span class="en-inline">Waste-picker</span><span
                   class="pt-inline">Catador</span></span>
@@ -1772,7 +1736,7 @@
           <!-- Waste-picker 3 -->
           <div class="profile-card">
             <div class="profile-img-wrap">
-              <img src="cases/techback/catadora-3.jpeg"
+              <img src="cases/techback/catadora-3.webp"
                 alt="TechBack BB: waste-picker 3 cooperative president interviewed about material sourcing"
                 loading="lazy">
               <span class="profile-type-badge"><span class="en-inline">Waste-picker</span><span
@@ -1798,7 +1762,7 @@
           <!-- Operator 1 -->
           <div class="profile-card">
             <div class="profile-img-wrap">
-              <img src="cases/techback/operador-1.jpeg"
+              <img src="cases/techback/operador-1.webp"
                 alt="TechBack BB: kiosk operator interviewed about logistics and monitoring needs" loading="lazy">
               <span class="profile-type-badge"><span class="en-inline">Operator</span><span
                   class="pt-inline">Operador</span></span>
@@ -1968,7 +1932,7 @@
         <div class="screenshots-scroll">
           <div>
             <div class="screenshot-frame blurred">
-              <img src="images/techback/field-13.png"
+              <img src="images/techback/field-13.webp"
                 alt="TechBack BB: quick wins roadmap overview for 1-3 month actions" loading="lazy">
             </div>
             <div class="screenshot-label"><span class="en-inline">Quick Wins (1–3 months)</span><span
@@ -1976,7 +1940,7 @@
           </div>
           <div>
             <div class="screenshot-frame blurred">
-              <img src="images/techback/field-14.png"
+              <img src="images/techback/field-14.webp"
                 alt="TechBack BB: long-term actions roadmap overview for 3-12 month initiatives" loading="lazy">
             </div>
             <div class="screenshot-label"><span class="en-inline">Long Actions (3–12 months)</span><span
@@ -1984,7 +1948,7 @@
           </div>
           <div>
             <div class="screenshot-frame blurred">
-              <img src="images/techback/field-15.png"
+              <img src="images/techback/field-15.webp"
                 alt="TechBack BB: complete 2025 product roadmap built from field research" loading="lazy">
             </div>
             <div class="screenshot-label">Roadmap 2025</div>
@@ -2065,12 +2029,6 @@
     <p>&copy; 2026 Giuliana Lopes Galvão</p>
   </footer>
 
-  <!-- LIGHTBOX -->
-  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
-    <img id="lightbox-img" src="" alt="">
-  </div>
-
   <script>
     // Lang switching
     let currentLang = 'en';
@@ -2092,16 +2050,6 @@
     }, { threshold: 0.1 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // Lightbox
-    function openLightbox(frame) {
-      const img = frame.querySelector('img');
-      document.getElementById('lightbox-img').src = img.src;
-      document.getElementById('lightbox').classList.add('open');
-    }
-    function closeLightbox() {
-      document.getElementById('lightbox').classList.remove('open');
-    }
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
     function toggleMobileMenu() {
       document.getElementById('nav-mobile').classList.toggle('open');
     }

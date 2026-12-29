@@ -205,7 +205,7 @@
   .filter-detail a:hover { text-decoration: underline; }
 
   .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; margin-top: 28px; }
-  .work-card { background: #F3EEE6; border-radius: 24px; overflow: hidden; text-decoration: none; color: var(--ink); display: flex; flex-direction: column; transition: background 0.3s; }
+  .work-card { position: relative; background: #F3EEE6; border-radius: 24px; overflow: hidden; text-decoration: none; color: var(--ink); display: flex; flex-direction: column; transition: background 0.3s; }
   .work-card:focus-visible { outline: 3px solid var(--plum); outline-offset: 4px; }
   .work-card:hover { background: #EDE7DD; }
   .work-card.no-link { cursor: default; }
@@ -217,6 +217,7 @@
   .work-card-tile > * { position: relative; }
   .work-card-tile-big { font-family: 'Cormorant Garamond', serif; font-size: clamp(72px, 9vw, 136px); font-weight: 300; color: var(--plum-pale); line-height: 1.2; }
   .work-card-tile-small { font-family: 'DM Mono', monospace; font-size: 14px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.72); margin-top: 8px; }
+  .work-novo { position: absolute; top: 20px; left: 20px; z-index: 2; font-family: 'DM Mono', monospace; font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; padding: 7px 14px; border-radius: 30px; background: var(--green); color: #0B2A18; }
   .work-card-body { padding: 28px 36px 36px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
   .work-card-header { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
   .work-card-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(32px, 2.9vw, 42px); font-weight: 400; margin: 0; line-height: 1.1; }
@@ -229,7 +230,7 @@
   .work-more-btn { font-family: 'DM Sans', sans-serif; font-size: 17px; padding: 10px 18px; border-radius: 40px; border: 1px solid #D9D2E6; background: transparent; color: var(--ink-soft); cursor: pointer; min-height: 44px; transition: all 0.2s; }
   .work-more-btn:hover { border-color: var(--plum); color: var(--plum); }
   .work-note { font-size: 17px; color: var(--ink-muted); margin: 28px 0 0; line-height: 1.6; }
-  .work-note a { color: var(--plum); text-decoration: none; }
+  .work-note a { color: var(--plum); text-decoration: underline; text-underline-offset: 3px; }
   .work-note a:hover { text-decoration: underline; }
 
   /* ── METHOD ── */
@@ -291,6 +292,11 @@
   .contato-field-label { display: flex; flex-direction: column; gap: 6px; font-size: 16px; color: rgba(255,255,255,0.72); }
   .btn-submit { align-self: flex-start; background: var(--plum); color: #fff; border: none; font-family: 'DM Sans', sans-serif; font-size: 17px; font-weight: 500; padding: 15px 32px; border-radius: 40px; min-height: 48px; cursor: pointer; transition: all 0.25s; }
   .btn-submit:hover { background: var(--plum-light); transform: translateY(-1px); }
+  .form-nota { font-size: 16px; color: rgba(255,255,255,0.72); margin: -8px 0 0; }
+  .form-nota a, .form-erro a { color: inherit; text-underline-offset: 3px; }
+  .form-erro { font-size: 17px; color: #FFC9C9; margin: 0; }
+  .contato-form [hidden] { display: none; }
+  .btn-submit[disabled] { opacity: 0.6; cursor: wait; }
   .form-success { display: none; text-align: center; padding: 48px 24px; }
   .form-success.show { display: block; }
   .form-success h3 { font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 300; color: rgba(255,255,255,0.94); margin-bottom: 12px; }
@@ -486,7 +492,7 @@
     </div>
     <div class="hero-left">
       <div class="hero-photo">
-        <img src="images/giuliana-preto-1-1.png" alt="Giuliana Lopes Galvão, de blazer preto, sorrindo de braços cruzados">
+        <img src="images/giuliana-preto-1-1.webp" alt="Giuliana Lopes Galvão, de blazer preto, sorrindo de braços cruzados">
       </div>
     </div>
     <div class="hero-right">
@@ -570,10 +576,10 @@
     </div>
 
     <!-- Filter tabs -->
-    <div class="filter-grid" role="tablist" id="filter-tabs"></div>
+    <div class="filter-grid" role="group" aria-label="Filtrar trabalhos" id="filter-tabs"></div>
 
     <!-- Detail line (shown when a service is selected) -->
-    <div class="filter-detail" id="filter-detail" style="display:none">
+    <div class="filter-detail" id="filter-detail" aria-live="polite" style="display:none">
       <span id="filter-detail-text" style="flex:1 1 480px"></span>
       <a href="#contato">
         <span class="pt-inline">Quero isso →</span>
@@ -788,11 +794,11 @@
         </legend>
         <label class="contato-field-label">
           <span class="pt-inline">Nome</span><span class="en-inline">Name</span>
-          <input class="contato-field" type="text" name="name" required>
+          <input class="contato-field" type="text" name="name" autocomplete="name" required>
         </label>
         <label class="contato-field-label">
           <span class="pt-inline">WhatsApp ou email</span><span class="en-inline">WhatsApp or email</span>
-          <input class="contato-field" type="text" name="contact" required>
+          <input class="contato-field" type="text" name="contact" autocomplete="email" required>
         </label>
         <label class="contato-field-label">
           <span class="pt-inline">Uma linha sobre o projeto</span><span class="en-inline">One line about the project</span>
@@ -800,12 +806,22 @@
         </label>
       </fieldset>
 
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+      <p class="form-erro" id="form-erro" role="alert" hidden>
+        <span class="pt-inline">Não consegui enviar agora. Tenta de novo ou me chama no <a href="https://wa.me/5511993862967" target="_blank" rel="noopener">WhatsApp</a>.</span>
+        <span class="en-inline">I couldn't send it right now. Try again or message me on <a href="https://wa.me/5511993862967" target="_blank" rel="noopener">WhatsApp</a>.</span>
+      </p>
       <button type="submit" class="btn-submit">
         <span class="pt-inline">Enviar</span>
         <span class="en-inline">Send</span>
       </button>
 
-      <div class="form-success" id="form-success">
+      <p class="form-nota">
+        <span class="pt-inline">Uso seus dados só pra responder. <a href="privacidade.html">Privacidade</a></span>
+        <span class="en-inline">I only use your details to reply. <a href="privacidade.html">Privacy</a></span>
+      </p>
+
+      <div class="form-success" id="form-success" role="status" tabindex="-1">
         <h3><span class="pt">Mensagem enviada!</span><span class="en">Message sent!</span></h3>
         <p><span class="pt">Respondo em até 24h úteis.</span><span class="en">I'll reply within 24 business hours.</span></p>
       </div>
@@ -827,6 +843,7 @@
       <a href="https://wa.me/5511993862967" target="_blank" rel="noopener">WhatsApp</a>
       <a href="mailto:giulopesg@gmail.com">Email</a>
       <a href="https://linkedin.com/in/giulianalg" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="privacidade.html"><span class="pt-inline">Privacidade</span><span class="en-inline">Privacy</span></a>
     </div>
     <div class="footer-recruiter">
       <a href="/recrutadores.html">
@@ -848,18 +865,18 @@ const WORK = [
   { tags: ['Identidade visual'], client: 'Meloon', title: 'Meloon', desc: { pt: 'Rebranding com identidade visual nova e logo animado.', en: 'Rebranding with new visual identity and animated logo.' }, ph: 'logo + GIF Meloon', hidden: true },
   { tags: ['Projetos públicos', 'Sistemas e apps'], client: { pt: 'Governo · segurança pública', en: 'Government · public safety' }, title: 'Design System SISP', desc: { pt: 'De um UI Kit frágil mantido por uma pessoa a um design system governado, acessível e construído em código. 62 component sets, 104 tokens, WCAG AA.', en: 'From a fragile UI Kit maintained by one person to a governed, accessible design system built in code. 62 component sets, 104 tokens, WCAG AA.' }, img: 'cases/design-system/portal-home-new.png', link: 'design-system-case.html', hidden: true },
   { tags: ['Consultoria UX', 'Projetos públicos'], client: { pt: 'Governo · segurança pública', en: 'Government · public safety' }, title: 'Workshop de Discovery SISP', desc: { pt: 'Formação de 2 dias pro time de produto: 7 módulos, de demanda a problema até IA como copiloto no discovery. Conteúdo e facilitação meus.', en: '2-day training for the product team: 7 modules, from demand to problem to AI as a discovery copilot. Content and facilitation by me.' }, tileBig: '2 dias', tileSmall: { pt: '7 módulos de discovery', en: '7 discovery modules' }, hidden: true },
-  { tags: ['Sistemas e apps'], client: 'Solana Frontier Hackathon', title: 'Nudge', desc: { pt: 'Coach comportamental pra quem usa cripto na Solana, com IA conversacional e Nudge Score.', en: 'Behavioral coach for Solana crypto users, with conversational AI and Nudge Score.' }, img: 'cases/nudge/mockup.png', link: 'nudge-case.html', cor: '#FF6B6B' },
-  { tags: ['Sites e plataformas'], client: 'Hackathon Superteam Brazil', title: 'Solana WTF', desc: { pt: 'Plataforma gamificada de aprendizado com decoder de IA, guias e 5 jogos.', en: 'Gamified learning platform with AI decoder, guides and 5 games.' }, img: 'cases/solanawtf/mockupsolanawtf.png', link: 'solana-wtf-case.html', cor: '#00CCBB' },
-  { tags: ['Sites e plataformas', 'Identidade visual'], client: { pt: 'Projeto conceitual · marca fictícia', en: 'Concept project · fictional brand' }, title: 'Salina', desc: { pt: 'Página de produto pensada pro celular, com sabores, assinatura e carrinho funcionando.', en: 'Mobile-first product page with flavors, subscription and a working cart.' }, img: 'cases/salina/mock.png', link: 'salina-case.html', cor: '#F0689A' },
-  { tags: ['Sites e plataformas', 'Identidade visual'], client: { pt: 'Produto próprio · em teste', en: 'Own product · in testing' }, title: 'Stellanum', desc: { pt: 'Uma casa de leituras de numerologia e astrologia: marca, site bilíngue e dois produtos, um deles um mapa-múndi interativo.', en: 'A house of numerology and astrology readings: brand, bilingual site and two products, one of them an interactive world map.' }, img: 'cases/stellanum/mock.png?v=6', link: 'stellanum-case.html', cor: '#6A3A97' },
-  { tags: ['Sistemas e apps'], client: { pt: 'Produto próprio', en: 'Own product' }, title: 'Neuroot', desc: { pt: 'App de recuperação pós-burnout. Pesquisa, produto, design e código meus, com Claude Code e Claude API.', en: 'Post-burnout recovery app. Research, product, design and code by me, with Claude Code and Claude API.' }, img: 'cases/neuroot/neurootmock.png', link: 'neuroot-case.html', cor: '#9C86D6' },
-  { tags: ['Sistemas e apps'], client: { pt: 'Produto próprio', en: 'Own product' }, title: 'Meu Oráculo Pessoal', desc: { pt: 'Sistema operacional de vida pessoal num único arquivo, 6000+ linhas, zero dependências.', en: 'Personal life operating system in a single file, 6000+ lines, zero dependencies.' }, img: 'cases/meuoraculopessoal/media/mock.png', link: 'oraculo-case.html', cor: '#D4A843' },
-  { tags: ['Sites e plataformas'], client: { pt: 'Este site', en: 'This website' }, title: { pt: 'Este portfólio', en: 'This portfolio' }, desc: { pt: 'Bilíngue e responsivo, desenhado e desenvolvido por mim em 5 dias, com Claude Code.', en: 'Bilingual and responsive, designed and developed by me in 5 days, with Claude Code.' }, img: 'cases/portfolio/giumock.png', link: 'portfolio-case.html', cor: '#6B4FA0' },
+  { tags: ['Sistemas e apps'], client: 'Solana Frontier Hackathon', title: 'Nudge', desc: { pt: 'Coach comportamental pra quem usa cripto na Solana, com IA conversacional e Nudge Score.', en: 'Behavioral coach for Solana crypto users, with conversational AI and Nudge Score.' }, img: 'cases/nudge/mockup.webp', link: 'nudge-case.html', cor: '#FF6B6B' },
+  { tags: ['Sites e plataformas'], client: 'Hackathon Superteam Brazil', title: 'Solana WTF', desc: { pt: 'Plataforma gamificada de aprendizado com decoder de IA, guias e 5 jogos.', en: 'Gamified learning platform with AI decoder, guides and 5 games.' }, img: 'cases/solanawtf/mockupsolanawtf.webp', link: 'solana-wtf-case.html', cor: '#00CCBB' },
+  { tags: ['Sites e plataformas', 'Identidade visual'], client: { pt: 'Projeto conceitual · marca fictícia', en: 'Concept project · fictional brand' }, title: 'Salina', desc: { pt: 'Página de produto pensada pro celular, com sabores, assinatura e carrinho funcionando.', en: 'Mobile-first product page with flavors, subscription and a working cart.' }, img: 'cases/salina/mock.webp', link: 'salina-case.html', novo: true, cor: '#F0689A' },
+  { tags: ['Sites e plataformas', 'Identidade visual'], client: { pt: 'Produto próprio · em teste', en: 'Own product · in testing' }, title: 'Stellanum', desc: { pt: 'Uma casa de leituras de numerologia e astrologia: marca, site bilíngue e dois produtos, um deles um mapa-múndi interativo.', en: 'A house of numerology and astrology readings: brand, bilingual site and two products, one of them an interactive world map.' }, img: 'cases/stellanum/mock.webp', link: 'stellanum-case.html', novo: true, cor: '#6A3A97' },
+  { tags: ['Sistemas e apps'], client: { pt: 'Produto próprio', en: 'Own product' }, title: 'Neuroot', desc: { pt: 'App de recuperação pós-burnout. Pesquisa, produto, design e código meus, com Claude Code e Claude API.', en: 'Post-burnout recovery app. Research, product, design and code by me, with Claude Code and Claude API.' }, img: 'cases/neuroot/neurootmock.webp', link: 'neuroot-case.html', cor: '#9C86D6' },
+  { tags: ['Sistemas e apps'], client: { pt: 'Produto próprio', en: 'Own product' }, title: 'Meu Oráculo Pessoal', desc: { pt: 'Sistema operacional de vida pessoal num único arquivo, 6000+ linhas, zero dependências.', en: 'Personal life operating system in a single file, 6000+ lines, zero dependencies.' }, img: 'cases/meuoraculopessoal/media/mock.webp', link: 'oraculo-case.html', cor: '#D4A843' },
+  { tags: ['Sites e plataformas'], client: { pt: 'Este site', en: 'This website' }, title: { pt: 'Este portfólio', en: 'This portfolio' }, desc: { pt: 'Bilíngue e responsivo, desenhado e desenvolvido por mim em 5 dias, com Claude Code.', en: 'Bilingual and responsive, designed and developed by me in 5 days, with Claude Code.' }, img: 'cases/portfolio/giumock.webp', link: 'portfolio-case.html', cor: '#6B4FA0' },
   { tags: ['Consultoria UX'], client: { pt: 'Energia · Petrobras', en: 'Energy · Petrobras' }, title: { pt: 'Petrobras · acessibilidade', en: 'Petrobras · accessibility' }, desc: { pt: '28 sessões de teste com pessoas com deficiência. O site institucional ficou com SUS 41, contra uma referência de 68, e saiu com 13 recomendações priorizadas.', en: '28 testing sessions with people with disabilities. The institutional site scored 41 on SUS, against a benchmark of 68, and got 13 prioritized recommendations.' }, tileBig: '28', tileSmall: { pt: 'testes com pessoas com deficiência', en: 'tests with people with disabilities' }, link: 'petrobras-case.html', cor: '#0E5A7D' },
-  { tags: ['Consultoria UX'], client: 'Banco do Brasil', title: 'TechBack BB', desc: { pt: 'Design de serviço de ponta a ponta pra um programa de descarte sustentável de tecnologia.', en: 'End-to-end service design for a sustainable tech disposal program.' }, img: 'cases/techback/techbackmock.jpeg', link: 'techback-case.html', cor: '#F3D21B' },
-  { tags: ['Consultoria UX'], client: { pt: 'Energia · CPFL Soluções', en: 'Energy · CPFL Soluções' }, title: 'CPFL Soluções', desc: { pt: '14 líderes entrevistados em 8 áreas. Pesquisa e propostas pro redesign do site.', en: '14 leaders interviewed across 8 areas. Research and proposals for site redesign.' }, img: 'cases/cpflsolucoes/cpflmock.png', link: 'cpfl-case.html', cor: '#1E6FD9' },
-  { tags: ['Sistemas e apps'], client: 'Banco do Brasil', title: { pt: 'Escola de Influenciadores', en: 'Influencer School' }, desc: { pt: 'Camada de gamificação da plataforma de cursos, substituindo operação manual em planilha.', en: 'Gamification layer for the course platform, replacing manual spreadsheet operations.' }, img: 'cases/bancodobrasil-escoladeinfluenciadores/bancomock.png', link: 'bb-influencer-case.html', cor: '#F9DD16' },
-  { tags: ['Consultoria UX'], client: { pt: 'Seguros · Previsul', en: 'Insurance · Previsul' }, title: 'Previsul', desc: { pt: 'Redesign da jornada de sinistros, do 0800 ao pagamento. 150+ telas, 22 stakeholders.', en: 'Claims journey redesign, from call center to payment. 150+ screens, 22 stakeholders.' }, img: 'cases/previsul/previsulmock.png', link: 'previsul-case.html', cor: '#18A0C0' },
+  { tags: ['Consultoria UX'], client: 'Banco do Brasil', title: 'TechBack BB', desc: { pt: 'Design de serviço de ponta a ponta pra um programa de descarte sustentável de tecnologia.', en: 'End-to-end service design for a sustainable tech disposal program.' }, img: 'cases/techback/techbackmock.webp', link: 'techback-case.html', cor: '#F3D21B' },
+  { tags: ['Consultoria UX'], client: { pt: 'Energia · CPFL Soluções', en: 'Energy · CPFL Soluções' }, title: 'CPFL Soluções', desc: { pt: '14 líderes entrevistados em 8 áreas. Pesquisa e propostas pro redesign do site.', en: '14 leaders interviewed across 8 areas. Research and proposals for site redesign.' }, img: 'cases/cpflsolucoes/cpflmock.webp', link: 'cpfl-case.html', cor: '#1E6FD9' },
+  { tags: ['Sistemas e apps'], client: 'Banco do Brasil', title: { pt: 'Escola de Influenciadores', en: 'Influencer School' }, desc: { pt: 'Camada de gamificação da plataforma de cursos, substituindo operação manual em planilha.', en: 'Gamification layer for the course platform, replacing manual spreadsheet operations.' }, img: 'cases/bancodobrasil-escoladeinfluenciadores/bancomock.webp', link: 'bb-influencer-case.html', cor: '#F9DD16' },
+  { tags: ['Consultoria UX'], client: { pt: 'Seguros · Previsul', en: 'Insurance · Previsul' }, title: 'Previsul', desc: { pt: 'Redesign da jornada de sinistros, do 0800 ao pagamento. 150+ telas, 22 stakeholders.', en: 'Claims journey redesign, from call center to payment. 150+ screens, 22 stakeholders.' }, img: 'cases/previsul/previsulmock.webp', link: 'previsul-case.html', cor: '#18A0C0' },
   { tags: ['Projetos públicos', 'Sistemas e apps'], client: { pt: 'Governo · recursos hídricos', en: 'Government · water resources' }, title: { pt: 'Plataformas de gestão de bacia', en: 'River basin platforms' }, desc: { pt: 'UX de plataformas digitais pra acompanhar o plano de recursos hídricos de uma bacia. Conteúdo técnico de engenharia virando tela que público e gestores conseguem usar.', en: 'UX for digital platforms that track a river basin water resources plan. Technical engineering content turned into screens the public and managers can use.' }, tileBig: { pt: 'Água', en: 'Water' }, tileSmall: { pt: 'plano de bacia em plataforma digital', en: 'a basin plan as a digital platform' } },
   { tags: ['Projetos públicos', 'Sistemas e apps'], client: { pt: 'Governo · gestão prisional', en: 'Government · prison management' }, title: { pt: 'Gestão de visitas', en: 'Visit management' }, desc: { pt: 'Backoffice pra gestão de visitas em unidades prisionais, com vários módulos e ciclos de aprovação com o time interno.', en: 'Back office for managing prison visits, with multiple modules and approval cycles with the internal team.' }, tileBig: { pt: 'Visitas', en: 'Visits' }, tileSmall: { pt: 'do agendamento à portaria', en: 'from booking to the gate' } }
 ];
@@ -893,11 +910,15 @@ function setLang(lang) {
 }
 
 function setFilter(id) {
+  const tecla = document.activeElement && document.activeElement.classList.contains('filter-btn');
   animatedFilter(id, false);
+  if (tecla) document.querySelector('.filter-btn.active').focus({ preventScroll: true });
 }
 
 function showAllWork() {
   animatedFilter(currentFilter, true);
+  const novo = document.querySelectorAll('.work-card')[6];
+  if (novo) { if (!novo.href) novo.tabIndex = -1; novo.focus({ preventScroll: true }); }
 }
 
 function animatedFilter(id, expand) {
@@ -939,7 +960,7 @@ function renderWork() {
   // Tabs
   const tabsEl = document.getElementById('filter-tabs');
   const allCount = visibleWork.length;
-  let tabsHTML = `<button type="button" role="tab" class="filter-btn ${currentFilter === 'Todos' ? 'active' : ''}" onclick="setFilter('Todos')">
+  let tabsHTML = `<button type="button" aria-pressed="${currentFilter === 'Todos'}" class="filter-btn ${currentFilter === 'Todos' ? 'active' : ''}" onclick="setFilter('Todos')">
     <span class="filter-btn-top"><span>··</span><span>${allCount}</span></span>
     <span class="filter-btn-name">${currentLang === 'pt' ? 'Tudo' : 'All'}</span>
   </button>`;
@@ -949,7 +970,7 @@ function renderWork() {
     if (count === 0) return;
     tabNum++;
     const num = String(tabNum).padStart(2, '0');
-    tabsHTML += `<button type="button" role="tab" class="filter-btn ${currentFilter === sv.id ? 'active' : ''}" onclick="setFilter('${sv.id}')">
+    tabsHTML += `<button type="button" aria-pressed="${currentFilter === sv.id}" class="filter-btn ${currentFilter === sv.id ? 'active' : ''}" onclick="setFilter('${sv.id}')">
       <span class="filter-btn-top"><span>${num}</span><span>${count}</span></span>
       <span class="filter-btn-name">${t(sv.title)}</span>
     </button>`;
@@ -978,7 +999,7 @@ function renderWork() {
     const hrefAttr = hasLink ? ` href="${w.link}"` : '';
     let visual = '';
     if (w.img) {
-      visual = `<div class="work-card-img"><img src="${w.img}" alt="${t(w.title)}" loading="lazy"></div>`;
+      visual = `<div class="work-card-img"><img src="${w.img}" srcset="${w.img.replace('.webp', '-720.webp')} 720w, ${w.img} 1600w" sizes="(max-width: 900px) 90vw, 46vw" alt="${t(w.title)}" width="1400" height="1000" loading="lazy" decoding="async"></div>`;
     } else if (w.tileBig) {
       visual = `<div class="work-card-tile"><div class="work-card-tile-big">${t(w.tileBig)}</div><div class="work-card-tile-small">${t(w.tileSmall || '')}</div></div>`;
     } else if (w.ph) {
@@ -988,6 +1009,7 @@ function renderWork() {
     const arrow = hasLink ? `<span class="work-card-arrow" aria-hidden="true">↗</span>` : '';
     return `<${tag}${hrefAttr} class="work-card${hasLink ? '' : ' no-link'}" data-work="${t(w.title)}"${w.cor ? ` style="--cor:${w.cor}"` : ''}>
       ${visual}
+      ${w.novo ? `<span class="work-novo">${currentLang === 'pt' ? 'Novo' : 'New'}</span>` : ''}
       <div class="work-card-body">
         <div class="work-card-header">
           <h3 class="work-card-title">${t(w.title)}</h3>
@@ -1041,20 +1063,20 @@ const observer = new IntersectionObserver((entries) => {
 reveals.forEach(el => observer.observe(el));
 
 // ── FORM SUBMIT ──
-document.getElementById('contact-form').addEventListener('submit', function(e) {
+document.getElementById('contact-form').addEventListener('submit', async function(e) {
   e.preventDefault();
-  const form = this;
-  const data = new FormData(form);
-  fetch(form.action, {
-    method: 'POST',
-    body: data,
-    headers: { 'Accept': 'application/json' }
-  }).then(res => {
-    if (res.ok) {
-      form.style.display = 'none';
-      document.getElementById('form-success').classList.add('show');
-    }
-  });
+  const form = this, botao = form.querySelector('.btn-submit'), erro = document.getElementById('form-erro');
+  erro.hidden = true; botao.disabled = true; botao.setAttribute('aria-busy', 'true');
+  try {
+    const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
+    if (!res.ok) throw new Error(res.status);
+    const ok = document.getElementById('form-success');
+    form.querySelectorAll('fieldset, .btn-submit, .form-nota').forEach(x => x.hidden = true);
+    ok.classList.add('show'); ok.focus();
+    if (window.gtag) gtag('event', 'generate_lead');
+  } catch (x) {
+    erro.hidden = false; botao.disabled = false; botao.removeAttribute('aria-busy');
+  }
 });
 
 // ── HERO ENTRANCE + GLOW ──

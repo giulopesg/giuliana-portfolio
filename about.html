@@ -245,7 +245,7 @@
       nav{padding:16px 24px;}
       .nav-links,nav .lang-toggle{display:none;}
       .nav-burger{display:flex;}
-      #hero{grid-template-columns:1fr;padding-top:64px;}
+      #hero{grid-template-columns:1fr;padding-top:104px;}
       .hero-photo{height:55vh;min-height:380px;display:block;margin-top:32px;}
       .hero-text{padding:0 24px 56px;}
       .hero-photo-label{display:none;}
@@ -400,7 +400,7 @@
     </div>
   </div>
   <div class="hero-photo">
-    <img id="heroPhoto" src="images/giuliana-branco-1.png" alt="Giuliana Lopes Galvão, Senior UX Designer" class="hero-photo-img"/>
+    <img id="heroPhoto" src="images/giuliana-branco-1.webp" alt="Giuliana Lopes Galvão, Senior UX Designer" class="hero-photo-img"/>
     <div class="hero-photo-label">
       <span>Giuliana Lopes Galvão</span>
       <span>Senior UX Designer</span>
@@ -560,6 +560,7 @@
   </div>
   <div class="page-footer">
     <span class="footer-copy">Giuliana Lopes Galvão © 2026 · <span class="en-inline">UX, design &amp; AI engineering</span><span class="pt-inline">UX, design e engenharia de IA</span></span>
+    <a href="privacidade.html" class="footer-back"><span class="en-inline">Privacy</span><span class="pt-inline">Privacidade</span></a>
     <a href="index.html" class="footer-back"><span class="en-inline">&larr; Home</span><span class="pt-inline">&larr; Início</span></a>
   </div>
 </section>
@@ -591,9 +592,10 @@ const observer = new IntersectionObserver(
 document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
 (function() {
-  const photos = ['images/giuliana-branco-1.png','images/giuliana-branco-2.png'];
+  const photos = ['images/giuliana-branco-1.webp','images/giuliana-branco-2.webp'];
   const img = document.getElementById('heroPhoto');
-  if (img) img.src = photos[Math.floor(Math.random() * photos.length)];
+  const f = photos[Math.floor(Math.random() * photos.length)];
+  if (img && !img.src.endsWith(f)) { img.srcset = f.replace('.webp', '-720.webp') + ' 820w, ' + f + ' 1024w'; img.src = f; }
 })();
 function toggleMobileMenu() {
   document.getElementById('nav-mobile').classList.toggle('open');

@@ -1,0 +1,28 @@
+# Giuliana Lopes Galvão
+
+> UX Designer & Design Engineer based in Brazil, working remotely worldwide. In UX since 2018. Brand identity, websites, systems and apps with AI engineering, and UX consulting. English C1, Portuguese native.
+
+Every page exists in Portuguese (/) and in English (/en).
+
+## Main pages
+- [Services and work](https://www.giulopesgalvao.com.br/en): services, selected work, method and contact
+- [About](https://www.giulopesgalvao.com.br/en/about): career path, education and certifications
+- [For recruiters](https://www.giulopesgalvao.com.br/en/recrutadores): availability, methodology and PDF resume
+
+## Case studies
+- [Petrobras](https://www.giulopesgalvao.com.br/en/petrobras-case): accessibility testing with 28 people with disabilities
+- [CPFL Soluções](https://www.giulopesgalvao.com.br/en/cpfl-case): research and website redesign for an energy company
+- [TechBack BB](https://www.giulopesgalvao.com.br/en/techback-case): service design for e-waste, Banco do Brasil
+- [Banco do Brasil Influencer School](https://www.giulopesgalvao.com.br/en/bb-influencer-case): gamification platform
+- [Previsul](https://www.giulopesgalvao.com.br/en/previsul-case): insurance claims journey redesign
+- [Stellanum](https://www.giulopesgalvao.com.br/en/stellanum-case): brand, website and product from scratch
+- [Salina](https://www.giulopesgalvao.com.br/en/salina-case): mobile-first product page, concept project
+- [Nudge](https://www.giulopesgalvao.com.br/en/nudge-case): AI behavioral coach for crypto users
+- [Solana WTF](https://www.giulopesgalvao.com.br/en/solana-wtf-case): gamified learning platform
+- [Neuroot](https://www.giulopesgalvao.com.br/en/neuroot-case): post-burnout recovery app
+- [Meu Oráculo Pessoal](https://www.giulopesgalvao.com.br/en/oraculo-case): life planning app
+- [This portfolio](https://www.giulopesgalvao.com.br/en/portfolio-case): designed and coded in 5 days
+
+## Contact
+- Email: giulopesg@gmail.com
+- LinkedIn: https://www.linkedin.com/in/giulianalg
