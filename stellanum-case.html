@@ -1164,7 +1164,7 @@
 <p class="cs-body-text en">The positions are really calculated, from the date, time and city of birth. <strong>If no line passes by a city, the reading says so.</strong></p>
 <p class="cs-body-text pt">As posições são calculadas de verdade, a partir da data, hora e cidade de nascimento. <strong>Se não passa linha por uma cidade, a leitura diz isso.</strong></p>
 
-<div class="showcase-full" style="margin-top:48px;"><img src="cases/stellanum/eixo.png?v=6" alt="Interactive world map with planetary lines and the reading for Madrid" width="1600" height="1000" loading="lazy"></div><p class="showcase-caption"><span class="en-inline">The interactive map, with labels on the lines</span><span class="pt-inline">O mapa interativo, com etiquetas nas linhas</span></p>
+<div class="showcase-full" style="margin-top:48px;"><img src="cases/stellanum/eixo.png?v=7" alt="Interactive world map with planetary lines and the reading for Madrid" width="1600" height="972" loading="lazy"></div><p class="showcase-caption"><span class="en-inline">The interactive map, with labels on the lines</span><span class="pt-inline">O mapa interativo, com etiquetas nas linhas</span></p>
 </section>
 <section class="case-section reveal">
 <div class="cs-label"><span class="en-inline">07 &middot; Form</span><span class="pt-inline">07 &middot; Formulário</span></div>
@@ -1224,6 +1224,7 @@
     function setLang(lang) {
       currentLang = lang;
       document.body.classList.toggle('lang-pt', lang === 'pt');
+  document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
       document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.textContent === lang.toUpperCase());
       });

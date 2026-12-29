@@ -316,6 +316,7 @@
     .metodo-steps { grid-template-columns: 1fr 1fr; gap: 24px; }
     #sobre { padding: 0 24px 80px; }
     .sobre-inner { flex-direction: column; gap: 32px; }
+    .sobre-left, .sobre-right { flex: 0 0 auto; }
     #contato { padding: 80px 24px; }
     .contato-inner { flex-direction: column; gap: 40px; }
     footer { padding: 28px 24px; }
@@ -335,6 +336,17 @@
   @keyframes hero-photo-in { from { opacity:0; transform:scale(1.05); } to { opacity:1; transform:scale(1); } }
   @keyframes shimmer { 0% { background-position:200% center; } 100% { background-position:-200% center; } }
 
+  @media (min-width: 1025px) and (max-height: 1040px) {
+    .hero-right { padding-top: 92px; padding-bottom: 24px; }
+    .hero-label { margin-bottom: 14px; }
+    .hero-title { font-size: clamp(48px, 7.6vh, 80px); margin-bottom: 14px; }
+    .hero-line { font-size: 24px; margin-bottom: 12px; }
+    .hero-sub { font-size: 16px; line-height: 1.6; margin-bottom: 20px; }
+    .hero-actions { margin-bottom: 22px; }
+    .hero-stat { padding: 14px 20px; }
+    .hero-stat-num { font-size: 32px; }
+    .hero-stat-num.sm { font-size: 26px; }
+  }
   .hero-anim { opacity:0; transform:translateY(16px); animation: hero-rise 0.6s cubic-bezier(0.16,1,0.3,1) both; }
   .hero-photo-anim img { opacity:0; animation: hero-photo-in 1.3s cubic-bezier(0.16,1,0.3,1) 0.1s both; }
   .hw { display:inline-block; opacity:0; transform:translateY(16px); animation: hero-rise 0.5s cubic-bezier(0.16,1,0.3,1) both; }
@@ -757,8 +769,8 @@
   <div class="footer-inner">
     <span class="footer-name">Giuliana Lopes Galvão</span>
     <span>
-      <span class="pt-inline">Remoto, pro Brasil e pro mundo · CNPJ 29.253.243/0001-13</span>
-      <span class="en-inline">Remote, for Brazil and the world · CNPJ 29.253.243/0001-13</span>
+      <span class="pt-inline">Remoto, pro Brasil e pro mundo · <span style="white-space:nowrap">CNPJ 29.253.243/0001-13</span></span>
+      <span class="en-inline">Remote, for Brazil and the world · <span style="white-space:nowrap">CNPJ 29.253.243/0001-13</span></span>
     </span>
     <div class="footer-links">
       <a href="https://wa.me/5511993862967" target="_blank" rel="noopener">WhatsApp</a>
@@ -787,7 +799,7 @@ const WORK = [
   { tags: ['Consultoria UX', 'Projetos públicos'], client: { pt: 'Governo · segurança pública', en: 'Government · public safety' }, title: 'Workshop de Discovery SISP', desc: { pt: 'Formação de 2 dias pro time de produto: 7 módulos, de demanda a problema até IA como copiloto no discovery. Conteúdo e facilitação meus.', en: '2-day training for the product team: 7 modules, from demand to problem to AI as a discovery copilot. Content and facilitation by me.' }, tileBig: '2 dias', tileSmall: { pt: '7 módulos de discovery', en: '7 discovery modules' }, hidden: true },
   { tags: ['Sistemas e apps'], client: 'Solana Frontier Hackathon', title: 'Nudge', desc: { pt: 'Coach comportamental pra quem usa cripto na Solana, com IA conversacional e Nudge Score.', en: 'Behavioral coach for Solana crypto users, with conversational AI and Nudge Score.' }, img: 'cases/nudge/mockup.png', link: 'nudge-case.html' },
   { tags: ['Sites e plataformas'], client: 'Hackathon Superteam Brazil', title: 'Solana WTF', desc: { pt: 'Plataforma gamificada de aprendizado com decoder de IA, guias e 5 jogos.', en: 'Gamified learning platform with AI decoder, guides and 5 games.' }, img: 'cases/solanawtf/mockupsolanawtf.png', link: 'solana-wtf-case.html' },
-  { tags: ['Sites e plataformas', 'Identidade visual'], client: { pt: 'Projeto conceitual · marca inventada', en: 'Concept project · made-up brand' }, title: 'Salina', desc: { pt: 'Página de produto pensada pro celular, com sabores, assinatura e carrinho funcionando.', en: 'Mobile-first product page with flavors, subscription and a working cart.' }, img: 'cases/salina/mock.png', link: 'salina-case.html' },
+  { tags: ['Sites e plataformas', 'Identidade visual'], client: { pt: 'Projeto conceitual · marca fictícia', en: 'Concept project · fictional brand' }, title: 'Salina', desc: { pt: 'Página de produto pensada pro celular, com sabores, assinatura e carrinho funcionando.', en: 'Mobile-first product page with flavors, subscription and a working cart.' }, img: 'cases/salina/mock.png', link: 'salina-case.html' },
   { tags: ['Sites e plataformas', 'Identidade visual'], client: { pt: 'Produto próprio · em teste', en: 'Own product · in testing' }, title: 'Stellanum', desc: { pt: 'Uma casa de leituras de numerologia e astrologia: marca, site bilíngue e dois produtos, um deles um mapa-múndi interativo.', en: 'A house of numerology and astrology readings: brand, bilingual site and two products, one of them an interactive world map.' }, img: 'cases/stellanum/mock.png?v=6', link: 'stellanum-case.html' },
   { tags: ['Sistemas e apps'], client: { pt: 'Produto próprio', en: 'Own product' }, title: 'Neuroot', desc: { pt: 'App de recuperação pós-burnout. Pesquisa, produto, design e código meus, com Claude Code e Claude API.', en: 'Post-burnout recovery app. Research, product, design and code by me, with Claude Code and Claude API.' }, img: 'cases/neuroot/neurootmock.png', link: 'neuroot-case.html' },
   { tags: ['Sistemas e apps'], client: { pt: 'Produto próprio', en: 'Own product' }, title: 'Meu Oráculo Pessoal', desc: { pt: 'Sistema operacional de vida pessoal num único arquivo, 6000+ linhas, zero dependências.', en: 'Personal life operating system in a single file, 6000+ lines, zero dependencies.' }, img: 'cases/meuoraculopessoal/media/mock.png', link: 'oraculo-case.html' },
@@ -821,6 +833,7 @@ function t(val) {
 function setLang(lang) {
   currentLang = lang;
   document.body.classList.toggle('lang-pt', lang === 'pt');
+  document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.classList.toggle('active', btn.textContent === lang.toUpperCase());
   });
