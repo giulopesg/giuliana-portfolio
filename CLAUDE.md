@@ -86,6 +86,15 @@ Ao adicionar novo case, atualizar o footer-nav dos vizinhos.
 - Adicionar URL no `sitemap.xml`
 - Adicionar entrada no `vite.config.js` rollupOptions
 
+### Padrão de todos os cases (29/12/2026)
+- Título da aba: `Nome · Giuliana Lopes Galvão | Tema Case`
+- Seções numeradas a partir de 01, com ponto: `01 · O projeto`
+- Sem travessão e sem emoji como ícone
+- Título da seção em cima, texto embaixo (em duas colunas quando couber)
+- `Meu papel` em primeira pessoa, sem repetir os números do topo
+- Chamada final em faixa de cor cheia, botão branco + WhatsApp em contorno, contraste mínimo de 4,5
+- Tudo traduzido em PT e EN, inclusive "Remoto" e nomes de etapa
+
 ### Checklist de novo case
 - [ ] Criar `[nome]-case.html` com accent color exclusiva
 - [ ] Adicionar card no grid do `index.html` com tag(s) de serviço

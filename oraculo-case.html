@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meu Oráculo Pessoal · Life Planning App · Giuliana Lopes Galvão | UX Case Study</title>
+  <title>Meu Oráculo Pessoal · Giuliana Lopes Galvão | Life Planning App Case</title>
   <meta name="description"
     content="UX case study: Meu Oráculo Pessoal, a personal life operating system blending astrology, numerology, neuroscience and project management. Built with vanilla JS, Supabase and Claude by Giuliana Lopes Galvão.">
   <meta name="keywords"
@@ -1179,6 +1179,8 @@
       }
       ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.01ms !important; }
     }
+      .cs-label[style*="color"]::before { background: currentColor; }
+      .case-cta .case-cta-label { color: rgba(255,255,255,0.88); }
   </style>
 </head>
 
@@ -1344,7 +1346,7 @@
 
       <!-- 01 ORIGIN -->
       <section class="case-section reveal">
-        <div class="cs-label"><span class="en-inline">01. Origin</span><span class="pt-inline">01. Origem</span>
+        <div class="cs-label"><span class="en-inline">01 · Origin</span><span class="pt-inline">01 · Origem</span>
         </div>
         <h2 class="cs-title">
           <span class="en">Five ventures, three anchors,<br>and <em>no app for that.</em></span>
@@ -1375,8 +1377,7 @@
       <!-- 02 PROBLEM -->
       <section class="case-section reveal" style="background: var(--ink);">
         <div class="cs-label" style="color: #f0d48a;">
-          <span style="display:block;width:24px;height:1px;background:#f0d48a;flex-shrink:0"></span>
-          <span class="en-inline">02. The Problem</span><span class="pt-inline">02. O Problema</span>
+          <span class="en-inline">02 · The Problem</span><span class="pt-inline">02 · O Problema</span>
         </div>
         <h2 class="cs-title" style="color: var(--white);">
           <span class="en">How do you organize a life<br>that runs on <em
@@ -1392,8 +1393,7 @@
 
       <!-- 03 FRAMEWORK -->
       <section class="case-section reveal">
-        <div class="cs-label"><span class="en-inline">03. Framework</span><span class="pt-inline">03.
-            Framework</span></div>
+        <div class="cs-label"><span class="en-inline">03 · Framework</span><span class="pt-inline">03 · Framework</span></div>
         <h2 class="cs-title">
           <span class="en">Four dimensions<br>of a <em>whole life.</em></span>
           <span class="pt">Quatro dimensões<br>de uma <em>vida inteira.</em></span>
@@ -1402,7 +1402,6 @@
         <p class="cs-body-text pt">O app é estruturado em torno de quatro perguntas existenciais que juntas formam um sistema operacional de vida completo. Cada dimensão tem suas próprias fontes de dados, rituais e mecanismos de rastreamento.</p>
         <div class="dim-grid reveal">
           <div class="dim-card">
-            <div class="dim-icon">&#x1F52E;</div>
             <div class="dim-name">
               <span class="en">Who am I?</span>
               <span class="pt">Quem eu sou?</span>
@@ -1413,7 +1412,6 @@
             </div>
           </div>
           <div class="dim-card">
-            <div class="dim-icon">&#x1F333;</div>
             <div class="dim-name">
               <span class="en">What keeps me alive?</span>
               <span class="pt">O que me mantém viva?</span>
@@ -1424,7 +1422,6 @@
             </div>
           </div>
           <div class="dim-card">
-            <div class="dim-icon">&#x1F680;</div>
             <div class="dim-name">
               <span class="en">What am I building?</span>
               <span class="pt">O que estou construindo?</span>
@@ -1435,7 +1432,6 @@
             </div>
           </div>
           <div class="dim-card">
-            <div class="dim-icon">&#x1F30C;</div>
             <div class="dim-name">
               <span class="en">Where am I going?</span>
               <span class="pt">Para onde estou indo?</span>
@@ -1450,7 +1446,7 @@
 
       <!-- 04 DESIGN & SCREENS -->
       <section class="case-section reveal">
-        <div class="cs-label"><span class="en-inline">04. Design & Screens</span><span class="pt-inline">04. Design
+        <div class="cs-label"><span class="en-inline">04 · Design & Screens</span><span class="pt-inline">04 · Design
             & Telas</span></div>
         <h2 class="cs-title">
           <span class="en">Five rituals,<br><em>five screens.</em></span>
@@ -1460,7 +1456,6 @@
         <p class="cs-body-text pt">Cada tela serve a um momento específico do dia ou da semana. A UI segue um princípio de densidade calma: informação suficiente para orientar, mas não para sobrecarregar.</p>
         <div class="cs-4col reveal" style="margin-top:48px; grid-template-columns: repeat(5, 1fr);">
           <div class="screen-card">
-            <div class="screen-placeholder gold-bg">&#x2600;&#xFE0F;</div>
             <div class="screen-card-body">
               <div class="screen-num">01</div>
               <div class="screen-name">
@@ -1474,7 +1469,6 @@
             </div>
           </div>
           <div class="screen-card">
-            <div class="screen-placeholder gold-bg">&#x1F319;</div>
             <div class="screen-card-body">
               <div class="screen-num">02</div>
               <div class="screen-name">
@@ -1488,7 +1482,6 @@
             </div>
           </div>
           <div class="screen-card">
-            <div class="screen-placeholder gold-bg">&#x1F4CA;</div>
             <div class="screen-card-body">
               <div class="screen-num">03</div>
               <div class="screen-name">Dashboard</div>
@@ -1501,7 +1494,6 @@
             </div>
           </div>
           <div class="screen-card">
-            <div class="screen-placeholder gold-bg">&#x1F4DD;</div>
             <div class="screen-card-body">
               <div class="screen-num">04</div>
               <div class="screen-name">
@@ -1515,7 +1507,6 @@
             </div>
           </div>
           <div class="screen-card">
-            <div class="screen-placeholder gold-bg">&#x1F4BC;</div>
             <div class="screen-card-body">
               <div class="screen-num">05</div>
               <div class="screen-name">Job Tracker</div>
@@ -1539,8 +1530,7 @@
       <!-- 05 CYCLE + MOON -->
       <section class="case-section reveal" style="background: var(--ink);">
         <div class="cs-label" style="color: #f0d48a;">
-          <span style="display:block;width:24px;height:1px;background:#f0d48a;flex-shrink:0"></span>
-          <span class="en-inline">05. Cycle + Moon</span><span class="pt-inline">05. Ciclo + Lua</span>
+          <span class="en-inline">05 · Cycle + Moon</span><span class="pt-inline">05 · Ciclo + Lua</span>
         </div>
         <h2 class="cs-title" style="color: var(--white);">
           <span class="en">The body has<br>its own <em style="color:#f0d48a">calendar.</em></span>
@@ -1551,7 +1541,6 @@
 
         <div class="dim-grid reveal" style="margin-top:48px; grid-template-columns: repeat(5, 1fr);">
           <div class="dim-card" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
-            <div class="dim-icon">&#x1FA78;</div>
             <div class="dim-name" style="color: var(--white);">
               <span class="en">Menstrual</span>
               <span class="pt">Menstrual</span>
@@ -1562,7 +1551,6 @@
             </div>
           </div>
           <div class="dim-card" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
-            <div class="dim-icon">&#x1F331;</div>
             <div class="dim-name" style="color: var(--white);">
               <span class="en">Follicular</span>
               <span class="pt">Folicular</span>
@@ -1573,7 +1561,6 @@
             </div>
           </div>
           <div class="dim-card" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
-            <div class="dim-icon">&#x1F525;</div>
             <div class="dim-name" style="color: var(--white);">
               <span class="en">Ovulatory</span>
               <span class="pt">Ovulatória</span>
@@ -1584,7 +1571,6 @@
             </div>
           </div>
           <div class="dim-card" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
-            <div class="dim-icon">&#x1F342;</div>
             <div class="dim-name" style="color: var(--white);">
               <span class="en">Luteal</span>
               <span class="pt">Lútea</span>
@@ -1595,7 +1581,6 @@
             </div>
           </div>
           <div class="dim-card" style="background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.08);">
-            <div class="dim-icon">&#x1F30A;</div>
             <div class="dim-name" style="color: var(--white);">
               <span class="en">Pre-menstrual</span>
               <span class="pt">Pré-menstrual</span>
@@ -1622,8 +1607,7 @@
 
       <!-- 06 NEURO-TAGGING -->
       <section class="case-section reveal">
-        <div class="cs-label"><span class="en-inline">06. Neuro-Tagging</span><span class="pt-inline">06.
-            Neuro-Tagging</span></div>
+        <div class="cs-label"><span class="en-inline">06 · Neuro-Tagging</span><span class="pt-inline">06 · Neuro-Tagging</span></div>
         <h2 class="cs-title">
           <span class="en">Every action tagged<br>by <em>what it costs your body.</em></span>
           <span class="pt">Cada ação tagueada<br>por <em>o que custa ao seu corpo.</em></span>
@@ -1632,7 +1616,6 @@
         <p class="cs-body-text pt">Em vez de categorizar ações por projeto ou prioridade, o sistema tagueia cada ação pelo seu impacto neuroendócrino. Isso revela padrões ocultos, como passar uma semana inteira em tarefas de alto cortisol enquanto negligencia atividades produtoras de ocitocina. A revisão semanal torna esses desequilíbrios visíveis.</p>
         <div class="neuro-grid reveal">
           <div class="neuro-card">
-            <div class="neuro-emoji">&#x26A1;</div>
             <div class="neuro-name">Cortisol</div>
             <div class="neuro-system"><span class="en-inline">Stress response</span><span class="pt-inline">Resposta ao estresse</span></div>
             <div class="neuro-desc">
@@ -1643,7 +1626,6 @@
             </div>
           </div>
           <div class="neuro-card">
-            <div class="neuro-emoji">&#x1F31F;</div>
             <div class="neuro-name">
               <span class="en">Dopamine</span>
               <span class="pt">Dopamina</span>
@@ -1656,7 +1638,6 @@
             </div>
           </div>
           <div class="neuro-card">
-            <div class="neuro-emoji">&#x1F33F;</div>
             <div class="neuro-name">
               <span class="en">Serotonin</span>
               <span class="pt">Serotonina</span>
@@ -1670,7 +1651,6 @@
             </div>
           </div>
           <div class="neuro-card">
-            <div class="neuro-emoji">&#x1F49C;</div>
             <div class="neuro-name">
               <span class="en">Oxytocin</span>
               <span class="pt">Ocitocina</span>
@@ -1688,7 +1668,7 @@
 
       <!-- 07 STACK -->
       <section class="case-section dark reveal">
-        <div class="cs-label"><span class="en-inline">07. Stack & Decisions</span><span class="pt-inline">07. Stack &
+        <div class="cs-label"><span class="en-inline">07 · Stack & Decisions</span><span class="pt-inline">07 · Stack &
             Decisões</span></div>
         <h2 class="cs-title">
           <span class="en">Zero dependencies.<br><em>One HTML file.</em></span>
@@ -1747,7 +1727,7 @@
 
       <!-- 08 RESULTS -->
       <section class="case-section reveal">
-        <div class="cs-label"><span class="en-inline">08. Results & Learnings</span><span class="pt-inline">08. Resultados & Aprendizados</span></div>
+        <div class="cs-label"><span class="en-inline">08 · Results & Learnings</span><span class="pt-inline">08 · Resultados & Aprendizados</span></div>
         <h2 class="cs-title">
           <span class="en">What changed<br>when <em>everything had a place.</em></span>
           <span class="pt">O que mudou<br>quando <em>tudo tinha um lugar.</em></span>
@@ -1831,7 +1811,7 @@
 
       <!-- 09 NEXT STEPS -->
       <section class="case-section reveal">
-        <div class="cs-label"><span class="en-inline">09. Next Steps</span><span class="pt-inline">09. Próximos
+        <div class="cs-label"><span class="en-inline">09 · Next Steps</span><span class="pt-inline">09 · Próximos
             Passos</span></div>
         <h2 class="cs-title">
           <span class="en">The roadmap<br>is <em>the life itself.</em></span>
@@ -1884,38 +1864,16 @@
     <section class="role-section">
       <div class="role-content">
         <div class="role-eyebrow reveal">
-          <span class="en-inline">Giuliana's role in this project</span>
-          <span class="pt-inline">Papel da Giuliana no projeto</span>
+          <span class="en-inline">My role</span>
+          <span class="pt-inline">Meu papel</span>
         </div>
-        <blockquote class="role-quote reveal">
-          <span class="en">"Designing a life operating system that integrates self-knowledge, project management, neuroscience, and cyclical awareness into one daily ritual, conceived, built, and used solo."</span>
-          <span class="pt">"Projetar um sistema operacional de vida que integra autoconhecimento, gestão de projetos, neurociência e consciência cíclica em um ritual diário, concebido, construído e usado solo."</span>
-        </blockquote>
+        <p class="role-quote reveal">
+          <span class="en">I designed and built it, and I use it. It brings self-knowledge, projects, neuroscience and cycles into one daily ritual.</span>
+          <span class="pt">Desenhei, construí e uso. Ele junta autoconhecimento, projetos, neurociência e ciclos num ritual diário.</span>
+        </p>
         <div class="role-attribution reveal">
           <span class="en-inline">Designer + Developer · UX Strategy · Astrology Integration · Cycle + Moon Tracking · Neuro-Tagging</span>
           <span class="pt-inline">Designer + Desenvolvedora · Estratégia de UX · Integração Astrológica · Rastreamento Ciclo + Lua · Neuro-Tagging</span>
-        </div>
-        <div class="role-stats reveal">
-          <div class="stat-card">
-            <div class="stat-num">01</div>
-            <div class="stat-desc"><span class="en-inline">Designer conceiving, building & using solo</span><span
-                class="pt-inline">Designer concebendo, construindo e usando solo</span></div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">6k+</div>
-            <div class="stat-desc"><span class="en-inline">Lines of code in a single HTML file</span><span
-                class="pt-inline">Linhas de código em um único arquivo HTML</span></div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">60+</div>
-            <div class="stat-desc"><span class="en-inline">Trackable actions with neuro-tags</span><span
-                class="pt-inline">Ações rastreáveis com neuro-tags</span></div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">9</div>
-            <div class="stat-desc"><span class="en-inline">Integrated data layers (astral, neuro, cycle, lunar...)</span><span
-                class="pt-inline">Camadas de dados integradas (astral, neuro, ciclo, lunar...)</span></div>
-          </div>
         </div>
       </div>
     </section>

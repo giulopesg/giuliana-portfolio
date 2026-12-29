@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Petrobras — PCD Usability Testing · Giuliana Lopes Galvão | UX Case Study</title>
+  <title>Petrobras · Giuliana Lopes Galvão | PCD Usability Testing Case</title>
   <meta name="description"
     content="UX case study: Accessibility usability testing for Petrobras. 28 remote sessions with people with disabilities. Honest diagnosis of institutional website inclusion barriers by Giuliana Lopes Galvão.">
   <meta name="keywords"
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="x-default" href="https://www.giulopesgalvao.com.br/petrobras-case.html">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Petrobras — PCD Usability Testing · Giuliana Lopes Galvão | UX Case Study">
+  <meta property="og:title" content="Petrobras · Giuliana Lopes Galvão | PCD Usability Testing Case">
   <meta property="og:description"
     content="28 remote usability testing sessions with people with disabilities. Accessibility diagnosis and inclusive design recommendations for Petrobras institutional website.">
   <meta property="og:image" content="https://www.giulopesgalvao.com.br/images/giuliana-preto-1-1.png">
@@ -25,11 +25,11 @@
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
-  <meta property="og:site_name" content="Giuliana Lopes Galvão — UX Designer Portfolio">
+  <meta property="og:site_name" content="Giuliana Lopes Galvão · UX Designer Portfolio">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Petrobras — PCD Usability Testing · Giuliana Lopes Galvão | UX Case Study">
+  <meta name="twitter:title" content="Petrobras · Giuliana Lopes Galvão | PCD Usability Testing Case">
   <meta name="twitter:description"
     content="28 remote usability testing sessions with people with disabilities. Accessibility diagnosis for Petrobras institutional website.">
   <meta name="twitter:image" content="https://www.giulopesgalvao.com.br/images/giuliana-preto-1-1.png">
@@ -1434,6 +1434,17 @@
       }
       ::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.01ms !important; }
     }
+      /* chamada final igual em todos os cases */
+    .case-cta { max-width: none; margin: 0; background: var(--petro-mid); border-bottom: 0; }
+    .case-cta .case-cta-label { color: var(--petro-pale); }
+    .case-cta .case-cta-title, .case-cta .case-cta-title em { color: var(--white); }
+    .case-cta .case-cta-title { font-size: clamp(28px, 3vw, 44px); }
+    .case-cta .case-cta-links { flex-direction: row; flex-wrap: wrap; gap: 16px; }
+    .case-cta .cta-btn { font-family: inherit; font-size: 13px; letter-spacing: 0.04em; text-transform: none; }
+    .case-cta .cta-btn.white { background: var(--white); color: var(--petro-mid); }
+    .case-cta .cta-btn.outline { border: 1px solid rgba(255,255,255,0.4); background: none; color: var(--white); }
+    .case-footer-nav { max-width: none; }
+      .case-cta .case-cta-label { color: rgba(255,255,255,0.88); }
   </style>
 </head>
 
@@ -1493,7 +1504,7 @@
               class="pt-inline">Acessibilidade</span></span>
           <span class="ctag"><span class="en-inline">PWDs</span><span class="pt-inline">PCDs</span></span>
         </div>
-        <div class="case-hero-eyebrow hero-rise-2">Petrobras &middot; Brivia / The Creative Smartech</div>
+        <div class="case-hero-eyebrow hero-rise-2">Petrobras · Brivia / The Creative Smartech</div>
         <h1 class="case-hero-title hero-rise-3">
           <span class="en">Accessibility<br><em>as agenda,</em><br>not ornament</span>
           <span class="pt">Acessibilidade<br><em>como pauta,</em><br>não como adorno</span>
@@ -1526,7 +1537,7 @@
           <div class="case-meta-item">
             <div class="case-meta-label"><span class="en-inline">Location</span><span
                 class="pt-inline">Localização</span></div>
-            <div class="case-meta-value">Remote</div>
+            <div class="case-meta-value"><span class="en-inline">Remote</span><span class="pt-inline">Remoto</span></div>
           </div>
           <div class="case-meta-item">
             <div class="case-meta-label"><span class="en-inline">Main Tools</span><span
@@ -1577,29 +1588,29 @@
           <div class="sus-score-big">41<span>.02</span></div>
           <div class="sus-scale">
             <div class="sus-scale-row">
-              <div class="sus-scale-bar" style="width:39%"></div><span><span class="en-inline">Unacceptable &middot;
-                  0–39</span><span class="pt-inline">Inaceitável &middot; 0–39</span></span>
+              <div class="sus-scale-bar" style="width:39%"></div><span><span class="en-inline">Unacceptable ·
+                  0–39</span><span class="pt-inline">Inaceitável · 0–39</span></span>
             </div>
             <div class="sus-scale-row active">
-              <div class="sus-scale-bar"></div><span><span class="en-inline">Poor &middot; 40–52 &larr; here</span><span
-                  class="pt-inline">Ruim &middot; 40–52 &larr; aqui</span></span>
+              <div class="sus-scale-bar"></div><span><span class="en-inline">Poor · 40–52 &larr; here</span><span
+                  class="pt-inline">Ruim · 40–52 &larr; aqui</span></span>
             </div>
             <div class="sus-scale-row">
-              <div class="sus-scale-bar" style="width:60%"></div><span><span class="en-inline">Acceptable &middot;
-                  53–73</span><span class="pt-inline">Aceitável &middot; 53–73</span></span>
+              <div class="sus-scale-bar" style="width:60%"></div><span><span class="en-inline">Acceptable ·
+                  53–73</span><span class="pt-inline">Aceitável · 53–73</span></span>
             </div>
             <div class="sus-scale-row">
-              <div class="sus-scale-bar" style="width:75%"></div><span><span class="en-inline">Good &middot;
-                  74–85</span><span class="pt-inline">Boa &middot; 74–85</span></span>
+              <div class="sus-scale-bar" style="width:75%"></div><span><span class="en-inline">Good ·
+                  74–85</span><span class="pt-inline">Boa · 74–85</span></span>
             </div>
             <div class="sus-scale-row">
-              <div class="sus-scale-bar" style="width:90%"></div><span><span class="en-inline">Excellent &middot;
-                  86–100</span><span class="pt-inline">Excelente &middot; 86–100</span></span>
+              <div class="sus-scale-bar" style="width:90%"></div><span><span class="en-inline">Excellent ·
+                  86–100</span><span class="pt-inline">Excelente · 86–100</span></span>
             </div>
           </div>
-          <div class="sus-benchmark"><span class="en-inline">Industry benchmark: <strong>68</strong> &middot; Gap:
+          <div class="sus-benchmark"><span class="en-inline">Industry benchmark: <strong>68</strong> · Gap:
               <strong style="color:var(--amber)">-27 points</strong></span><span class="pt-inline">Benchmark do setor:
-              <strong>68</strong> &middot; Distância: <strong style="color:var(--amber)">-27 pontos</strong></span>
+              <strong>68</strong> · Distância: <strong style="color:var(--amber)">-27 pontos</strong></span>
           </div>
         </div>
       </div>
@@ -1611,7 +1622,7 @@
       <section class="case-section">
         <div class="overview-grid">
           <div>
-            <div class="cs-label reveal"><span class="en-inline">01 — The Project</span><span class="pt-inline">01 — O
+            <div class="cs-label reveal"><span class="en-inline">01 · The Project</span><span class="pt-inline">01 · O
                 Projeto</span></div>
             <h2 class="cs-title reveal"><span class="en">What was investigated<br>and why</span><span class="pt">O que
                 foi investigado<br>e por quê</span></h2>
@@ -1645,8 +1656,8 @@
               </div>
               <div class="stat-item">
                 <div class="stat-number">3</div>
-                <div class="stat-label"><span class="en-inline">Test groups &middot; Nov–Dec 2025</span><span
-                    class="pt-inline">Grupos de teste &middot; nov–dez 2025</span></div>
+                <div class="stat-label"><span class="en-inline">Test groups · Nov–Dec 2025</span><span
+                    class="pt-inline">Grupos de teste · nov–dez 2025</span></div>
               </div>
               <div class="stat-item">
                 <div class="stat-number">6</div>
@@ -1670,7 +1681,7 @@
 
       <!-- 02 METODOLOGIA -->
       <section class="case-section section-white">
-        <div class="cs-label reveal"><span class="en-inline">02 — Methodology</span><span class="pt-inline">02 —
+        <div class="cs-label reveal"><span class="en-inline">02 · Methodology</span><span class="pt-inline">02 ·
             Metodologia</span></div>
         <h2 class="cs-title reveal"><span class="en">How the tests<br>were conducted</span><span class="pt">Como os
             testes<br>foram conduzidos</span></h2>
@@ -1682,7 +1693,6 @@
           real, e questionário SUS adaptado para PCDs.</p>
         <div class="three-col">
           <div class="method-card reveal">
-            <div class="method-card-icon">&#128225;</div>
             <div class="method-card-title"><span class="en-inline">Remote and Moderated</span><span
                 class="pt-inline">Remoto e Moderado</span></div>
             <div class="method-card-body en">Remote format recommended to ensure participants' real environment, with
@@ -1691,7 +1701,6 @@
               com sua própria tecnologia assistiva, e escalabilidade geográfica. Participantes de todo o Brasil.</div>
           </div>
           <div class="method-card reveal">
-            <div class="method-card-icon">&#128269;</div>
             <div class="method-card-title"><span class="en-inline">Analysis Tools</span><span
                 class="pt-inline">Ferramentas de Análise</span></div>
             <div class="method-card-body en">Lookback or UserTesting.com for recording. Lighthouse, Axe, and WAVE for
@@ -1700,7 +1709,6 @@
               auditoria de acessibilidade. Otter.ai, Read.ai ou Gemini para transcrição qualitativa das sessões.</div>
           </div>
           <div class="method-card reveal">
-            <div class="method-card-icon">&#128202;</div>
             <div class="method-card-title"><span class="en-inline">SUS Adapted for PWDs</span><span
                 class="pt-inline">SUS Adaptado para PCDs</span></div>
             <div class="method-card-body en">SUS scale with 10 questions adapted to the accessibility context, with
@@ -1715,7 +1723,7 @@
 
       <!-- 03 PARTICIPANTES -->
       <section class="case-section section-dark">
-        <div class="cs-label reveal"><span class="en-inline">03 — Participants</span><span class="pt-inline">03 —
+        <div class="cs-label reveal"><span class="en-inline">03 · Participants</span><span class="pt-inline">03 ·
             Participantes</span></div>
         <h2 class="cs-title reveal"><span class="en">28 people.<br><em
               style="font-style:italic; color:var(--petro-pale)">Real disabilities, real contexts.</em></span><span
@@ -1767,8 +1775,8 @@
 
         <div class="participants-visual reveal">
           <div class="group-card" style="grid-column: 1 / -1;">
-            <div class="group-card-label"><span class="en-inline">28 Participants &middot; Nov–Dec 2025</span><span
-                class="pt-inline">28 Participantes &middot; Nov–Dez 2025</span></div>
+            <div class="group-card-label"><span class="en-inline">28 Participants · Nov–Dec 2025</span><span
+                class="pt-inline">28 Participantes · Nov–Dez 2025</span></div>
             <div class="group-card-title"><span class="en-inline">Profile and demographics</span><span
                 class="pt-inline">Perfil e demografia</span></div>
             <ul class="group-list en">
@@ -1777,7 +1785,7 @@
               <li>9 participants with ASD / cognitive / ADHD</li>
               <li>5 participants with physical disability</li>
               <li>1 deafblind participant</li>
-              <li>Participants from across Brazil &middot; Age: 18–60 years</li>
+              <li>Participants from across Brazil · Age: 18–60 years</li>
               <li>Internet usage &ge;3x per week</li>
             </ul>
             <ul class="group-list pt">
@@ -1786,7 +1794,7 @@
               <li>9 participantes com TEA / cognitiva / TDAH</li>
               <li>5 participantes com deficiência física</li>
               <li>1 participante surdocega</li>
-              <li>Participantes do Brasil inteiro &middot; Idade: 18–60 anos</li>
+              <li>Participantes do Brasil inteiro · Idade: 18–60 anos</li>
               <li>Uso de internet &ge;3x por semana</li>
             </ul>
           </div>
@@ -1795,7 +1803,7 @@
 
       <!-- 04 TAREFAS -->
       <section class="case-section section-white">
-        <div class="cs-label reveal"><span class="en-inline">04 — Task Script</span><span class="pt-inline">04 — Roteiro
+        <div class="cs-label reveal"><span class="en-inline">04 · Task Script</span><span class="pt-inline">04 · Roteiro
             de Tarefas</span></div>
         <h2 class="cs-title reveal"><span class="en">6 tasks,<br>critical pages</span><span class="pt">6
             tarefas,<br>páginas críticas</span></h2>
@@ -1807,8 +1815,8 @@
           <div class="task-row">
             <div class="task-num">T1</div>
             <div>
-              <div class="task-name"><span class="en-inline">Basic Navigation — Young Apprentice</span><span
-                  class="pt-inline">Navegação básica — Jovem Aprendiz</span></div>
+              <div class="task-name"><span class="en-inline">Basic Navigation: Young Apprentice</span><span
+                  class="pt-inline">Navegação básica: Jovem Aprendiz</span></div>
               <div class="task-desc en">Locate the Young Apprentice page from the homepage, testing menu
                 discoverability.</div>
               <div class="task-desc pt">Localizar a página de Jovem Aprendiz a partir da homepage, testando a capacidade
@@ -1821,8 +1829,8 @@
           <div class="task-row">
             <div class="task-num">T2</div>
             <div>
-              <div class="task-name"><span class="en-inline">Careers — Selection Process</span><span
-                  class="pt-inline">Carreiras — Processo Seletivo</span></div>
+              <div class="task-name"><span class="en-inline">Careers: Selection Process</span><span
+                  class="pt-inline">Carreiras: Processo Seletivo</span></div>
               <div class="task-desc en">Find an open selection process on the Careers page.</div>
               <div class="task-desc pt">Encontrar um processo seletivo aberto na página de Carreiras.</div>
             </div>
@@ -1833,8 +1841,8 @@
           <div class="task-row">
             <div class="task-num">T3</div>
             <div>
-              <div class="task-name"><span class="en-inline">Internship — Information</span><span
-                  class="pt-inline">Estágio — Informações</span></div>
+              <div class="task-name"><span class="en-inline">Internship: Information</span><span
+                  class="pt-inline">Estágio: Informações</span></div>
               <div class="task-desc en">Locate information about internship openings on the website.</div>
               <div class="task-desc pt">Localizar informações sobre vagas de estágio no site.</div>
             </div>
@@ -1856,7 +1864,7 @@
           <div class="task-row">
             <div class="task-num">T5</div>
             <div>
-              <div class="task-name"><span class="en-inline">Search — Benefits</span><span class="pt-inline">Busca —
+              <div class="task-name"><span class="en-inline">Search: Benefits</span><span class="pt-inline">Busca:
                   Benefícios</span></div>
               <div class="task-desc en">Use the search tool to find "employee benefits."</div>
               <div class="task-desc pt">Usar a ferramenta de busca para encontrar "benefícios para empregados".</div>
@@ -1867,8 +1875,8 @@
           <div class="task-row">
             <div class="task-num">T6</div>
             <div>
-              <div class="task-name"><span class="en-inline">Contact Channel — Contact Us</span><span
-                  class="pt-inline">Canal de Contato — Fale Conosco</span></div>
+              <div class="task-name"><span class="en-inline">Contact Channel: Contact Us</span><span
+                  class="pt-inline">Canal de Contato: Fale Conosco</span></div>
               <div class="task-desc en">Find how to contact Petrobras.</div>
               <div class="task-desc pt">Encontrar como entrar em contato com a Petrobras.</div>
             </div>
@@ -1881,7 +1889,7 @@
 
       <!-- 05 VOZES DO TESTE -->
       <section class="case-section section-white">
-        <div class="cs-label reveal"><span class="en-inline">05 — Voices from Testing</span><span class="pt-inline">05 —
+        <div class="cs-label reveal"><span class="en-inline">05 · Voices from Testing</span><span class="pt-inline">05 ·
             Vozes do Teste</span></div>
         <h2 class="cs-title reveal"><span class="en">Who navigated.<br>What they experienced.</span><span
             class="pt">Quem navegou.<br>O que viveu.</span></h2>
@@ -1898,8 +1906,8 @@
             <div>
               <div class="participant-name"><span class="en-inline">Man 1</span><span class="pt-inline">Homem 1</span>
               </div>
-              <div class="participant-meta"><span class="en-inline">Deaf person &middot; Communicates via sign language
-                  and WhatsApp</span><span class="pt-inline">Pessoa Surda &middot; Comunica via Libras e WhatsApp</span>
+              <div class="participant-meta"><span class="en-inline">Deaf person · Communicates via sign language
+                  and WhatsApp</span><span class="pt-inline">Pessoa Surda · Comunica via Libras e WhatsApp</span>
               </div>
               <div class="participant-insight en">Pointed out that the V-Libras avatar doesn't convey facial
                 expressions, an essential linguistic element in sign language that differentiates meanings and emotions.
@@ -1914,8 +1922,8 @@
             <div>
               <div class="participant-name"><span class="en-inline">Woman 1</span><span class="pt-inline">Mulher
                   1</span></div>
-              <div class="participant-meta"><span class="en-inline">Deafblind &middot; Black background + yellow text +
-                  B&W mode</span><span class="pt-inline">Surdocega &middot; Fundo preto + letras amarelas + modo
+              <div class="participant-meta"><span class="en-inline">Deafblind · Black background + yellow text +
+                  B&W mode</span><span class="pt-inline">Surdocega · Fundo preto + letras amarelas + modo
                   P&B</span></div>
               <div class="participant-insight en">Immediately activated accessibility settings upon access. Still
                 encountered white text on white background in several areas.</div>
@@ -1929,8 +1937,8 @@
             <div>
               <div class="participant-name"><span class="en-inline">Woman 2</span><span class="pt-inline">Mulher
                   2</span></div>
-              <div class="participant-meta"><span class="en-inline">Visual Impairment &middot; Screen reader and
-                  magnification user</span><span class="pt-inline">Deficiência Visual &middot; Usa leitor de tela e
+              <div class="participant-meta"><span class="en-inline">Visual Impairment · Screen reader and
+                  magnification user</span><span class="pt-inline">Deficiência Visual · Usa leitor de tela e
                   magnificação</span></div>
               <div class="participant-insight en">Menus and expandable items were not read correctly by the screen
                 reader. Linear reading navigation didn't follow a comprehensible hierarchy.</div>
@@ -1944,8 +1952,8 @@
             <div>
               <div class="participant-name"><span class="en-inline">Woman 3</span><span class="pt-inline">Mulher
                   3</span></div>
-              <div class="participant-meta"><span class="en-inline">Blind person &middot; Full keyboard and audio
-                  navigation (JAWS/NVDA)</span><span class="pt-inline">Pessoa Cega &middot; Navegação por teclado e
+              <div class="participant-meta"><span class="en-inline">Blind person · Full keyboard and audio
+                  navigation (JAWS/NVDA)</span><span class="pt-inline">Pessoa Cega · Navegação por teclado e
                   áudio (JAWS/NVDA)</span></div>
               <div class="participant-insight en">Lack of semantic descriptions made it impossible to understand page
                 structure. Links without contextual descriptions created critical gaps.</div>
@@ -1959,8 +1967,8 @@
             <div>
               <div class="participant-name"><span class="en-inline">Man 2</span><span class="pt-inline">Homem 2</span>
               </div>
-              <div class="participant-meta"><span class="en-inline">ASD level 1 &middot; Sensitivity to motion and
-                  visual overload</span><span class="pt-inline">TEA 1 &middot; Sensibilidade a movimento e sobrecarga
+              <div class="participant-meta"><span class="en-inline">ASD level 1 · Sensitivity to motion and
+                  visual overload</span><span class="pt-inline">TEA 1 · Sensibilidade a movimento e sobrecarga
                   visual</span></div>
               <div class="participant-insight en">Homepage carousels and background videos caused severe distraction
                 before tasks even began. Technical language without glossary caused confusion.</div>
@@ -1974,8 +1982,8 @@
             <div>
               <div class="participant-name"><span class="en-inline">Man 3</span><span class="pt-inline">Homem 3</span>
               </div>
-              <div class="participant-meta"><span class="en-inline">Physical Disability &middot; Keyboard navigation
-                  only</span><span class="pt-inline">Deficiência Física &middot; Navegação apenas por teclado</span>
+              <div class="participant-meta"><span class="en-inline">Physical Disability · Keyboard navigation
+                  only</span><span class="pt-inline">Deficiência Física · Navegação apenas por teclado</span>
               </div>
               <div class="participant-insight en">Tab navigation completely compromised at several points. Critical dead
                 links for those who depend on exact anchoring.</div>
@@ -1988,7 +1996,7 @@
 
       <!-- 06 INSIGHTS -->
       <section class="case-section">
-        <div class="cs-label reveal"><span class="en-inline">06 — Key Insights</span><span class="pt-inline">06 —
+        <div class="cs-label reveal"><span class="en-inline">06 · Key Insights</span><span class="pt-inline">06 ·
             Principais Insights</span></div>
         <h2 class="cs-title reveal"><span class="en">What the tests<br>revealed</span><span class="pt">O que os
             testes<br>revelaram</span></h2>
@@ -2001,10 +2009,9 @@
         <div class="reveal">
           <div class="insight-block">
             <div class="insight-header">
-              <div class="insight-icon insight-icon-teal">&#129311;</div>
               <div>
-                <div class="insight-type"><span class="en-inline">Hearing Impairment &middot; Deaf</span><span
-                    class="pt-inline">Deficiência Auditiva &middot; Surdos</span></div>
+                <div class="insight-type"><span class="en-inline">Hearing Impairment · Deaf</span><span
+                    class="pt-inline">Deficiência Auditiva · Surdos</span></div>
                 <div class="insight-title"><span class="en-inline">V-Libras fails where it matters: in
                     expressions</span><span class="pt-inline">V-Libras falha onde importa: nas expressões</span></div>
               </div>
@@ -2027,10 +2034,9 @@
 
           <div class="insight-block">
             <div class="insight-header">
-              <div class="insight-icon insight-icon-teal">&#128065;&#65039;</div>
               <div>
-                <div class="insight-type"><span class="en-inline">Deafblindness &middot; Low Vision</span><span
-                    class="pt-inline">Surdocegueira &middot; Baixa Visão</span></div>
+                <div class="insight-type"><span class="en-inline">Deafblindness · Low Vision</span><span
+                    class="pt-inline">Surdocegueira · Baixa Visão</span></div>
                 <div class="insight-title"><span class="en-inline">Broken contrast at multiple points</span><span
                     class="pt-inline">Contraste quebrado em múltiplos pontos</span></div>
               </div>
@@ -2053,10 +2059,9 @@
 
           <div class="insight-block">
             <div class="insight-header">
-              <div class="insight-icon insight-icon-teal">&#129455;</div>
               <div>
-                <div class="insight-type"><span class="en-inline">Visual Impairment &middot; Blindness</span><span
-                    class="pt-inline">Deficiência Visual &middot; Cegueira</span></div>
+                <div class="insight-type"><span class="en-inline">Visual Impairment · Blindness</span><span
+                    class="pt-inline">Deficiência Visual · Cegueira</span></div>
                 <div class="insight-title"><span class="en-inline">Screen readers navigating blind</span><span
                     class="pt-inline">Leitores de tela navegando às cegas</span></div>
               </div>
@@ -2079,10 +2084,9 @@
 
           <div class="insight-block">
             <div class="insight-header">
-              <div class="insight-icon insight-icon-amber">&#129513;</div>
               <div>
-                <div class="insight-type"><span class="en-inline">ASD &middot; Cognitive Disability</span><span
-                    class="pt-inline">TEA &middot; Deficiência Cognitiva</span></div>
+                <div class="insight-type"><span class="en-inline">ASD · Cognitive Disability</span><span
+                    class="pt-inline">TEA · Deficiência Cognitiva</span></div>
                 <div class="insight-title"><span class="en-inline">Motion and complexity as barriers</span><span
                     class="pt-inline">Movimento e complexidade como barreiras</span></div>
               </div>
@@ -2105,7 +2109,6 @@
 
           <div class="insight-block">
             <div class="insight-header">
-              <div class="insight-icon insight-icon-teal">&#9000;&#65039;</div>
               <div>
                 <div class="insight-type"><span class="en-inline">Physical Disability</span><span
                     class="pt-inline">Deficiência Física</span></div>
@@ -2134,7 +2137,7 @@
 
       <!-- 07 SUS -->
       <section class="case-section section-dark">
-        <div class="cs-label reveal"><span class="en-inline">07 — SUS Score</span><span class="pt-inline">07 — Score
+        <div class="cs-label reveal"><span class="en-inline">07 · SUS Score</span><span class="pt-inline">07 · Score
             SUS</span></div>
         <h2 class="cs-title reveal"><span class="en">The number that<br>summarizes the diagnosis</span><span
             class="pt">O número que<br>sintetiza o diagnóstico</span></h2>
@@ -2213,8 +2216,8 @@
 
       <!-- 08 BACKLOG -->
       <section class="case-section section-stone">
-        <div class="cs-label reveal"><span class="en-inline">08 — Recommendations Backlog</span><span
-            class="pt-inline">08 — Backlog de Recomendações</span></div>
+        <div class="cs-label reveal"><span class="en-inline">08 · Recommendations Backlog</span><span
+            class="pt-inline">08 · Backlog de Recomendações</span></div>
         <h2 class="cs-title reveal"><span class="en">From diagnosis<br>to action</span><span class="pt">Do
             diagnóstico<br>à ação</span></h2>
         <p class="cs-body-text reveal en" style="margin-bottom: 16px;">The diagnosis was translated into a prioritized
@@ -2297,53 +2300,18 @@
     <section class="role-section">
       <div class="role-content">
         <div class="cs-label reveal" style="justify-content: center; margin-bottom: 40px; color: var(--petro-pale);">
-          <span class="en-inline">Giuliana's role in this project</span>
-          <span class="pt-inline">Papel da Giuliana no projeto</span>
+          <span class="en-inline">My role</span>
+          <span class="pt-inline">Meu papel</span>
         </div>
-        <blockquote class="role-quote reveal">
-          <span class="en">"Planning the method, moderating the sessions, analyzing the qualitative data, and turning 28
-            stories into a diagnosis Petrobras could act on. That was the work."</span>
-          <span class="pt">"Planejar o método, moderar as sessões, analisar o qualitativo e transformar 28 histórias em
-            um diagnóstico que a Petrobras pudesse usar. Esse foi o trabalho."</span>
-        </blockquote>
+        <p class="role-quote reveal">
+          <span class="en">I planned the method, moderated the sessions, analyzed the qualitative data and turned 28 stories into a diagnosis Petrobras could use.</span>
+          <span class="pt">Planejei o método, moderei as sessões, analisei o qualitativo e transformei 28 histórias em um diagnóstico que a Petrobras pudesse usar.</span>
+        </p>
         <div class="role-attribution reveal">
-          <span class="en-inline">UX Researcher &middot; Planning &middot; Moderation &middot; Qualitative Analysis
-            &middot; Diagnosis and Backlog</span>
-          <span class="pt-inline">UX Researcher &middot; Planejamento &middot; Moderação &middot; Análise Qualitativa
-            &middot; Diagnóstico e Backlog</span>
-        </div>
-        <div class="four-col reveal" style="margin-top: 64px; gap: 24px;">
-          <div
-            style="text-align:center; padding: 24px; background: rgba(14,75,107,0.3); border-radius: 12px; border: 1px solid rgba(168,216,234,0.1);">
-            <div style="font-family:'Cormorant Garamond',serif; font-size:36px; color:var(--white); margin-bottom:8px;">
-              01</div>
-            <div style="font-size:12px; color:rgba(168,216,234,0.6); line-height:1.5;"><span class="en-inline">Script
-                planning and participant selection</span><span class="pt-inline">Planejamento do roteiro e seleção de
-                participantes</span></div>
-          </div>
-          <div
-            style="text-align:center; padding: 24px; background: rgba(14,75,107,0.3); border-radius: 12px; border: 1px solid rgba(168,216,234,0.1);">
-            <div style="font-family:'Cormorant Garamond',serif; font-size:36px; color:var(--white); margin-bottom:8px;">
-              28</div>
-            <div style="font-size:12px; color:rgba(168,216,234,0.6); line-height:1.5;"><span class="en-inline">Sessions
-                directly moderated</span><span class="pt-inline">Sessões moderadas diretamente</span></div>
-          </div>
-          <div
-            style="text-align:center; padding: 24px; background: rgba(14,75,107,0.3); border-radius: 12px; border: 1px solid rgba(168,216,234,0.1);">
-            <div style="font-family:'Cormorant Garamond',serif; font-size:36px; color:var(--white); margin-bottom:8px;">
-              5</div>
-            <div style="font-size:12px; color:rgba(168,216,234,0.6); line-height:1.5;"><span
-                class="en-inline">Qualitative analysis axes</span><span class="pt-inline">Eixos de análise
-                qualitativa</span></div>
-          </div>
-          <div
-            style="text-align:center; padding: 24px; background: rgba(14,75,107,0.3); border-radius: 12px; border: 1px solid rgba(168,216,234,0.1);">
-            <div style="font-family:'Cormorant Garamond',serif; font-size:36px; color:var(--white); margin-bottom:8px;">
-              13</div>
-            <div style="font-size:12px; color:rgba(168,216,234,0.6); line-height:1.5;"><span
-                class="en-inline">Prioritized backlog recommendations</span><span class="pt-inline">Recomendações
-                priorizadas no backlog</span></div>
-          </div>
+          <span class="en-inline">UX Researcher · Planning · Moderation · Qualitative Analysis
+            · Diagnosis and Backlog</span>
+          <span class="pt-inline">UX Researcher · Planejamento · Moderação · Análise Qualitativa
+            · Diagnóstico e Backlog</span>
         </div>
       </div>
     </section>
@@ -2358,7 +2326,7 @@
         </div>
       </div>
       <div class="case-cta-links">
-        <a href="index.html#contato" class="cta-btn teal"><span class="en-inline">Tell me about your project</span><span class="pt-inline">Me conta seu projeto</span> &rarr;</a>
+        <a href="index.html#contato" class="cta-btn white"><span class="en-inline">Tell me about your project</span><span class="pt-inline">Me conta seu projeto</span> &rarr;</a>
         <a href="https://wa.me/5511993862967" target="_blank" rel="noopener" class="cta-btn outline">WhatsApp &nearr;</a>
       </div>
     </div>
