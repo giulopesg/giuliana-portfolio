@@ -1215,12 +1215,9 @@
       }
 
       .comp-grid {
-        display: flex;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        -webkit-overflow-scrolling: touch;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
         gap: 12px;
-        padding-bottom: 12px;
       }
 
       .comp-card,

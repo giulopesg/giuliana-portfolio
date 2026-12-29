@@ -262,9 +262,10 @@
     #expertise { padding: 80px 24px; }
     .expertise-grid { grid-template-columns: 1fr; }
     #metodo { padding: 0 24px 80px; }
-    .metodo-layout { flex-direction: column; }
-    .metodo-tabs { flex-direction: row; overflow-x: auto; gap: 8px; padding-bottom: 4px; }
-    .metodo-tab { white-space: nowrap; flex-shrink: 0; }
+    .metodo-layout { flex-direction: column; flex-wrap: nowrap; }
+    .metodo-tabs { flex: none; flex-direction: row; flex-wrap: wrap; gap: 8px; }
+    .metodo-panel-wrap { flex: none; width: 100%; }
+    .metodo-tab { white-space: nowrap; padding: 12px 16px; }
     .metodo-panel { padding: 28px 24px 24px; }
     .metodo-panel-title { font-size: 28px; }
     #trajetoria { padding: 0 24px 80px; }
