@@ -165,6 +165,7 @@ function pagina(p, l) {
   let c = bruto.slice(bruto.indexOf('<body'), bruto.lastIndexOf('</body>')).replace(/<body[^>]*>/, '');
   c = so(c, l === 'en' ? 'pt' : 'en');
   if (p === 'index') c = cards(c, l);
+  if (l === 'en') c = c.replaceAll('href="/stellanum"', 'href="/stellanum/en"');
   const [a, o] = l === 'en' ? ['Skip to content', 'Open menu'] : ['Pular para o conteúdo', 'Abrir menu'];
   const bt = (x, r, n) => `<a class="lang-btn${x === l ? ' active' : ''}" href="${url(p, x)}" hreflang="${r}" lang="${r}"${x === l ? ' aria-current="true"' : ''} aria-label="${x.toUpperCase()}, ${n}">${x.toUpperCase()}</a>`;
   c = c.replace(/<button class="lang-btn" onclick="setLang\('pt'\)">PT<\/button>/g, bt('pt', 'pt-BR', 'Português')).replace(/<button class="lang-btn" onclick="setLang\('en'\)">EN<\/button>/g, bt('en', 'en', 'English'))
