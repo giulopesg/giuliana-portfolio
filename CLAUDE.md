@@ -72,6 +72,7 @@ Serviços oferecidos:
 - TechBack: as telas do relatório não ampliam de propósito.
 - **Google Search Console:** a tag `google-site-verification` em `gera.mjs` fica para sempre. Sem ela, o acesso cai.
 - Etiqueta "Novo" no card: `novo: true` no WORK.
+- **Projeto que não pode ser mostrado:** `fechado: true` no WORK. O card ganha a etiqueta "Sob sigilo", a explicação e um convite pra conversar. A capa é ilustrativa, em `cases/publicos/`, nunca a tela real.
 
 
 ## Regras de desenvolvimento
@@ -104,7 +105,7 @@ Accent colors por case: definidos localmente no `<style>` de cada HTML.
 Ordem circular:
 ```
 Nudge → Solana WTF → Neuroot → Meu Oráculo Pessoal → Portfolio → Petrobras → TechBack BB → CPFL Soluções → BB Escola de Influenciadores → Previsul → Salina → Stellanum → (volta pro Nudge)
-(Design System SISP: escondido até ser refeito — `hidden: true` no WORK, fora do git/deploy)
+(Design System de governo: card sem página, com `fechado: true`)
 ```
 Ao adicionar novo case, atualizar o footer-nav dos vizinhos.
 
